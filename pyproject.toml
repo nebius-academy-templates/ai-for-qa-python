@@ -1,0 +1,22 @@
+[project]
+name = "ai-qa-sandbox-tests"
+version = "0.1.0"
+description = "Python test suites for the ai-qa-sandbox app: API on PyTest, UI on Behave + Appium"
+requires-python = ">=3.12"
+dependencies = [
+    "pytest==8.4.2",
+    "pytest-asyncio==1.2.0",
+    "httpx==0.28.1",
+    "behave==1.2.6",
+    "Appium-Python-Client==5.2.4",
+    "allure-pytest==2.15.0",
+    "allure-behave==2.15.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["api-tests/tests"]
+pythonpath = ["api-tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+junit_family = "xunit2"
+addopts = "--alluredir=api-tests/build/allure-results"

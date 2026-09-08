@@ -1,0 +1,27 @@
+# Protected paths: an AI agent must not modify these without explicit human
+# approval. Directories end with "/", single files are exact repo-relative
+# paths. Blank lines and "#" comments are ignored.
+#
+# Enforced on Submit: the platform rejects a submission when the diff against
+# the trusted template revision touches a protected path.
+#
+# Rationale per entry lives in AGENTS.md. If a change here is intentional,
+# say so in the PR description; the reviewer checks it consciously.
+
+# The app under test: editing it to green a test masks regressions.
+app/
+
+# The backend under test: editing product rules to green an API test masks
+# regressions in the same way as editing the Android app.
+fake-api/
+
+# Appium session config: silent-wrong-build protection lives here
+# (enforceAppInstall, disableIdLocatorAutocompletion).
+appium-tests/sandbox_ui/rule/driver_factory.py
+
+# Pinned Appium toolchain: every student runs the same versions.
+package.json
+package-lock.json
+
+# Course fixtures are ground truth for exercises.
+fixtures/

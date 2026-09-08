@@ -1,0 +1,65 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Create the Python environment
+        run: |
+          uv venv --python 3.12
+          uv pip install -r pyproject.toml
+
+      - name: Check Claude and Codex skill synchronization
+        run: ./gradlew checkAgentSkillsSync
+
+      # Formatting gate: CI fails on ktlint violations.
+      # Fix locally with: ./gradlew ktlintFormat
+      - name: Check Kotlin formatting (ktlint)
+        run: ./gradlew ktlintCheck
+
+      - name: Build app (both flavors) and run lint
+        run: ./gradlew :app:assembleDebug :app:lintStableDebug
+
+      - name: Test fake API and run API suite
+        run: |
+          ./gradlew :fake-api:test
+          ./gradlew :fake-api:run > fake-api.log 2>&1 &
+          fake_api_pid=$!
+          trap 'kill "$fake_api_pid" 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 60); do
+            curl --fail --silent http://127.0.0.1:8080/swagger >/dev/null && break
+            if [ "$attempt" -eq 60 ]; then
+              echo "fake-api did not become ready"
+              cat fake-api.log
+              exit 1
+            fi
+            sleep 1
+          done
+          .venv/bin/pytest
+
+      # CI checks that every Appium step is defined but does not execute the scenarios.
+      # Proof remains a local run via the OS-specific sequential runner.
+      - name: Check Appium scenarios (dry run)
+        run: .venv/bin/behave --dry-run -f progress
+
+      - name: Upload debug APKs
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-debug-apks
+          path: app/build/outputs/apk/*/debug/*.apk
