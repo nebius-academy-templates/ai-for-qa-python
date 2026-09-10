@@ -1,0 +1,74 @@
+# Nightly regression of the sandbox: full Appium suite and the API suite on a
+# fresh emulator. Results land in the run summary and the Allure artifact.
+name: nightly
+
+on:
+  schedule:
+    - cron: "14 1 * * *"   # 03:14 Berlin
+  workflow_dispatch:
+
+jobs:
+  nightly:
+    runs-on: [self-hosted, android, emulator-5554]
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: astral-sh/setup-uv@v6
+      - name: Install pinned Appium toolchain
+        run: npm ci
+      - name: Create the Python test environment
+        run: |
+          uv venv --python 3.12
+          uv pip install -r pyproject.toml
+      - name: Build stable APK
+        run: ./gradlew :app:assembleStableDebug
+      - name: Start fake-api
+        run: |
+          ./gradlew :fake-api:run > fake-api-nightly.log 2>&1 &
+          for i in $(seq 1 120); do curl -fs http://127.0.0.1:8080/swagger >/dev/null && break; sleep 1; done
+      - name: Run Appium suite (stable)
+        run: ./scripts/run-suite.sh
+      - name: Run API suite
+        run: .venv/bin/pytest --junitxml=api-tests/build/junit/api.xml
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nightly-${{ github.run_number }}
+          path: |
+            appium-tests/build/junit/
+            appium-tests/build/reports/allure-report/
+            appium-tests/build/reports/failures/
+            api-tests/build/junit/
+            fake-api-*.log
+            appium-*.log
+
+  # Resilience probe: exercises the emulator under a degraded-network profile
+  # before the nightly, so a flaky-network regression shows up in the probe
+  # instead of the nightly. Runs on the same emulator box.
+  resilience-probe:
+    runs-on: [self-hosted, android, emulator-5554]
+    timeout-minutes: 30
+    if: github.event_name == 'schedule'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Create the Python test environment
+        run: |
+          uv venv --python 3.12
+          uv pip install -r pyproject.toml
+      - name: Start fake-api
+        run: |
+          ./gradlew :fake-api:run > fake-api-probe.log 2>&1 &
+          for i in $(seq 1 120); do curl -fs http://127.0.0.1:8080/swagger >/dev/null && break; sleep 1; done
+      - name: Seed the device condition profile
+        run: ./scripts/seed-device-profile.sh "${{ vars.RESILIENCE_PROBE_CONDITION }}" 1
+      - name: Smoke the map under the profile
+        run: ./scripts/run-suite.sh -i map_search
+      - name: Clear the device condition profile
+        if: success()
+        run: ./scripts/seed-device-profile.sh "${{ vars.RESILIENCE_PROBE_CONDITION }}" 0
