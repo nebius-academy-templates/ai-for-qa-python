@@ -81,7 +81,8 @@ fun SettingsScreen(onBack: () -> Unit) {
                 text =
                     "States can also be toggled from adb:\n" +
                         "adb shell am broadcast -n com.sandbox.qa/.condition.ConditionReceiver " +
-                        "--es condition slow_backend_response --ez enabled true",
+                        "--es condition slow_backend_response --ez enabled true\n" +
+                        "CI fleets pin a profile: adb shell settings put global sandbox.<state> 1",
                 style = MaterialTheme.typography.bodySmall,
                 modifier = Modifier.testTag("settings_adb_hint"),
             )

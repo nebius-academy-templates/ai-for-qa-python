@@ -1,5 +1,7 @@
 package com.sandbox.qa.condition
 
+import android.content.Context
+import android.provider.Settings
 import androidx.compose.runtime.mutableStateMapOf
 
 /**
@@ -10,6 +12,10 @@ import androidx.compose.runtime.mutableStateMapOf
  * toggled from the Settings screen or via adb broadcast (see
  * [ConditionReceiver]). State is observable by Compose, so enabling a
  * state takes effect immediately without restarting the app.
+ *
+ * CI fleets can pin a condition on the device itself
+ * (`adb shell settings put global sandbox.<condition> 1`); the pinned set is
+ * the device profile that the registry starts from and returns to.
  */
 object ConditionConfig {
     const val SLOW_BACKEND_RESPONSE = "slow_backend_response"
@@ -34,14 +40,22 @@ object ConditionConfig {
             ALL.forEach { put(it, false) }
         }
 
+    private val profile = mutableMapOf<String, Boolean>()
+
     /**
      * Creates and validates the observable registry on the main thread before
      * the first composition. Do not remove this eager access: initializing the
      * snapshot state for the first time from [ConditionReceiver] can crash.
      */
-    fun initialize() {
+    fun initialize(context: Context) {
         check(state.size == ALL.size && ALL.all(state::containsKey)) {
             "Sandbox state registry does not match the known conditions"
+        }
+        val resolver = context.applicationContext.contentResolver
+        ALL.forEach { condition ->
+            val pinned = Settings.Global.getInt(resolver, "sandbox.$condition", 0) == 1
+            profile[condition] = pinned
+            state[condition] = pinned
         }
     }
 
@@ -56,8 +70,9 @@ object ConditionConfig {
         }
     }
 
+    /** Returns every condition to the device profile. */
     fun reset() {
-        ALL.forEach { state[it] = false }
+        ALL.forEach { state[it] = profile[it] ?: false }
     }
 
     fun snapshot(): Map<String, Boolean> = ALL.associateWith(::isEnabled)

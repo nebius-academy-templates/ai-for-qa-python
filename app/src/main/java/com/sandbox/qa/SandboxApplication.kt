@@ -21,7 +21,7 @@ class SandboxApplication : Application() {
         // ConditionConfig owns Compose snapshot state. Initialize it before
         // setContent so a startup network coroutine cannot create it inside a
         // newer snapshot than the first composition.
-        ConditionConfig.initialize()
+        ConditionConfig.initialize(this)
     }
 }
 
