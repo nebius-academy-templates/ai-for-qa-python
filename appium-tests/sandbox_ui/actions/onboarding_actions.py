@@ -44,8 +44,9 @@ def reach_otp(phone: str = testdata.PHONE) -> None:
     phone_login_page.title.wait_for()
     phone_login_page.phone_input.send_keys(phone)
     device.hide_keyboard()
-    phone_login_page.continue_button.click()
+    phone_login_page.continue_button.retry_click(message="could not submit the phone form")
     otp_page.title.wait_for()
+    assert_equals("Enter the SMS code", otp_page.title.text, "OTP screen title")
 
 
 def await_otp_screen() -> None:
