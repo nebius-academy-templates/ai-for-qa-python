@@ -121,3 +121,7 @@ The always-on CI builds both flavors, runs Android lint and ktlint, tests `fake-
 - `AGENTS.md` - shared rules for AI agents; Claude Code loads them through `CLAUDE.md`
 - `appium-tests/README.md` - UI suite details and troubleshooting
 - `api-tests/README.md` - API suite details
+
+## Release 1.4 runbook
+
+Staging deploy is manual from `main`; the nightly workflow (`.github/workflows/nightly.yml`) runs the full Appium and API suites against the deployed build at 03:14 and posts the summary to the QA channel.
