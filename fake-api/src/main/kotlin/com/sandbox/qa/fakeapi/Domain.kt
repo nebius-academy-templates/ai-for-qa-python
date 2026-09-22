@@ -134,7 +134,7 @@ object SeedData {
     val rideOptions =
         listOf(
             RideOption(1, "Yellow", 4, 2970, "Official taxi"),
-            RideOption(2, "Turquoise", 4, 3454, "Official taxi"),
+            RideOption(2, "Turquoise", 4, 3699, "Official taxi"),
             RideOption(MINIVAN_RIDE_ID, "Minivan", 8, 3905, "Official taxi"),
         )
 

@@ -96,7 +96,7 @@ class FakeApiRoutesTest {
                 options.associate {
                     it.jsonObject["name"]!!.jsonPrimitive.content to it.jsonObject["price"]!!.jsonPrimitive.int
                 }
-            assertEquals(mapOf("Yellow" to 2970, "Turquoise" to 3454, "Minivan" to 3905), pricesByName)
+            assertEquals(mapOf("Yellow" to 2970, "Turquoise" to 3699, "Minivan" to 3905), pricesByName)
         }
 
     @Test
