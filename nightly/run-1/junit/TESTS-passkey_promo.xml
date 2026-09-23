@@ -1,0 +1,38 @@
+<testsuite name="passkey_promo.Onboarding" tests="2" errors="0" failures="2" skipped="0" time="3.160509" timestamp="2026-09-23T03:19:03.96071" hostname="runner-android-01"><testcase classname="passkey_promo.Onboarding" name="Skip on the passkey promo continues to location onboarding" status="failed" time="1.569649"><failure type="AssertionError" message="OTP screen title ==&gt; expected: &lt;Enter the SMS code&gt; but was: &lt;Enter the code from SMS&gt;">
+<![CDATA[
+Failing step: Given I reach the passkey promo ... failed in 1.570s
+Location: appium-tests/features/passkey_promo.feature:6
+Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:138
+  Scenario: Skip on the passkey promo continues to location onboarding
+    Given I reach the passkey promo ... failed in 1.570s
+    Then the passkey promo shows its title ... skipped in 0.000s
+    When I skip the passkey promo ... skipped in 0.000s
+    Then location onboarding opens ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="passkey_promo.Onboarding" name="Create a passkey continues to location onboarding" status="failed" time="1.59086"><failure type="AssertionError" message="OTP screen title ==&gt; expected: &lt;Enter the SMS code&gt; but was: &lt;Enter the code from SMS&gt;">
+<![CDATA[
+Failing step: Given I reach the passkey promo ... failed in 1.591s
+Location: appium-tests/features/passkey_promo.feature:13
+Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:139
+  Scenario: Create a passkey continues to location onboarding
+    Given I reach the passkey promo ... failed in 1.591s
+    When I create a passkey ... skipped in 0.000s
+    Then location onboarding opens ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase></testsuite>

@@ -1,0 +1,76 @@
+test_log Driver_signup_form_validates_and_submits try 1
+scenario: Driver signup form validates and submits
+feature : Driver signup (appium-tests/features/driver_signup.feature:4)
+step    : When I open Become a driver from the drawer (line 6)
+
+FAILURE : selenium.common.exceptions.TimeoutException: Message: could not open Become a driver from the drawer (tried for 10 second(s) with 300 milliseconds interval)
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+
+--- project stack frames ---
+  File "appium-tests/features/steps/driver_signup_steps.py", line 13, in _open_driver_signup
+  File "appium-tests/sandbox_ui/actions/driver_actions.py", line 18, in open_driver_signup
+  File "appium-tests/sandbox_ui/pages/element.py", line 70, in retry_click
+
+--- failure artifacts ---
+screenshot  : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Driver_signup_form_validates_and_submits-1790133282951.png
+logcat      : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Driver_signup_form_validates_and_submits-1790133282951.logcat
+page source : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Driver_signup_form_validates_and_submits-1790133282951.xml
+
+--- visible UI resource IDs ---
+android:id/content
+nav_become_driver
+nav_close
+nav_help
+nav_notifications
+nav_orders
+nav_profile_button
+nav_profile_name
+nav_profile_rating
+nav_settings
+
+--- logcat slice ---
+09-23 05:14:41.818 31377 31447 I appium  : FindElement command
+09-23 05:14:41.819 31377 31447 I appium  : method: 'id', selector: 'drawer_become_driver_button'
+09-23 05:14:41.819 31377 31447 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:14:41.852 31377 31447 I appium  : AppiumResponse: {"sessionId":"b7a3288b-0f99-4f58-bb1e-994e4b404861","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 05:14:42.165 31377 31447 I appium  : channel read: POST /session/b7a3288b-0f99-4f58-bb1e-994e4b404861/element
+09-23 05:14:42.166 31377 31447 I appium  : FindElement command
+09-23 05:14:42.167 31377 31447 I appium  : method: 'id', selector: 'drawer_become_driver_button'
+09-23 05:14:42.167 31377 31447 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:14:42.196 31377 31447 I appium  : AppiumResponse: {"sessionId":"b7a3288b-0f99-4f58-bb1e-994e4b404861","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 05:14:42.513 31377 31447 I appium  : channel read: POST /session/b7a3288b-0f99-4f58-bb1e-994e4b404861/element
+09-23 05:14:42.513 31377 31447 I appium  : FindElement command
+09-23 05:14:42.515 31377 31447 I appium  : method: 'id', selector: 'drawer_become_driver_button'
+09-23 05:14:42.515 31377 31447 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:14:42.552 31377 31447 I appium  : AppiumResponse: {"sessionId":"b7a3288b-0f99-4f58-bb1e-994e4b404861","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 05:14:42.869 31377 31447 I appium  : channel read: POST /session/b7a3288b-0f99-4f58-bb1e-994e4b404861/element
+09-23 05:14:42.870 31377 31447 I appium  : FindElement command
+09-23 05:14:42.871 31377 31447 I appium  : method: 'id', selector: 'drawer_become_driver_button'
+09-23 05:14:42.871 31377 31447 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:14:42.885  1566  1566 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.backup.GMS_MODULE_RESTORE dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+09-23 05:14:42.886  1566  1566 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+09-23 05:14:42.908 31377 31447 I appium  : AppiumResponse: {"sessionId":"b7a3288b-0f99-4f58-bb1e-994e4b404861","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 05:14:43.229 31377 31447 I appium  : channel read: POST /session/b7a3288b-0f99-4f58-bb1e-994e4b404861/element
+09-23 05:14:43.230 31377 31447 I appium  : FindElement command
+09-23 05:14:43.231 31377 31447 I appium  : method: 'id', selector: 'drawer_become_driver_button'
+09-23 05:14:43.231 31377 31447 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:14:43.251  1566  1566 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mobstore.service.START xflg=0x4 pkg=com.google.android.gms }
+09-23 05:14:43.263 31377 31447 I appium  : AppiumResponse: {"sessionId":"b7a3288b-0f99-4f58-bb1e-994e4b404861","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 05:14:43.277 31377 31447 I appium  : channel read: GET /session/b7a3288b-0f99-4f58-bb1e-994e4b404861/screenshot
+09-23 05:14:43.277 31377 31447 I appium  : CaptureScreenshot command
+09-23 05:14:43.302  1566  1566 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.audit.service.START xflg=0x4 pkg=com.google.android.gms }
+09-23 05:14:43.350  1566  1566 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+09-23 05:14:43.353 31506 31506 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+09-23 05:14:43.353 31506 31506 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. …[truncated]
+09-23 05:14:43.354 31506 31506 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+09-23 05:14:43.355   522  1119 E HwcComposer: getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+09-23 05:14:43.355   522  1119 E HWComposer: getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+09-23 05:14:43.366   219   219 I servicemanager: Caller(pid=31506,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:14:43.367   219   219 I servicemanager: Caller(pid=31506,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:14:43.368   219   219 I servicemanager: Caller(pid=31506,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+09-23 05:14:43.443 31377 31447 I appium  : AppiumResponse: {"sessionId":"b7a3288b-0f99-4f58-bb1e-994e4b404861","value":"iVBORw0KGgoAAAANSUhEUgAABDgAAAlgCAYAAABtGofVAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAACAASURBVHic7N13eFNl48bx+yRpoQtoC4ii …[truncated]

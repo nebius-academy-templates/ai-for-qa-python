@@ -1,0 +1,76 @@
+test_log Search_a_ride_then_check_order_history try 1
+scenario: Search a ride then check order history
+feature : E2E (appium-tests/features/ride_and_history_e2e.feature:4)
+step    : When I open Order history from the drawer (line 8)
+
+FAILURE : selenium.common.exceptions.TimeoutException: Message: could not open Order history from the drawer (tried for 10 second(s) with 300 milliseconds interval)
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+
+--- project stack frames ---
+  File "appium-tests/features/steps/drawer_steps.py", line 12, in _open_orders
+  File "appium-tests/sandbox_ui/actions/drawer_actions.py", line 18, in open_orders
+  File "appium-tests/sandbox_ui/pages/element.py", line 70, in retry_click
+
+--- failure artifacts ---
+screenshot  : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Search_a_ride_then_check_order_history-1790143605671.png
+logcat      : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Search_a_ride_then_check_order_history-1790143605671.logcat
+page source : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Search_a_ride_then_check_order_history-1790143605671.xml
+
+--- visible UI resource IDs ---
+android:id/content
+nav_become_driver
+nav_close
+nav_help
+nav_notifications
+nav_orders
+nav_profile_button
+nav_profile_name
+nav_profile_rating
+nav_settings
+
+--- logcat slice ---
+09-23 08:06:44.588   676   847 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 1726602886 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: le …[truncated]
+09-23 08:06:44.588   676   847 D WifiScoreCard: txRate: 1 txSpeed: 9
+09-23 08:06:44.588   676   847 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1145393462 RSSI -50 txSpeed -1
+09-23 08:06:44.588   676   847 D WifiClientModeImpl[8010:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=9 tx=0.1, 0.0, 0.0 rx=0.1 bcn=0 [on:0 tx:0 rx:0 period:3012] from scr …[truncated]
+09-23 08:06:44.600 17093 17118 I appium  : channel read: POST /session/ee0cc541-eac0-4b38-a424-a3421c24750f/element
+09-23 08:06:44.600 17093 17118 I appium  : FindElement command
+09-23 08:06:44.601 17093 17118 I appium  : method: 'id', selector: 'drawer_orders_item'
+09-23 08:06:44.601 17093 17118 I appium  : Waiting up to 10000ms for the device to idle
+09-23 08:06:44.623 17093 17118 I appium  : AppiumResponse: {"sessionId":"ee0cc541-eac0-4b38-a424-a3421c24750f","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 08:06:44.941 17093 17118 I appium  : channel read: POST /session/ee0cc541-eac0-4b38-a424-a3421c24750f/element
+09-23 08:06:44.941 17093 17118 I appium  : FindElement command
+09-23 08:06:44.942 17093 17118 I appium  : method: 'id', selector: 'drawer_orders_item'
+09-23 08:06:44.942 17093 17118 I appium  : Waiting up to 10000ms for the device to idle
+09-23 08:06:44.965 17093 17118 I appium  : AppiumResponse: {"sessionId":"ee0cc541-eac0-4b38-a424-a3421c24750f","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 08:06:45.279 17093 17118 I appium  : channel read: POST /session/ee0cc541-eac0-4b38-a424-a3421c24750f/element
+09-23 08:06:45.280 17093 17118 I appium  : FindElement command
+09-23 08:06:45.280 17093 17118 I appium  : method: 'id', selector: 'drawer_orders_item'
+09-23 08:06:45.280 17093 17118 I appium  : Waiting up to 10000ms for the device to idle
+09-23 08:06:45.300 17093 17118 I appium  : AppiumResponse: {"sessionId":"ee0cc541-eac0-4b38-a424-a3421c24750f","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 08:06:45.615 17093 17118 I appium  : channel read: POST /session/ee0cc541-eac0-4b38-a424-a3421c24750f/element
+09-23 08:06:45.616 17093 17118 I appium  : FindElement command
+09-23 08:06:45.616 17093 17118 I appium  : method: 'id', selector: 'drawer_orders_item'
+09-23 08:06:45.617 17093 17118 I appium  : Waiting up to 10000ms for the device to idle
+09-23 08:06:45.642 17093 17118 I appium  : AppiumResponse: {"sessionId":"ee0cc541-eac0-4b38-a424-a3421c24750f","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 08:06:45.960 17093 17118 I appium  : channel read: POST /session/ee0cc541-eac0-4b38-a424-a3421c24750f/element
+09-23 08:06:45.960 17093 17118 I appium  : FindElement command
+09-23 08:06:45.961 17093 17118 I appium  : method: 'id', selector: 'drawer_orders_item'
+09-23 08:06:45.961 17093 17118 I appium  : Waiting up to 10000ms for the device to idle
+09-23 08:06:45.985 17093 17118 I appium  : AppiumResponse: {"sessionId":"ee0cc541-eac0-4b38-a424-a3421c24750f","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 08:06:45.993 17093 17118 I appium  : channel read: GET /session/ee0cc541-eac0-4b38-a424-a3421c24750f/screenshot
+09-23 08:06:45.993 17093 17118 I appium  : CaptureScreenshot command
+09-23 08:06:46.033 17191 17191 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+09-23 08:06:46.033 17191 17191 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. …[truncated]
+09-23 08:06:46.033 17191 17191 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+09-23 08:06:46.036   522   760 E HwcComposer: getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+09-23 08:06:46.036   522   760 E HWComposer: getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+09-23 08:06:46.044   219   219 I servicemanager: Caller(pid=17191,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 08:06:46.045   219   219 I servicemanager: Caller(pid=17191,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 08:06:46.046   219   219 I servicemanager: Caller(pid=17191,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+09-23 08:06:46.104 17093 17118 I appium  : AppiumResponse: {"sessionId":"ee0cc541-eac0-4b38-a424-a3421c24750f","value":"iVBORw0KGgoAAAANSUhEUgAABDgAAAlgCAYAAABtGofVAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAACAASURBVHic7N13dFTV3sbx58wMgYRASKEo …[truncated]

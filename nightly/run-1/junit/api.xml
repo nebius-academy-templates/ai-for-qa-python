@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="4" skipped="0" tests="14" time="22.125" timestamp="2026-09-23T03:14:01.94414+00:00" hostname="runner-android-01"><testcase classname="api-tests.tests.test_api_smoke" name="test_valid_login_issues_working_token" time="0.670" /><testcase classname="api-tests.tests.test_order_history_pricing" name="test_seeded_history_totals_fifty_four_euros" time="1.268" /><testcase classname="api-tests.tests.test_order_history_pricing" name="test_history_total_grows_by_turquoise_fare" time="1.869"><failure message="AssertionError: assert 3699 == 3454&#10; +  where 3454 = Tariff(id=2, name='Turquoise', seats=4, price_cents=3454, category='Official taxi', available=True).price_cents&#10; +    where Tariff(id=2, name='Turquoise', seats=4, price_cents=3454, category='Official taxi', available=True) = testdata.TURQUOISE">new_client = &lt;function new_client.&lt;locals&gt;.create at 0x1076cf4c0&gt;
+
+    @allure.id("234")
+    @allure.title("History total grows by the Turquoise fare after a completed ride")
+    async def test_history_total_grows_by_turquoise_fare(new_client):
+        alice = await new_client()
+    
+        with allure.step("Order and complete a Turquoise ride"):
+            created = await alice.rides.create(testdata.FROM, testdata.TO, testdata.TURQUOISE.id)
+            assert created.status_code == 201
+            ride_id = created.body["id"]
+            completed = await alice.rides.complete(ride_id)
+            assert completed.status_code == 200
+    
+        with allure.step("The newest order carries the Turquoise fare and the total grows by it"):
+            actual = await alice.orders.list()
+            assert actual.status_code == 200
+            orders = actual.body["orders"]
+            assert len(orders) == len(testdata.SEEDED_ORDERS) + 1
+&gt;           assert orders[0]["price"] == testdata.TURQUOISE.price_cents
+E           AssertionError: assert 3699 == 3454
+E            +  where 3454 = Tariff(id=2, name='Turquoise', seats=4, price_cents=3454, category='Official taxi', available=True).price_cents
+E            +    where Tariff(id=2, name='Turquoise', seats=4, price_cents=3454, category='Official taxi', available=True) = testdata.TURQUOISE
+
+api-tests/tests/test_order_history_pricing.py:46: AssertionError</failure></testcase><testcase classname="api-tests.tests.test_order_history_pricing" name="test_cancelled_turquoise_ride_leaves_history_total_unchanged" time="1.864" /><testcase classname="api-tests.tests.test_region_availability" name="test_region_flips_with_the_sandbox_state" time="0.034" /><testcase classname="api-tests.tests.test_ride_lifecycle" name="test_completed_ride_appears_in_history" time="1.857" /><testcase classname="api-tests.tests.test_ride_lifecycle" name="test_cancelled_ride_does_not_appear_in_history" time="1.867" /><testcase classname="api-tests.tests.test_ride_lifecycle" name="test_driver_not_found_rejects_order" time="1.289" /><testcase classname="api-tests.tests.test_sandbox_control" name="test_reset_clears_an_enabled_state_in_this_session" time="0.031" /><testcase classname="api-tests.tests.test_sandbox_control" name="test_slow_backend_changes_latency_not_the_catalog" time="8.059" /><testcase classname="api-tests.tests.test_tariff_pricing" name="test_yellow_tariff_price_matches_catalog" time="0.646" /><testcase classname="api-tests.tests.test_tariff_pricing" name="test_turquoise_tariff_price_matches_catalog" time="0.643"><failure message="AssertionError: assert 3699 == 3454&#10; +  where 3454 = Tariff(id=2, name='Turquoise', seats=4, price_cents=3454, category='Official taxi', available=True).price_cents&#10; +    where Tariff(id=2, name='Turquoise', seats=4, price_cents=3454, category='Official taxi', available=True) = testdata.TURQUOISE">new_client = &lt;function new_client.&lt;locals&gt;.create at 0x107718e00&gt;
+
+    @allure.id("230")
+    @allure.title("Turquoise tariff is priced at 3454 cents")
+    async def test_turquoise_tariff_price_matches_catalog(new_client):
+        alice = await new_client()
+    
+        with allure.step("Ride options list the Turquoise tariff at the catalog price"):
+            actual = await alice.rides.options(testdata.FROM, testdata.TO)
+            assert actual.status_code == 200
+            [turquoise] = [option for option in actual.body["options"] if option["id"] == testdata.TURQUOISE.id]
+&gt;           assert turquoise["price"] == testdata.TURQUOISE.price_cents
+E           AssertionError: assert 3699 == 3454
+E            +  where 3454 = Tariff(id=2, name='Turquoise', seats=4, price_cents=3454, category='Official taxi', available=True).price_cents
+E            +    where Tariff(id=2, name='Turquoise', seats=4, price_cents=3454, category='Official taxi', available=True) = testdata.TURQUOISE
+
+api-tests/tests/test_tariff_pricing.py:31: AssertionError</failure></testcase><testcase classname="api-tests.tests.test_tariff_pricing" name="test_ordered_turquoise_ride_carries_catalog_price" time="0.642"><failure message="AssertionError: assert {'available':...rquoise', ...} == {'available':...rquoise', ...}&#10;  &#10;  Omitting 5 identical items, use -vv to show&#10;  Differing items:&#10;  {'price': 3699} != {'price': 3454}&#10;  Use -v to get more diff">new_client = &lt;function new_client.&lt;locals&gt;.create at 0x10771ad40&gt;
+
+    @allure.id("231")
+    @allure.title("An ordered Turquoise ride carries the catalog price")
+    async def test_ordered_turquoise_ride_carries_catalog_price(new_client):
+        alice = await new_client()
+    
+        with allure.step("Order the Turquoise tariff: a driver is found"):
+            actual = await alice.rides.create(testdata.FROM, testdata.TO, testdata.TURQUOISE.id)
+            assert actual.status_code == 201
+            assert actual.body["status"] == testdata.DRIVER_FOUND_STATUS
+&gt;           assert actual.body["option"] == testdata.TURQUOISE.wire()
+E           AssertionError: assert {'available':...rquoise', ...} == {'available':...rquoise', ...}
+E             
+E             Omitting 5 identical items, use -vv to show
+E             Differing items:
+E             {'price': 3699} != {'price': 3454}
+E             Use -v to get more diff
+
+api-tests/tests/test_tariff_pricing.py:43: AssertionError</failure></testcase><testcase classname="api-tests.tests.test_tariff_pricing" name="test_completed_turquoise_ride_is_billed_at_catalog_price" time="1.275"><failure message="AssertionError: assert 3699 == 3454&#10; +  where 3454 = Tariff(id=2, name='Turquoise', seats=4, price_cents=3454, category='Official taxi', available=True).price_cents&#10; +    where Tariff(id=2, name='Turquoise', seats=4, price_cents=3454, category='Official taxi', available=True) = testdata.TURQUOISE">new_client = &lt;function new_client.&lt;locals&gt;.create at 0x10771bb00&gt;
+
+    @allure.id("232")
+    @allure.title("A completed Turquoise ride is billed at the catalog price")
+    async def test_completed_turquoise_ride_is_billed_at_catalog_price(new_client):
+        alice = await new_client()
+    
+        with allure.step("Order the Turquoise tariff"):
+            actual = await alice.rides.create(testdata.FROM, testdata.TO, testdata.TURQUOISE.id)
+            assert actual.status_code == 201
+            ride_id = actual.body["id"]
+    
+        with allure.step("Complete the ride: the order is billed at the Turquoise price"):
+            actual = await alice.rides.complete(ride_id)
+            assert actual.status_code == 200
+            assert actual.body["ride"]["status"] == testdata.COMPLETED_STATUS
+&gt;           assert actual.body["order"]["price"] == testdata.TURQUOISE.price_cents
+E           AssertionError: assert 3699 == 3454
+E            +  where 3454 = Tariff(id=2, name='Turquoise', seats=4, price_cents=3454, category='Official taxi', available=True).price_cents
+E            +    where Tariff(id=2, name='Turquoise', seats=4, price_cents=3454, category='Official taxi', available=True) = testdata.TURQUOISE
+
+api-tests/tests/test_tariff_pricing.py:60: AssertionError</failure></testcase></testsuite></testsuites>

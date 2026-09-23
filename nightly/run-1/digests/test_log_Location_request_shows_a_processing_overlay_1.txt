@@ -1,0 +1,68 @@
+test_log Location_request_shows_a_processing_overlay try 1
+scenario: Location request shows a processing overlay
+feature : Onboarding (appium-tests/features/geo_onboarding.feature:5)
+step    : Given I reach location onboarding (line 6)
+
+FAILURE : AssertionError: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>
+
+--- project stack frames ---
+  File "appium-tests/features/steps/onboarding_steps.py", line 48, in _reach_geo
+  File "appium-tests/sandbox_ui/actions/onboarding_actions.py", line 72, in reach_geo
+  File "appium-tests/sandbox_ui/actions/onboarding_actions.py", line 58, in reach_passkey
+  File "appium-tests/sandbox_ui/actions/onboarding_actions.py", line 49, in reach_otp
+  File "appium-tests/sandbox_ui/actions/checks.py", line 6, in assert_equals
+
+--- failure artifacts ---
+screenshot  : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Location_request_shows_a_processing_overlay-1790133313566.png
+logcat      : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Location_request_shows_a_processing_overlay-1790133313566.logcat
+page source : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Location_request_shows_a_processing_overlay-1790133313566.xml
+
+--- visible UI resource IDs ---
+android:id/content
+otp_continue_button
+otp_hint
+otp_input
+otp_resend_button
+otp_title
+
+--- logcat slice ---
+09-23 05:15:13.862 32106 32131 I appium  : AppiumResponse: {"sessionId":"a600746c-7678-4976-8fb6-3a96792ff459","value":"true"}
+09-23 05:15:13.868 32106 32131 I appium  : channel read: POST /session/a600746c-7678-4976-8fb6-3a96792ff459/element
+09-23 05:15:13.868 32106 32131 I appium  : FindElement command
+09-23 05:15:13.868 32106 32131 I appium  : method: 'id', selector: 'otp_title'
+09-23 05:15:13.868 32106 32131 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:15:13.872   676  1704 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+09-23 05:15:13.875 32106 32131 I appium  : AppiumResponse: {"sessionId":"a600746c-7678-4976-8fb6-3a96792ff459","value":{"ELEMENT":"00000000-0000-04f4-0000-002100000004","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-04f4-0000-00210000 …[truncated]
+09-23 05:15:13.878 32106 32131 I appium  : channel read: GET /session/a600746c-7678-4976-8fb6-3a96792ff459/element/00000000-0000-04f4-0000-002100000004/attribute/displayed
+09-23 05:15:13.878 32106 32131 I appium  : GetElementAttribute command
+09-23 05:15:13.881 32106 32131 I appium  : AppiumResponse: {"sessionId":"a600746c-7678-4976-8fb6-3a96792ff459","value":"true"}
+09-23 05:15:13.884 32106 32131 I appium  : channel read: GET /session/a600746c-7678-4976-8fb6-3a96792ff459/element/00000000-0000-04f4-0000-002100000004/text
+09-23 05:15:13.884 32106 32131 I appium  : GetText command
+09-23 05:15:13.886 32106 32131 I appium  : AppiumResponse: {"sessionId":"a600746c-7678-4976-8fb6-3a96792ff459","value":"Enter the code from SMS"}
+09-23 05:15:13.889 32106 32131 I appium  : channel read: GET /session/a600746c-7678-4976-8fb6-3a96792ff459/screenshot
+09-23 05:15:13.889 32106 32131 I appium  : CaptureScreenshot command
+09-23 05:15:13.913   676   847 D WifiClientModeImpl[8010:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=6 freq=2437 RxLinkSpeed=2
+09-23 05:15:13.913   676   847 D WifiDataStall: tx tput in kbps: 37000
+09-23 05:15:13.913   676   847 D WifiDataStall: rx tput in kbps: 37000
+09-23 05:15:13.913   676   847 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+09-23 05:15:13.913   676   847 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+09-23 05:15:13.913   676   847 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+09-23 05:15:13.913   676   847 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+09-23 05:15:13.913   676   847 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+09-23 05:15:13.914   676   847 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+09-23 05:15:13.914   676   847 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+09-23 05:15:13.914   676   847 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+09-23 05:15:13.914   676   847 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+09-23 05:15:13.914   676   847 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 1726602886 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: le …[truncated]
+09-23 05:15:13.914   676   847 D WifiScoreCard: txRate: 2 txSpeed: 6
+09-23 05:15:13.914   676   847 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1145393462 RSSI -50 txSpeed -1
+09-23 05:15:13.914   676   847 D WifiClientModeImpl[8010:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=6 tx=1.5, 0.0, 0.0 rx=1.2 bcn=0 [on:0 tx:0 rx:0 period:3004] from scr …[truncated]
+09-23 05:15:13.924 32187 32187 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+09-23 05:15:13.924 32187 32187 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. …[truncated]
+09-23 05:15:13.925 32187 32187 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+09-23 05:15:13.929   522   937 E HwcComposer: getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+09-23 05:15:13.929   522   937 E HWComposer: getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+09-23 05:15:13.937   219   219 I servicemanager: Caller(pid=32187,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:15:13.938   219   219 I servicemanager: Caller(pid=32187,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:15:13.938   219   219 I servicemanager: Caller(pid=32187,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+09-23 05:15:14.002 32106 32131 I appium  : AppiumResponse: {"sessionId":"a600746c-7678-4976-8fb6-3a96792ff459","value":"iVBORw0KGgoAAAANSUhEUgAABDgAAAlgCAYAAABtGofVAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAACAASURBVHic7N13kNXlvfjxz9ldVpqNFXuk …[truncated]

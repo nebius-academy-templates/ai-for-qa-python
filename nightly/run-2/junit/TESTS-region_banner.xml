@@ -1,0 +1,31 @@
+<testsuite name="region_banner.Map" tests="2" errors="0" failures="0" skipped="0" time="4.222689" timestamp="2026-09-23T06:06:28.35075" hostname="runner-android-01"><testcase classname="region_banner.Map" name="Region banner shows and hides with the sandbox state" status="passed" time="1.212565"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:104
+  Scenario: Region banner shows and hides with the sandbox state
+    Given the map is ready ... passed in 1.109s
+    When I enable the sandbox state "region_unavailable" ... passed in 0.030s
+    Then the region banner is shown ... passed in 0.023s
+    When I disable the sandbox state "region_unavailable" ... passed in 0.031s
+    Then the region banner is gone ... passed in 0.020s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="region_banner.Map" name="Region banner does not block ride search" status="passed" time="3.010124"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:125
+  Scenario: Region banner does not block ride search
+    Given the map is ready ... passed in 1.114s
+    When I enable the sandbox state "region_unavailable" ... passed in 0.027s
+    Then the region banner is shown ... passed in 0.017s
+    When I search for the destination "Market Street" ... passed in 1.308s
+    Then the "Yellow" tariff shows its map price ... passed in 0.544s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase></testsuite>

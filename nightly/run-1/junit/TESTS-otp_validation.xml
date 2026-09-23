@@ -1,0 +1,53 @@
+<testsuite name="otp_validation.Onboarding" tests="3" errors="0" failures="2" skipped="0" time="5.28408" timestamp="2026-09-23T03:18:51.04646" hostname="runner-android-01"><testcase classname="otp_validation.Onboarding" name="Extra OTP digits beyond four are ignored" status="failed" time="1.559633"><failure type="AssertionError" message="OTP screen title ==&gt; expected: &lt;Enter the SMS code&gt; but was: &lt;Enter the code from SMS&gt;">
+<![CDATA[
+Failing step: And I submit the phone "999999999" and land on the OTP screen ... failed in 0.901s
+Location: appium-tests/features/otp_validation.feature:7
+Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:112
+  Scenario: Extra OTP digits beyond four are ignored
+    Given the app starts on phone login ... passed in 0.658s
+    And I submit the phone "999999999" and land on the OTP screen ... failed in 0.901s
+    When I confirm the code "123499" ... skipped in 0.000s
+    Then the passkey promo opens ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="otp_validation.Onboarding" name="Correct OTP after a wrong attempt signs in" status="passed" time="2.153095"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:113
+  Scenario: Correct OTP after a wrong attempt signs in
+    Given the app starts on phone login ... passed in 0.648s
+    When I submit a valid phone and a wrong OTP ... passed in 1.224s
+    Then the wrong OTP error is shown ... passed in 0.020s
+    When I clear the code and confirm the valid OTP ... passed in 0.249s
+    Then the passkey promo opens ... passed in 0.012s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="otp_validation.Onboarding" name="OTP resend is locked by a cooldown" status="failed" time="1.571352"><failure type="AssertionError" message="OTP screen title ==&gt; expected: &lt;Enter the SMS code&gt; but was: &lt;Enter the code from SMS&gt;">
+<![CDATA[
+Failing step: When I submit the phone "999999999" and land on the OTP screen ... failed in 0.915s
+Location: appium-tests/features/otp_validation.feature:22
+Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:114
+  Scenario: OTP resend is locked by a cooldown
+    Given the app starts on phone login ... passed in 0.656s
+    When I submit the phone "999999999" and land on the OTP screen ... failed in 0.915s
+    Then the OTP resend is locked by a cooldown ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase></testsuite>

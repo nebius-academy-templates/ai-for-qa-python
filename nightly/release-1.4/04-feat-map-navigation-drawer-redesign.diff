@@ -1,0 +1,86 @@
+commit 27eb463 feat(map): navigation drawer redesign
+Author: Mira Voss
+Date: 2026-09-22 20:15:00 +0200
+
+
+diff --git a/app/src/main/java/com/sandbox/qa/ui/MapScreen.kt b/app/src/main/java/com/sandbox/qa/ui/MapScreen.kt
+index 70c40ba..4bb8e5b 100644
+--- a/app/src/main/java/com/sandbox/qa/ui/MapScreen.kt
++++ b/app/src/main/java/com/sandbox/qa/ui/MapScreen.kt
+@@ -633,23 +633,23 @@ private fun DrawerContent(
+                         Modifier
+                             .weight(1f)
+                             .clickable(onClick = onOpenProfile)
+-                            .testTag("drawer_profile_button"),
++                            .testTag("nav_profile_button"),
+                 ) {
+                     Text(
+                         text = profileName,
+                         style = MaterialTheme.typography.headlineSmall,
+-                        modifier = Modifier.testTag("drawer_profile_name"),
++                        modifier = Modifier.testTag("nav_profile_name"),
+                     )
+                     Text(
+                         text = profileRating,
+                         style = MaterialTheme.typography.bodyMedium,
+                         color = MaterialTheme.colorScheme.onSurfaceVariant,
+-                        modifier = Modifier.testTag("drawer_profile_rating"),
++                        modifier = Modifier.testTag("nav_profile_rating"),
+                     )
+                 }
+                 IconButton(
+                     onClick = onClose,
+-                    modifier = Modifier.testTag("drawer_close_button"),
++                    modifier = Modifier.testTag("nav_close"),
+                 ) {
+                     Icon(Icons.Filled.Close, contentDescription = "Close menu")
+                 }
+@@ -661,13 +661,13 @@ private fun DrawerContent(
+                 label = { Text("Order history") },
+                 selected = false,
+                 onClick = onOpenOrders,
+-                modifier = Modifier.testTag("drawer_orders_item"),
++                modifier = Modifier.testTag("nav_orders"),
+             )
+             NavigationDrawerItem(
+                 label = { Text("Settings") },
+                 selected = false,
+                 onClick = onOpenSettings,
+-                modifier = Modifier.testTag("drawer_settings_item"),
++                modifier = Modifier.testTag("nav_settings"),
+             )
+             NavigationDrawerItem(
+                 label = {
+@@ -679,20 +679,20 @@ private fun DrawerContent(
+                                 text = unreadNotificationCount.toString(),
+                                 color = MaterialTheme.colorScheme.primary,
+                                 fontWeight = FontWeight.Bold,
+-                                modifier = Modifier.testTag("drawer_notifications_badge"),
++                                modifier = Modifier.testTag("nav_notifications_badge"),
+                             )
+                         }
+                     }
+                 },
+                 selected = false,
+                 onClick = onOpenNotifications,
+-                modifier = Modifier.testTag("drawer_notifications_item"),
++                modifier = Modifier.testTag("nav_notifications"),
+             )
+             NavigationDrawerItem(
+                 label = { Text("Help") },
+                 selected = false,
+                 onClick = onOpenSupport,
+-                modifier = Modifier.testTag("drawer_help_item"),
++                modifier = Modifier.testTag("nav_help"),
+             )
+             Spacer(Modifier.height(24.dp))
+             Button(
+@@ -700,7 +700,7 @@ private fun DrawerContent(
+                 modifier =
+                     Modifier
+                         .fillMaxWidth()
+-                        .testTag("drawer_become_driver_button"),
++                        .testTag("nav_become_driver"),
+             ) {
+                 Text("Become a driver")
+             }

@@ -1,0 +1,77 @@
+test_log Pull_to_refresh_clears_the_selected_tariff try 1
+scenario: Pull to refresh clears the selected tariff
+feature : Ride form (appium-tests/features/tariff_selection.feature:14)
+step    : And every tariff shows its catalog name and price (line 20)
+
+FAILURE : AssertionError: ride 2 price ==> expected: <~34.54 €> but was: <~36.99 €>
+
+--- project stack frames ---
+  File "appium-tests/features/steps/map_steps.py", line 23, in _tariffs_show_catalog
+  File "appium-tests/sandbox_ui/actions/map_actions.py", line 113, in assert_tariffs
+  File "appium-tests/sandbox_ui/actions/checks.py", line 6, in assert_equals
+
+--- failure artifacts ---
+screenshot  : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Pull_to_refresh_clears_the_selected_tariff-1790133686459.png
+logcat      : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Pull_to_refresh_clears_the_selected_tariff-1790133686459.logcat
+page source : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Pull_to_refresh_clears_the_selected_tariff-1790133686459.xml
+
+--- visible UI resource IDs ---
+android:id/content
+map_from_field
+map_menu_button
+map_to_field
+ride_name_1
+ride_name_2
+ride_name_3
+ride_option_1
+ride_option_2
+ride_option_3
+ride_price_1
+ride_price_2
+ride_price_3
+rides_list
+rides_loading
+rides_pull_hint
+rides_pull_to_refresh
+
+--- logcat slice ---
+09-23 05:21:26.757  9607  9632 I appium  : AppiumResponse: {"sessionId":"33291af3-795f-4d1b-b130-50ec2d063ce8","value":"Turquoise"}
+09-23 05:21:26.760  9607  9632 I appium  : channel read: POST /session/33291af3-795f-4d1b-b130-50ec2d063ce8/element
+09-23 05:21:26.760  9607  9632 I appium  : FindElement command
+09-23 05:21:26.760  9607  9632 I appium  : method: 'id', selector: 'ride_price_2'
+09-23 05:21:26.760  9607  9632 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:21:26.770  9607  9632 I appium  : AppiumResponse: {"sessionId":"33291af3-795f-4d1b-b130-50ec2d063ce8","value":{"ELEMENT":"00000000-0000-065f-0000-007300000004","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-065f-0000-00730000 …[truncated]
+09-23 05:21:26.772  9607  9632 I appium  : channel read: GET /session/33291af3-795f-4d1b-b130-50ec2d063ce8/element/00000000-0000-065f-0000-007300000004/attribute/displayed
+09-23 05:21:26.772  9607  9632 I appium  : GetElementAttribute command
+09-23 05:21:26.774  9607  9632 I appium  : AppiumResponse: {"sessionId":"33291af3-795f-4d1b-b130-50ec2d063ce8","value":"true"}
+09-23 05:21:26.776  9607  9632 I appium  : channel read: GET /session/33291af3-795f-4d1b-b130-50ec2d063ce8/element/00000000-0000-065f-0000-007300000004/text
+09-23 05:21:26.776  9607  9632 I appium  : GetText command
+09-23 05:21:26.778  9607  9632 I appium  : AppiumResponse: {"sessionId":"33291af3-795f-4d1b-b130-50ec2d063ce8","value":"~36.99 €"}
+09-23 05:21:26.780  9607  9632 I appium  : channel read: GET /session/33291af3-795f-4d1b-b130-50ec2d063ce8/screenshot
+09-23 05:21:26.780  9607  9632 I appium  : CaptureScreenshot command
+09-23 05:21:26.790   676   847 D WifiClientModeImpl[8010:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=48 freq=2437 RxLinkSpeed=2
+09-23 05:21:26.790   676   847 D WifiDataStall: tx tput in kbps: 37000
+09-23 05:21:26.790   676   847 D WifiDataStall: rx tput in kbps: 37000
+09-23 05:21:26.790   676   847 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+09-23 05:21:26.790   676   847 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+09-23 05:21:26.790   676   847 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+09-23 05:21:26.790   676   847 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+09-23 05:21:26.790   676   847 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+09-23 05:21:26.791   676   847 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+09-23 05:21:26.791   676   847 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+09-23 05:21:26.791   676   847 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+09-23 05:21:26.791   676   847 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+09-23 05:21:26.791   676   847 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 1726602886 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: le …[truncated]
+09-23 05:21:26.791   676   847 D WifiScoreCard: txRate: 4 txSpeed: 48
+09-23 05:21:26.791   676   847 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1145393462 RSSI -50 txSpeed 48
+09-23 05:21:26.791   676   847 D WifiClientModeImpl[8010:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=48 tx=3.0, 0.0, 0.0 rx=2.8 bcn=0 [on:0 tx:0 rx:0 period:3000] from sc …[truncated]
+09-23 05:21:26.809  9711  9711 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+09-23 05:21:26.809  9711  9711 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. …[truncated]
+09-23 05:21:26.810  9711  9711 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+09-23 05:21:26.811   522   760 E HwcComposer: getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+09-23 05:21:26.811   522   760 E HWComposer: getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+09-23 05:21:26.819   219   219 I servicemanager: Caller(pid=9711,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:21:26.820   219   219 I servicemanager: Caller(pid=9711,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:21:26.820   219   219 I servicemanager: Caller(pid=9711,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+09-23 05:21:26.840  1072  1244 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+09-23 05:21:26.880  9607  9632 I appium  : AppiumResponse: {"sessionId":"33291af3-795f-4d1b-b130-50ec2d063ce8","value":"iVBORw0KGgoAAAANSUhEUgAABDgAAAlgCAYAAABtGofVAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAACAASURBVHic7N15WNTl/v/x18CACyIKmmsu …[truncated]

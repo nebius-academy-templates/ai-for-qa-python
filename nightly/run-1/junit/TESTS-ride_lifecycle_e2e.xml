@@ -1,0 +1,100 @@
+<testsuite name="ride_lifecycle_e2e.E2E" tests="3" errors="1" failures="2" skipped="0" time="41.17569" timestamp="2026-09-23T03:20:53.50369" hostname="runner-android-01"><testcase classname="ride_lifecycle_e2e.E2E" name="Complete a ride and see it in order history" status="failed" time="24.565579"><failure type="AssertionError" message="ride 2 price ==&gt; expected: &lt;~34.54 €&gt; but was: &lt;~36.99 €&gt;">
+<![CDATA[
+Failing step: Then every tariff shows its catalog name and price ... failed in 0.073s
+Location: appium-tests/features/ride_lifecycle_e2e.feature:11
+Assertion Failed: ride 2 price ==> expected: <~34.54 €> but was: <~36.99 €>]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:128
+  Scenario: Complete a ride and see it in order history
+    Given I search for the destination "Market Street" ... passed in 2.415s
+    When I order the "Yellow" tariff and a driver is found ... passed in 3.027s
+    Then the driver is found and the ride can be completed ... passed in 0.039s
+    When I complete the ride ... passed in 0.061s
+    Then the Yellow ride is completed at its history price ... passed in 18.424s
+    When I return home after the ride ... passed in 0.526s
+    Then every tariff shows its catalog name and price ... failed in 0.073s
+    When I open Order history from the drawer ... skipped in 0.000s
+    Then order 4 is the Yellow ride at its history price ... skipped in 0.000s
+    When I tap Back on Order history ... skipped in 0.000s
+    Then the ride form is shown with the side drawer closed ... skipped in 0.000s
+    When I order the "Yellow" tariff and a driver is found ... skipped in 0.000s
+    And I complete the ride ... skipped in 0.000s
+    Then the Yellow ride is completed at its history price ... skipped in 0.000s
+    When I book another ride and a driver is found ... skipped in 0.000s
+    Then the driver is found and the ride can be completed ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="ride_lifecycle_e2e.E2E" name="Cancel a ride without adding it to order history" status="failed" time="11.557817"><error type="TimeoutException" message="Message: waiting for visibility of element located by AppiumBy.id: rides_list (tried for 10 second(s) with 500 milliseconds interval)&#10;Stacktrace:&#10;NoSuchElementError: An element could not be located on the page using the given search parameters.&#10;    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)&#10;    at processTicksAndRejections (node:internal/process/task_queues:105:5)&#10;    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)&#10;    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)">
+<![CDATA[
+Failing step: Given I search for the destination "Market Street" ... failed in 11.558s
+Location: appium-tests/features/ride_lifecycle_e2e.feature:24
+Traceback (most recent call last):
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+    match.run(runner.context)
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+    self.func(context, *args, **kwargs)
+  File "appium-tests/features/steps/map_steps.py", line 18, in _search_destination
+    map_actions.search_destination(destination)
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/map_actions.py", line 38, in search_destination
+    map_page.rides_list.wait_for()
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+    return self._wait(timeout).until(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: waiting for visibility of element located by AppiumBy.id: rides_list (tried for 10 second(s) with 500 milliseconds interval)
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:129
+  Scenario: Cancel a ride without adding it to order history
+    Given I search for the destination "Market Street" ... failed in 11.558s
+    When I order the "Yellow" tariff and a driver is found ... skipped in 0.000s
+    And I cancel the ride ... skipped in 0.000s
+    Then the ride is cancelled and the tariff list is back ... skipped in 0.000s
+    When I open the side drawer ... skipped in 0.000s
+    Then the drawer shows 2 unread notifications ... skipped in 0.000s
+    When I open Notifications from the drawer ... skipped in 0.000s
+    Then notification 2 is an unread "Ride cancelled" update ... skipped in 0.000s
+    When I go back to the ride form from Notifications ... skipped in 0.000s
+    And I open Order history from the drawer ... skipped in 0.000s
+    Then order history shows the past order prices ... skipped in 0.000s
+    And order 4 is not in order history ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="ride_lifecycle_e2e.E2E" name="No driver found returns to the tariff list" status="failed" time="5.052295"><failure type="AssertionError" message="ride 2 price ==&gt; expected: &lt;~34.54 €&gt; but was: &lt;~36.99 €&gt;">
+<![CDATA[
+Failing step: And every tariff shows its catalog name and price ... failed in 0.087s
+Location: appium-tests/features/ride_lifecycle_e2e.feature:43
+Assertion Failed: ride 2 price ==> expected: <~34.54 €> but was: <~36.99 €>]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:132
+  Scenario: No driver found returns to the tariff list
+    Given I search for the destination "Market Street" ... passed in 2.352s
+    When I enable the sandbox state "driver_not_found" ... passed in 0.027s
+    And I order the "Yellow" tariff while no driver is available ... passed in 1.399s
+    Then the driver search reports no cars and the tariff list is back ... passed in 1.187s
+    And every tariff shows its catalog name and price ... failed in 0.087s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase></testsuite>

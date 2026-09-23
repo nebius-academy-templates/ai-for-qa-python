@@ -1,0 +1,20 @@
+commit 6ccd937 test: harden OTP transition after staging smoke flake (agent-flow PR #73)
+Author: agent-flow[bot]
+Date: 2026-09-22 22:30:00 +0200
+
+
+diff --git a/appium-tests/sandbox_ui/actions/onboarding_actions.py b/appium-tests/sandbox_ui/actions/onboarding_actions.py
+index 7d35aab..97a489e 100644
+--- a/appium-tests/sandbox_ui/actions/onboarding_actions.py
++++ b/appium-tests/sandbox_ui/actions/onboarding_actions.py
+@@ -44,8 +44,9 @@ def reach_otp(phone: str = testdata.PHONE) -> None:
+     phone_login_page.title.wait_for()
+     phone_login_page.phone_input.send_keys(phone)
+     device.hide_keyboard()
+-    phone_login_page.continue_button.click()
++    phone_login_page.continue_button.retry_click(message="could not submit the phone form")
+     otp_page.title.wait_for()
++    assert_equals("Enter the SMS code", otp_page.title.text, "OTP screen title")
+ 
+ 
+ def await_otp_screen() -> None:

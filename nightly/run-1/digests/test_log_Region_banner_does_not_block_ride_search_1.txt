@@ -1,0 +1,74 @@
+test_log Region_banner_does_not_block_ride_search try 1
+scenario: Region banner does not block ride search
+feature : Map (appium-tests/features/region_banner.feature:12)
+step    : When I search for the destination "Market Street" (line 16)
+
+FAILURE : selenium.common.exceptions.WebDriverException: Message: An unknown server-side error occurred while processing the command. Original error: Could not proxy command to the remote server. Original error: socket hang up
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: Could not proxy command to the remote server. Original error: socket hang up
+    at UIA2Proxy.command (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/jsonwp-proxy/proxy.js:350:13)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.doFindElementOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/lib/commands/find.js:40:5)
+    at doFind (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:47:17)
+    at wrappedCondFn (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/timeout.ts:141:14)
+    at spin (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/asyncbox/lib/asyncbox.js:219:20)
+    at waitForCondition (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/asyncbox/lib/asyncbox.js:236:10)
+    at AndroidUiautomator2Driver.implicitWaitForCondition (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/timeout.ts:143:12)
+    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:70:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+
+--- project stack frames ---
+  File "appium-tests/features/steps/map_steps.py", line 18, in _search_destination
+  File "appium-tests/sandbox_ui/actions/map_actions.py", line 38, in search_destination
+  File "appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+
+--- failure artifacts ---
+screenshot  : (missing)
+logcat      : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Region_banner_does_not_block_ride_search-1790133581926.logcat
+page source : (missing)
+
+--- visible UI resource IDs ---
+(no page source: ArtifactsOnFailure left no XML for this test)
+
+--- logcat slice ---
+09-23 05:19:42.233  7890  7900 W Binder  : 	at android.os.Binder.execTransactInternal(Binder.java:1426)
+09-23 05:19:42.233  7890  7900 W Binder  : 	at android.os.Binder.execTransact(Binder.java:1365)
+09-23 05:19:42.233   676  1015 I AppsFilter: interaction: PackageSetting{eaa3183 com.sandbox.qa/10216} -> PackageSetting{8872d38 io.appium.uiautomator2.server/10215} BLOCKED
+09-23 05:19:42.233   676  1015 I AppsFilter: interaction: PackageSetting{d603134 io.appium.settings/10213} -> PackageSetting{8872d38 io.appium.uiautomator2.server/10215} BLOCKED
+09-23 05:19:42.234  7890  7890 I app_process: System.exit called, status: 0
+09-23 05:19:42.234  7890  7890 I AndroidRuntime: VM exiting with result code 0.
+09-23 05:19:42.239  1072  1072 D CarrierSvcBindHelper: onHandleForceStop: [io.appium.uiautomator2.server]
+09-23 05:19:42.239  1072  1072 D CarrierSvcBindHelper: No carrier app for: 0
+09-23 05:19:42.241   676   882 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_RESTARTED on user 0
+09-23 05:19:42.241   676   882 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10215 package io.appium.uiautomator2.server isStopped true
+09-23 05:19:42.242   676  1015 E IPCThreadState: Binder transaction failure. id: 965153, BR_*: 29189, error: -3 (No such process)
+09-23 05:19:42.242   676  1015 W ActivityManager: pid 676 system sent binder code 1 with flags 1 to frozen apps and got error -32
+09-23 05:19:42.242   676  1015 D ActivityManager: Too many transaction errors, throttling freezer binder callback.
+09-23 05:19:42.242   676  1015 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+09-23 05:19:42.243   676  1015 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+09-23 05:19:42.243   676  1015 V UiAutomationManager: UiAutomation service owner died
+09-23 05:19:42.243   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:19:42.243   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:19:42.243   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:19:42.244   676  1015 V ActivityManager: Got obituary of 7902:io.appium.uiautomator2.server
+09-23 05:19:42.244   531   531 I adbd    : Remote process closed the socket (on MSG_PEEK)
+09-23 05:19:42.244   464   464 I Zygote  : Process 7902 exited due to signal 9 (Killed)
+09-23 05:19:42.245   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:19:42.245   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:19:42.245   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:19:42.245  1619  2194 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+09-23 05:19:42.245   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:19:42.245   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:19:42.245   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:19:42.245   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:19:42.245   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:19:42.245   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:19:42.244  1015  1015 I binder_alloc: 7902: binder_alloc_buf, no vma
+09-23 05:19:42.244  1015  1015 I binder  : cannot allocate buffer: vma cleared, target dead or dying
+09-23 05:19:42.244  1015  1015 I binder  : 676:1015 transaction async to 7902:0 failed 965153/29189/-3, size 192-0 line 3548
+09-23 05:19:42.246   676   738 I libprocessgroup: Removed cgroup /sys/fs/cgroup/apps/uid_10215/pid_7902
+09-23 05:19:42.246   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:19:42.246   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:19:42.246   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:19:42.247   676   676 W IPCThreadState: Sending oneway calls to frozen process.

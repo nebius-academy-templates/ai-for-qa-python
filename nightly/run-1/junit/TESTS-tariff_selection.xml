@@ -1,0 +1,45 @@
+<testsuite name="tariff_selection.Ride form" tests="2" errors="0" failures="2" skipped="0" time="7.287796" timestamp="2026-09-23T03:21:26.80574" hostname="runner-android-01"><testcase classname="tariff_selection.Ride form" name="Choosing a tariff changes the single selected option" status="failed" time="3.775198"><failure type="AssertionError" message="ride 2 price ==&gt; expected: &lt;~34.54 €&gt; but was: &lt;~36.99 €&gt;">
+<![CDATA[
+Failing step: And every tariff shows its catalog name and price ... failed in 0.085s
+Location: appium-tests/features/tariff_selection.feature:9
+Assertion Failed: ride 2 price ==> expected: <~34.54 €> but was: <~36.99 €>]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:115
+  Scenario: Choosing a tariff changes the single selected option
+    Given I search for the destination "Market Street" ... passed in 2.389s
+    When I select the "Yellow" tariff ... passed in 1.218s
+    Then only the "Yellow" tariff is selected ... passed in 0.065s
+    And the destination shows "Market Street" ... passed in 0.018s
+    And every tariff shows its catalog name and price ... failed in 0.085s
+    When I select the "Turquoise" tariff ... skipped in 0.000s
+    Then only the "Turquoise" tariff is selected ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="tariff_selection.Ride form" name="Pull to refresh clears the selected tariff" status="failed" time="3.512599"><failure type="AssertionError" message="ride 2 price ==&gt; expected: &lt;~34.54 €&gt; but was: &lt;~36.99 €&gt;">
+<![CDATA[
+Failing step: And every tariff shows its catalog name and price ... failed in 0.081s
+Location: appium-tests/features/tariff_selection.feature:20
+Assertion Failed: ride 2 price ==> expected: <~34.54 €> but was: <~36.99 €>]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:116
+  Scenario: Pull to refresh clears the selected tariff
+    Given I search for the destination "Market Street" ... passed in 2.393s
+    When I select the "Yellow" tariff ... passed in 0.708s
+    Then only the "Yellow" tariff is selected ... passed in 0.058s
+    When I pull down to refresh the tariffs ... passed in 0.212s
+    Then no tariff is selected ... passed in 0.060s
+    And every tariff shows its catalog name and price ... failed in 0.081s
+    And there is no Find offers button ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase></testsuite>

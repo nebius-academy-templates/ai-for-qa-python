@@ -1,0 +1,66 @@
+<testsuite name="tariff_selection.Ride form" tests="2" errors="1" failures="1" skipped="0" time="14.911242" timestamp="2026-09-23T06:08:33.32155" hostname="runner-android-01"><testcase classname="tariff_selection.Ride form" name="Choosing a tariff changes the single selected option" status="failed" time="3.275683"><failure type="AssertionError" message="ride 2 price ==&gt; expected: &lt;~34.54 €&gt; but was: &lt;~36.99 €&gt;">
+<![CDATA[
+Failing step: And every tariff shows its catalog name and price ... failed in 0.088s
+Location: appium-tests/features/tariff_selection.feature:9
+Assertion Failed: ride 2 price ==> expected: <~34.54 €> but was: <~36.99 €>]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:115
+  Scenario: Choosing a tariff changes the single selected option
+    Given I search for the destination "Market Street" ... passed in 2.380s
+    When I select the "Yellow" tariff ... passed in 0.715s
+    Then only the "Yellow" tariff is selected ... passed in 0.074s
+    And the destination shows "Market Street" ... passed in 0.020s
+    And every tariff shows its catalog name and price ... failed in 0.088s
+    When I select the "Turquoise" tariff ... skipped in 0.000s
+    Then only the "Turquoise" tariff is selected ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="tariff_selection.Ride form" name="Pull to refresh clears the selected tariff" status="failed" time="11.635559"><error type="TimeoutException" message="Message: waiting for visibility of element located by AppiumBy.id: rides_list (tried for 10 second(s) with 500 milliseconds interval)&#10;Stacktrace:&#10;NoSuchElementError: An element could not be located on the page using the given search parameters.&#10;    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)&#10;    at processTicksAndRejections (node:internal/process/task_queues:105:5)&#10;    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)&#10;    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)">
+<![CDATA[
+Failing step: Given I search for the destination "Market Street" ... failed in 11.636s
+Location: appium-tests/features/tariff_selection.feature:15
+Traceback (most recent call last):
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+    match.run(runner.context)
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+    self.func(context, *args, **kwargs)
+  File "appium-tests/features/steps/map_steps.py", line 18, in _search_destination
+    map_actions.search_destination(destination)
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/map_actions.py", line 38, in search_destination
+    map_page.rides_list.wait_for()
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+    return self._wait(timeout).until(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: waiting for visibility of element located by AppiumBy.id: rides_list (tried for 10 second(s) with 500 milliseconds interval)
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:116
+  Scenario: Pull to refresh clears the selected tariff
+    Given I search for the destination "Market Street" ... failed in 11.636s
+    When I select the "Yellow" tariff ... skipped in 0.000s
+    Then only the "Yellow" tariff is selected ... skipped in 0.000s
+    When I pull down to refresh the tariffs ... skipped in 0.000s
+    Then no tariff is selected ... skipped in 0.000s
+    And every tariff shows its catalog name and price ... skipped in 0.000s
+    And there is no Find offers button ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase></testsuite>

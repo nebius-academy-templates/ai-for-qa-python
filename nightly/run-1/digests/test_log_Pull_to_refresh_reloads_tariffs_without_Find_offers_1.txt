@@ -1,0 +1,73 @@
+test_log Pull_to_refresh_reloads_tariffs_without_Find_offers try 1
+scenario: Pull to refresh reloads tariffs without Find offers
+feature : Map (appium-tests/features/map_search.feature:58)
+step    : Given I search for the destination "Market Street" (line 59)
+
+FAILURE : selenium.common.exceptions.TimeoutException: Message: waiting for visibility of element located by AppiumBy.id: rides_list (tried for 10 second(s) with 500 milliseconds interval)
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+
+--- project stack frames ---
+  File "appium-tests/features/steps/map_steps.py", line 18, in _search_destination
+  File "appium-tests/sandbox_ui/actions/map_actions.py", line 38, in search_destination
+  File "appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+
+--- failure artifacts ---
+screenshot  : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Pull_to_refresh_reloads_tariffs_without_Find_offers-1790133424131.png
+logcat      : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Pull_to_refresh_reloads_tariffs_without_Find_offers-1790133424131.logcat
+page source : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Pull_to_refresh_reloads_tariffs_without_Find_offers-1790133424131.xml
+
+--- visible UI resource IDs ---
+android:id/content
+map_from_field
+map_menu_button
+map_to_field
+rides_loading
+rides_pull_hint
+rides_pull_to_refresh
+
+--- logcat slice ---
+09-23 05:17:02.179   676   847 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1145393462 RSSI -50 txSpeed -1
+09-23 05:17:02.179   676   847 D WifiClientModeImpl[8010:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=1 tx=0.3, 0.0, 0.0 rx=0.2 bcn=0 [on:0 tx:0 rx:0 period:3011] from scr …[truncated]
+09-23 05:17:02.217  3645  3671 I appium  : channel read: POST /session/5061f778-5d99-47ee-ac51-c46c0c7112d2/element
+09-23 05:17:02.217  3645  3671 I appium  : FindElement command
+09-23 05:17:02.219  3645  3671 I appium  : method: 'id', selector: 'rides_list'
+09-23 05:17:02.219  3645  3671 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:17:02.258  3645  3671 I appium  : AppiumResponse: {"sessionId":"5061f778-5d99-47ee-ac51-c46c0c7112d2","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 05:17:02.769  3645  3671 I appium  : channel read: POST /session/5061f778-5d99-47ee-ac51-c46c0c7112d2/element
+09-23 05:17:02.769  3645  3671 I appium  : FindElement command
+09-23 05:17:02.770  3645  3671 I appium  : method: 'id', selector: 'rides_list'
+09-23 05:17:02.770  3645  3671 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:17:02.782  3645  3671 I appium  : AppiumResponse: {"sessionId":"5061f778-5d99-47ee-ac51-c46c0c7112d2","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 05:17:03.302  3645  3671 I appium  : channel read: POST /session/5061f778-5d99-47ee-ac51-c46c0c7112d2/element
+09-23 05:17:03.302  3645  3671 I appium  : FindElement command
+09-23 05:17:03.305  3645  3671 I appium  : method: 'id', selector: 'rides_list'
+09-23 05:17:03.305  3645  3671 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:17:03.337  3645  3671 I appium  : AppiumResponse: {"sessionId":"5061f778-5d99-47ee-ac51-c46c0c7112d2","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 05:17:03.855  3645  3671 I appium  : channel read: POST /session/5061f778-5d99-47ee-ac51-c46c0c7112d2/element
+09-23 05:17:03.856  3645  3671 I appium  : FindElement command
+09-23 05:17:03.860  3645  3671 I appium  : method: 'id', selector: 'rides_list'
+09-23 05:17:03.860  3645  3671 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:17:03.863   471   471 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+09-23 05:17:03.895  3645  3671 I appium  : AppiumResponse: {"sessionId":"5061f778-5d99-47ee-ac51-c46c0c7112d2","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 05:17:04.415  3645  3671 I appium  : channel read: POST /session/5061f778-5d99-47ee-ac51-c46c0c7112d2/element
+09-23 05:17:04.415  3645  3671 I appium  : FindElement command
+09-23 05:17:04.416  3645  3671 I appium  : method: 'id', selector: 'rides_list'
+09-23 05:17:04.416  3645  3671 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:17:04.447  3645  3671 I appium  : AppiumResponse: {"sessionId":"5061f778-5d99-47ee-ac51-c46c0c7112d2","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 05:17:04.455  3645  3671 I appium  : channel read: GET /session/5061f778-5d99-47ee-ac51-c46c0c7112d2/screenshot
+09-23 05:17:04.455  3645  3671 I appium  : CaptureScreenshot command
+09-23 05:17:04.514  1566  1566 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.backup.GMS_MODULE_RESTORE dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+09-23 05:17:04.528  3741  3741 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+09-23 05:17:04.528  3741  3741 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. …[truncated]
+09-23 05:17:04.528  3741  3741 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+09-23 05:17:04.533   522   760 E HwcComposer: getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+09-23 05:17:04.533   522   760 E HWComposer: getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+09-23 05:17:04.538   219   219 I servicemanager: Caller(pid=3741,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:17:04.543   219   219 I servicemanager: Caller(pid=3741,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:17:04.544   219   219 I servicemanager: Caller(pid=3741,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+09-23 05:17:04.613  3645  3671 I appium  : AppiumResponse: {"sessionId":"5061f778-5d99-47ee-ac51-c46c0c7112d2","value":"iVBORw0KGgoAAAANSUhEUgAABDgAAAlgCAYAAABtGofVAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAACAASURBVHic7N15WNTl/v/x18CIC67grqUg …[truncated]

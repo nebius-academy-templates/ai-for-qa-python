@@ -1,0 +1,64 @@
+<testsuite name="phone_login_validation.Onboarding" tests="4" errors="0" failures="2" skipped="0" time="5.309079" timestamp="2026-09-23T06:06:13.98441" hostname="runner-android-01"><testcase classname="phone_login_validation.Onboarding" name="Short phone shows a validation error" status="passed" time="1.477926"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:108
+  Scenario: Short phone shows a validation error
+    Given the app starts on phone login ... passed in 0.641s
+    When I submit the phone "1234567" ... passed in 0.808s
+    Then the phone validation error is shown ... passed in 0.029s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="phone_login_validation.Onboarding" name="Phone input keeps digits only" status="passed" time="0.682543"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:109
+  Scenario: Phone input keeps digits only
+    Given the app starts on phone login ... passed in 0.629s
+    When I type "abc123-45.678" into the phone field ... passed in 0.034s
+    Then the phone field shows only the digits "12345678" ... passed in 0.019s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="phone_login_validation.Onboarding" name="Eight digit phone opens the OTP screen" status="failed" time="1.546491"><failure type="AssertionError" message="OTP screen title ==&gt; expected: &lt;Enter the SMS code&gt; but was: &lt;Enter the code from SMS&gt;">
+<![CDATA[
+Failing step: When I submit the phone "12345678" and land on the OTP screen ... failed in 0.917s
+Location: appium-tests/features/phone_login_validation.feature:19
+Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:110
+  Scenario: Eight digit phone opens the OTP screen
+    Given the app starts on phone login ... passed in 0.630s
+    When I submit the phone "12345678" and land on the OTP screen ... failed in 0.917s
+    Then the OTP screen is shown ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="phone_login_validation.Onboarding" name="Phone form is empty after returning from OTP" status="failed" time="1.602119"><failure type="AssertionError" message="OTP screen title ==&gt; expected: &lt;Enter the SMS code&gt; but was: &lt;Enter the code from SMS&gt;">
+<![CDATA[
+Failing step: And I submit the phone "999999999" and land on the OTP screen ... failed in 0.966s
+Location: appium-tests/features/phone_login_validation.feature:25
+Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:111
+  Scenario: Phone form is empty after returning from OTP
+    Given the app starts on phone login ... passed in 0.636s
+    And I submit the phone "999999999" and land on the OTP screen ... failed in 0.966s
+    When I press system back ... skipped in 0.000s
+    Then the phone form is empty ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase></testsuite>

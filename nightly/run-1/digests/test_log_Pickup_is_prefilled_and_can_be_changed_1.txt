@@ -1,0 +1,74 @@
+test_log Pickup_is_prefilled_and_can_be_changed try 1
+scenario: Pickup is prefilled and can be changed
+feature : Map (appium-tests/features/map_search.feature:4)
+step    : And I search for the destination "Market Street" (line 8)
+
+FAILURE : selenium.common.exceptions.WebDriverException: Message: An unknown server-side error occurred while processing the command. Original error: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+    at UIA2Proxy.command (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/jsonwp-proxy/proxy.js:350:13)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.doFindElementOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/lib/commands/find.js:40:5)
+    at doFind (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:47:17)
+    at wrappedCondFn (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/timeout.ts:141:14)
+    at spin (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/asyncbox/lib/asyncbox.js:219:20)
+    at waitForCondition (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/asyncbox/lib/asyncbox.js:236:10)
+    at AndroidUiautomator2Driver.implicitWaitForCondition (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/timeout.ts:143:12)
+    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:70:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+
+--- project stack frames ---
+  File "appium-tests/features/steps/map_steps.py", line 18, in _search_destination
+  File "appium-tests/sandbox_ui/actions/map_actions.py", line 38, in search_destination
+  File "appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+
+--- failure artifacts ---
+screenshot  : (missing)
+logcat      : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Pickup_is_prefilled_and_can_be_changed-1790133327944.logcat
+page source : (missing)
+
+--- visible UI resource IDs ---
+(no page source: ArtifactsOnFailure left no XML for this test)
+
+--- logcat slice ---
+09-23 05:15:27.765   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:15:27.765   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:15:27.765   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:15:27.765   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:15:27.765   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:15:27.765   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:15:27.765   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:15:27.766   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:15:27.766   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:15:27.766   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:15:27.766   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:15:27.766   676   676 W IPCThreadState: Sending oneway calls to frozen process.
+09-23 05:15:27.766   676   676 D BatterySaverPolicy: accessibility changed to false, updating policy.
+09-23 05:15:27.766  1619  1972 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+09-23 05:15:27.767   952   952 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+09-23 05:15:27.767  1619  2294 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+09-23 05:15:27.767  1087  1087 D SsBaseTemplateCard: No text view can be set up
+09-23 05:15:27.767  1619  1972 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+09-23 05:15:27.767  1087  1087 D SsBaseTemplateCard: Passed-in item info is null
+09-23 05:15:27.767  1087  1087 D SsBaseTemplateCard: Passed-in item info is null
+09-23 05:15:27.767  1087  1087 D SsBaseTemplateCard: Passed-in item info is null
+09-23 05:15:27.767  1087  1087 I SsBaseTemplateCard: Secondary card pane is null
+09-23 05:15:27.767  1619  1972 I AiAiEcho: EchoTargets: 
+09-23 05:15:27.767  1619  1972 I AiAiEcho: Filtered by AiAi flag check: 
+09-23 05:15:27.767  1619  1972 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+09-23 05:15:27.767  1619  1972 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+09-23 05:15:27.767  1619  1972 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+09-23 05:15:27.767  1619  1972 I AiAiEcho: EchoTargets: 
+09-23 05:15:27.767  1619  1972 I AiAiEcho: Filtered by AiAi flag check: 
+09-23 05:15:27.767  1619  1972 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+09-23 05:15:27.767  1619  1972 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+09-23 05:15:27.767  1619  1972 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+09-23 05:15:27.767   952   952 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+09-23 05:15:27.767  1619  1972 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+09-23 05:15:27.768  1087  1087 D SsBaseTemplateCard: No text view can be set up
+09-23 05:15:27.768  1087  1087 D SsBaseTemplateCard: Passed-in item info is null
+09-23 05:15:27.768  1087  1087 D SsBaseTemplateCard: Passed-in item info is null
+09-23 05:15:27.768  1087  1087 D SsBaseTemplateCard: Passed-in item info is null
+09-23 05:15:27.768  1087  1087 I SsBaseTemplateCard: Secondary card pane is null
+09-23 05:15:27.817  1566  1566 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS xflg=0x4 pkg=com.google.android.gms }

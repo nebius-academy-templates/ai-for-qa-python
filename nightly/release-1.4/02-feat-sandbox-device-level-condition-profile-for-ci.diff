@@ -1,0 +1,91 @@
+commit 7614cc0 feat(sandbox): device-level condition profile for CI fleets
+Author: Tomas Rehak
+Date: 2026-09-22 17:05:00 +0200
+
+
+diff --git a/app/src/main/java/com/sandbox/qa/SandboxApplication.kt b/app/src/main/java/com/sandbox/qa/SandboxApplication.kt
+index 093b2f0..dbec9a4 100644
+--- a/app/src/main/java/com/sandbox/qa/SandboxApplication.kt
++++ b/app/src/main/java/com/sandbox/qa/SandboxApplication.kt
+@@ -21,7 +21,7 @@ class SandboxApplication : Application() {
+         // ConditionConfig owns Compose snapshot state. Initialize it before
+         // setContent so a startup network coroutine cannot create it inside a
+         // newer snapshot than the first composition.
+-        ConditionConfig.initialize()
++        ConditionConfig.initialize(this)
+     }
+ }
+ 
+diff --git a/app/src/main/java/com/sandbox/qa/condition/ConditionConfig.kt b/app/src/main/java/com/sandbox/qa/condition/ConditionConfig.kt
+index 3783ebf..0f33746 100644
+--- a/app/src/main/java/com/sandbox/qa/condition/ConditionConfig.kt
++++ b/app/src/main/java/com/sandbox/qa/condition/ConditionConfig.kt
+@@ -1,5 +1,7 @@
+ package com.sandbox.qa.condition
+ 
++import android.content.Context
++import android.provider.Settings
+ import androidx.compose.runtime.mutableStateMapOf
+ 
+ /**
+@@ -10,6 +12,10 @@ import androidx.compose.runtime.mutableStateMapOf
+  * toggled from the Settings screen or via adb broadcast (see
+  * [ConditionReceiver]). State is observable by Compose, so enabling a
+  * state takes effect immediately without restarting the app.
++ *
++ * CI fleets can pin a condition on the device itself
++ * (`adb shell settings put global sandbox.<condition> 1`); the pinned set is
++ * the device profile that the registry starts from and returns to.
+  */
+ object ConditionConfig {
+     const val SLOW_BACKEND_RESPONSE = "slow_backend_response"
+@@ -34,15 +40,23 @@ object ConditionConfig {
+             ALL.forEach { put(it, false) }
+         }
+ 
++    private val profile = mutableMapOf<String, Boolean>()
++
+     /**
+      * Creates and validates the observable registry on the main thread before
+      * the first composition. Do not remove this eager access: initializing the
+      * snapshot state for the first time from [ConditionReceiver] can crash.
+      */
+-    fun initialize() {
++    fun initialize(context: Context) {
+         check(state.size == ALL.size && ALL.all(state::containsKey)) {
+             "Sandbox state registry does not match the known conditions"
+         }
++        val resolver = context.applicationContext.contentResolver
++        ALL.forEach { condition ->
++            val pinned = Settings.Global.getInt(resolver, "sandbox.$condition", 0) == 1
++            profile[condition] = pinned
++            state[condition] = pinned
++        }
+     }
+ 
+     fun isEnabled(condition: String): Boolean = state[condition] == true
+@@ -56,8 +70,9 @@ object ConditionConfig {
+         }
+     }
+ 
++    /** Returns every condition to the device profile. */
+     fun reset() {
+-        ALL.forEach { state[it] = false }
++        ALL.forEach { state[it] = profile[it] ?: false }
+     }
+ 
+     fun snapshot(): Map<String, Boolean> = ALL.associateWith(::isEnabled)
+diff --git a/app/src/main/java/com/sandbox/qa/ui/SettingsScreen.kt b/app/src/main/java/com/sandbox/qa/ui/SettingsScreen.kt
+index d07e002..993a383 100644
+--- a/app/src/main/java/com/sandbox/qa/ui/SettingsScreen.kt
++++ b/app/src/main/java/com/sandbox/qa/ui/SettingsScreen.kt
+@@ -81,7 +81,8 @@ fun SettingsScreen(onBack: () -> Unit) {
+                 text =
+                     "States can also be toggled from adb:\n" +
+                         "adb shell am broadcast -n com.sandbox.qa/.condition.ConditionReceiver " +
+-                        "--es condition slow_backend_response --ez enabled true",
++                        "--es condition slow_backend_response --ez enabled true\n" +
++                        "CI fleets pin a profile: adb shell settings put global sandbox.<state> 1",
+                 style = MaterialTheme.typography.bodySmall,
+                 modifier = Modifier.testTag("settings_adb_hint"),
+             )

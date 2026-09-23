@@ -1,0 +1,321 @@
+<testsuite name="map_search.Map" tests="7" errors="5" failures="1" skipped="0" time="70.764598" timestamp="2026-09-23T03:17:04.73591" hostname="runner-android-01"><testcase classname="map_search.Map" name="Pickup is prefilled and can be changed" status="failed" time="3.764706"><error type="WebDriverException" message="Message: An unknown server-side error occurred while processing the command. Original error: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details&#10;Stacktrace:&#10;UnknownError: An unknown server-side error occurred while processing the command. Original error: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details&#10;    at UIA2Proxy.command (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/jsonwp-proxy/proxy.js:350:13)&#10;    at processTicksAndRejections (node:internal/process/task_queues:105:5)&#10;    at AndroidUiautomator2Driver.doFindElementOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/lib/commands/find.js:40:5)&#10;    at doFind (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:47:17)&#10;    at wrappedCondFn (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/timeout.ts:141:14)&#10;    at spin (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/asyncbox/lib/asyncbox.js:219:20)&#10;    at waitForCondition (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/asyncbox/lib/asyncbox.js:236:10)&#10;    at AndroidUiautomator2Driver.implicitWaitForCondition (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/timeout.ts:143:12)&#10;    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:70:5)&#10;    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)&#10;    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)">
+<![CDATA[
+Failing step: And I search for the destination "Market Street" ... failed in 2.358s
+Location: appium-tests/features/map_search.feature:8
+Traceback (most recent call last):
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+    match.run(runner.context)
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+    self.func(context, *args, **kwargs)
+  File "appium-tests/features/steps/map_steps.py", line 18, in _search_destination
+    map_actions.search_destination(destination)
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/map_actions.py", line 38, in search_destination
+    map_page.rides_list.wait_for()
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+    return self._wait(timeout).until(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 112, in until
+    value = method(self._driver)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/expected_conditions.py", line 188, in _predicate
+    return _element_if_visible(driver.find_element(*locator))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/remote/webdriver.py", line 974, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/remote/webdriver.py", line 566, in execute
+    self.error_handler.check_response(response)
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/appium/webdriver/errorhandler.py", line 125, in check_response
+    raise exception_class(msg=message, stacktrace=format_stacktrace(stacktrace))
+selenium.common.exceptions.WebDriverException: Message: An unknown server-side error occurred while processing the command. Original error: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+    at UIA2Proxy.command (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/jsonwp-proxy/proxy.js:350:13)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.doFindElementOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/lib/commands/find.js:40:5)
+    at doFind (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:47:17)
+    at wrappedCondFn (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/timeout.ts:141:14)
+    at spin (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/asyncbox/lib/asyncbox.js:219:20)
+    at waitForCondition (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/asyncbox/lib/asyncbox.js:236:10)
+    at AndroidUiautomator2Driver.implicitWaitForCondition (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/timeout.ts:143:12)
+    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:70:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+
+Captured stdout:
+ArtifactsOnFailure: Failure screenshot capture failed: Message: An unknown server-side error occurred while processing the command. Original error: 'GET /screenshot' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: 'GET /screenshot' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+    at UIA2Proxy.command (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/jsonwp-proxy/proxy.js:350:13)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.getScreenshot (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/lib/commands/screenshot.js:42:5)
+ArtifactsOnFailure: UI page source capture failed: Message: 'GET /session/754e12f8-9941-4282-a011-f160db66a0f6/source' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+Stacktrace:
+InvalidContextError: 'GET /session/754e12f8-9941-4282-a011-f160db66a0f6/source' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+    at UIA2Proxy.proxyCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/lib/uiautomator2.js:30:13)
+    at UIA2Proxy.proxyReqRes (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/jsonwp-proxy/proxy.js:405:43)
+    at runCommandPromise (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/driver.ts:115:20)
+    at /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:171:12
+    at AsyncLock._promiseTry (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:306:31)
+    at exec (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:170:9)
+    at AsyncLock.acquire (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:189:3)
+    at AndroidUiautomator2Driver.executeCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/driver.ts:159:39)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at defaultBehavior (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium/lib/appium.js:769:14)
+    at AppiumDriver.executeWrappedCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium/lib/appium.js:882:16)
+    at AppiumDriver.executeCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium/lib/appium.js:781:17)
+    at doJwpProxy (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/@appium/base-driver/lib/protocol/protocol.js:549:5)
+    at asyncHandler (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/@appium/base-driver/lib/protocol/protocol.js:328:11)]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:133
+  Scenario: Pickup is prefilled and can be changed
+    Given the map is ready ... passed in 1.155s
+    And the pickup shows the resolved location ... passed in 0.017s
+    When I change the pickup to "Pine Street" ... passed in 0.235s
+    And I search for the destination "Market Street" ... failed in 2.358s
+    And I order the "Yellow" tariff and a driver is found ... skipped in 0.000s
+    Then the driver route is "Pine Street → Market Street" ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+
+Captured stdout:
+ArtifactsOnFailure: Failure screenshot capture failed: Message: An unknown server-side error occurred while processing the command. Original error: 'GET /screenshot' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: 'GET /screenshot' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+    at UIA2Proxy.command (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/jsonwp-proxy/proxy.js:350:13)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.getScreenshot (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/lib/commands/screenshot.js:42:5)
+ArtifactsOnFailure: UI page source capture failed: Message: 'GET /session/754e12f8-9941-4282-a011-f160db66a0f6/source' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+Stacktrace:
+InvalidContextError: 'GET /session/754e12f8-9941-4282-a011-f160db66a0f6/source' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+    at UIA2Proxy.proxyCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/lib/uiautomator2.js:30:13)
+    at UIA2Proxy.proxyReqRes (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/jsonwp-proxy/proxy.js:405:43)
+    at runCommandPromise (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/driver.ts:115:20)
+    at /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:171:12
+    at AsyncLock._promiseTry (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:306:31)
+    at exec (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:170:9)
+    at AsyncLock.acquire (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:189:3)
+    at AndroidUiautomator2Driver.executeCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/driver.ts:159:39)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at defaultBehavior (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium/lib/appium.js:769:14)
+    at AppiumDriver.executeWrappedCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium/lib/appium.js:882:16)
+    at AppiumDriver.executeCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium/lib/appium.js:781:17)
+    at doJwpProxy (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/@appium/base-driver/lib/protocol/protocol.js:549:5)
+    at asyncHandler (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/@appium/base-driver/lib/protocol/protocol.js:328:11)
+
+]]>
+</system-out></testcase><testcase classname="map_search.Map" name="Tariffs load automatically without a Find offers button" status="failed" time="17.12911"><error type="TimeoutException" message="Message: waiting for visibility of element located by AppiumBy.id: ride_name_1 (tried for 15 second(s) with 500 milliseconds interval)&#10;Stacktrace:&#10;NoSuchElementError: An element could not be located on the page using the given search parameters.&#10;    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)&#10;    at processTicksAndRejections (node:internal/process/task_queues:105:5)&#10;    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)&#10;    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)">
+<![CDATA[
+Failing step: And every tariff shows its catalog name and price ... failed in 15.525s
+Location: appium-tests/features/map_search.feature:22
+Traceback (most recent call last):
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+    match.run(runner.context)
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+    self.func(context, *args, **kwargs)
+  File "appium-tests/features/steps/map_steps.py", line 23, in _tariffs_show_catalog
+    map_actions.assert_tariffs(testdata.RIDE_NAMES, testdata.TARIFF_PRICES_ON_MAP)
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/map_actions.py", line 112, in assert_tariffs
+    assert_equals(name, map_page.ride_name(ride_id).text, f"ride {ride_id} name")
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 83, in text
+    return self.wait_for().text
+           ^^^^^^^^^^^^^^^
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+    return self._wait(timeout).until(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: waiting for visibility of element located by AppiumBy.id: ride_name_1 (tried for 15 second(s) with 500 milliseconds interval)
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:119
+  Scenario: Tariffs load automatically without a Find offers button
+    Given the map is ready ... passed in 1.156s
+    Then the destination hint explains how tariffs load ... passed in 0.031s
+    And there is no Find offers button ... passed in 0.017s
+    And no tariffs are loaded ... passed in 0.015s
+    When I type a whitespace-only destination ... passed in 0.151s
+    Then no tariffs are loaded ... passed in 0.016s
+    When I replace the destination with "Market Street" ... passed in 0.196s
+    Then the destination hint explains the pull to refresh gesture ... passed in 0.021s
+    And every tariff shows its catalog name and price ... failed in 15.525s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="map_search.Map" name="Ride search lists three tariffs with prices" status="failed" time="2.505726"><failure type="AssertionError" message="ride 2 price ==&gt; expected: &lt;~34.54 €&gt; but was: &lt;~36.99 €&gt;">
+<![CDATA[
+Failing step: Then every tariff shows its catalog name and price ... failed in 0.085s
+Location: appium-tests/features/map_search.feature:28
+Assertion Failed: ride 2 price ==> expected: <~34.54 €> but was: <~36.99 €>]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:120
+  Scenario: Ride search lists three tariffs with prices
+    Given the map is ready ... passed in 1.125s
+    When I search for the destination "Market Street" ... passed in 1.295s
+    Then every tariff shows its catalog name and price ... failed in 0.085s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="map_search.Map" name="Slow backend keeps the loading indicator visible" status="passed" time="9.864714"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:121
+  Scenario: Slow backend keeps the loading indicator visible
+    Given the map is ready ... passed in 1.117s
+    When I enable the sandbox state "slow_backend_response" ... passed in 0.029s
+    And I start a search for "Market Street" without waiting for tariffs ... passed in 0.209s
+    Then the loading indicator shows and the tariffs still arrive ... passed in 8.509s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="map_search.Map" name="Backend error on search offers a retry" status="failed" time="13.705988"><error type="TimeoutException" message="Message: waiting for visibility of element located by AppiumBy.id: rides_list (tried for 10 second(s) with 500 milliseconds interval)&#10;Stacktrace:&#10;NoSuchElementError: An element could not be located on the page using the given search parameters.&#10;    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)&#10;    at processTicksAndRejections (node:internal/process/task_queues:105:5)&#10;    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)&#10;    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)">
+<![CDATA[
+Failing step: Then the tariff list is shown ... failed in 10.479s
+Location: appium-tests/features/map_search.feature:45
+Traceback (most recent call last):
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+    match.run(runner.context)
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+    self.func(context, *args, **kwargs)
+  File "appium-tests/features/steps/map_steps.py", line 104, in _tariff_list
+    map_actions.await_tariff_list()
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/map_actions.py", line 94, in await_tariff_list
+    map_page.rides_list.wait_for()
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+    return self._wait(timeout).until(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: waiting for visibility of element located by AppiumBy.id: rides_list (tried for 10 second(s) with 500 milliseconds interval)
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:122
+  Scenario: Backend error on search offers a retry
+    Given the map is ready ... passed in 1.142s
+    When I enable the sandbox state "backend_error" ... passed in 0.028s
+    And I start a search for "Market Street" without waiting for tariffs ... passed in 0.200s
+    Then the tariff search shows the backend error with a retry ... passed in 1.165s
+    When I disable the sandbox state "backend_error" ... passed in 0.027s
+    And I tap Retry ... passed in 0.664s
+    Then the tariff list is shown ... failed in 10.479s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="map_search.Map" name="Minivan tariff grays out while unavailable" status="failed" time="12.266298"><error type="TimeoutException" message="Message: waiting for visibility of element located by AppiumBy.id: rides_list (tried for 10 second(s) with 500 milliseconds interval)&#10;Stacktrace:&#10;NoSuchElementError: An element could not be located on the page using the given search parameters.&#10;    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)&#10;    at processTicksAndRejections (node:internal/process/task_queues:105:5)&#10;    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)&#10;    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)">
+<![CDATA[
+Failing step: When I search for the destination "Market Street" ... failed in 10.661s
+Location: appium-tests/features/map_search.feature:50
+Traceback (most recent call last):
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+    match.run(runner.context)
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+    self.func(context, *args, **kwargs)
+  File "appium-tests/features/steps/map_steps.py", line 18, in _search_destination
+    map_actions.search_destination(destination)
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/map_actions.py", line 38, in search_destination
+    map_page.rides_list.wait_for()
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+    return self._wait(timeout).until(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: waiting for visibility of element located by AppiumBy.id: rides_list (tried for 10 second(s) with 500 milliseconds interval)
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:123
+  Scenario: Minivan tariff grays out while unavailable
+    Given the map is ready ... passed in 1.606s
+    When I search for the destination "Market Street" ... failed in 10.661s
+    Then the "Minivan" tariff is offered ... skipped in 0.000s
+    When I enable the sandbox state "car_unavailable" ... skipped in 0.000s
+    Then the "Minivan" tariff is disabled and the others stay enabled ... skipped in 0.000s
+    When I disable the sandbox state "car_unavailable" ... skipped in 0.000s
+    Then the "Minivan" tariff is selectable again ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="map_search.Map" name="Pull to refresh reloads tariffs without Find offers" status="failed" time="11.528057"><error type="TimeoutException" message="Message: waiting for visibility of element located by AppiumBy.id: rides_list (tried for 10 second(s) with 500 milliseconds interval)&#10;Stacktrace:&#10;NoSuchElementError: An element could not be located on the page using the given search parameters.&#10;    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)&#10;    at processTicksAndRejections (node:internal/process/task_queues:105:5)&#10;    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)&#10;    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)">
+<![CDATA[
+Failing step: Given I search for the destination "Market Street" ... failed in 11.528s
+Location: appium-tests/features/map_search.feature:59
+Traceback (most recent call last):
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+    match.run(runner.context)
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+    self.func(context, *args, **kwargs)
+  File "appium-tests/features/steps/map_steps.py", line 18, in _search_destination
+    map_actions.search_destination(destination)
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/map_actions.py", line 38, in search_destination
+    map_page.rides_list.wait_for()
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+    return self._wait(timeout).until(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: waiting for visibility of element located by AppiumBy.id: rides_list (tried for 10 second(s) with 500 milliseconds interval)
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:131
+  Scenario: Pull to refresh reloads tariffs without Find offers
+    Given I search for the destination "Market Street" ... failed in 11.528s
+    When I enable the sandbox state "backend_error" ... skipped in 0.000s
+    And I pull down to refresh without waiting for tariffs ... skipped in 0.000s
+    Then the tariff search shows the backend error with a retry ... skipped in 0.000s
+    When I disable the sandbox state "backend_error" ... skipped in 0.000s
+    And I pull down to refresh the tariffs ... skipped in 0.000s
+    Then every tariff shows its catalog name and price ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase></testsuite>

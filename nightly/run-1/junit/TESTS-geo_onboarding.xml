@@ -1,0 +1,41 @@
+<testsuite name="geo_onboarding.Onboarding" tests="2" errors="0" failures="2" skipped="0" time="3.066042" timestamp="2026-09-23T03:15:20.04456" hostname="runner-android-01"><testcase classname="geo_onboarding.Onboarding" name="Location request shows a processing overlay" status="failed" time="1.547889"><failure type="AssertionError" message="OTP screen title ==&gt; expected: &lt;Enter the SMS code&gt; but was: &lt;Enter the code from SMS&gt;">
+<![CDATA[
+Failing step: Given I reach location onboarding ... failed in 1.548s
+Location: appium-tests/features/geo_onboarding.feature:6
+Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:117
+  Scenario: Location request shows a processing overlay
+    Given I reach location onboarding ... failed in 1.548s
+    When I start the location request and the processing overlay appears ... skipped in 0.000s
+    Then the map is ready ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="geo_onboarding.Onboarding" name="Backend error keeps the user on location onboarding" status="failed" time="1.518153"><failure type="AssertionError" message="OTP screen title ==&gt; expected: &lt;Enter the SMS code&gt; but was: &lt;Enter the code from SMS&gt;">
+<![CDATA[
+Failing step: Given I reach location onboarding ... failed in 1.518s
+Location: appium-tests/features/geo_onboarding.feature:12
+Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:118
+  Scenario: Backend error keeps the user on location onboarding
+    Given I reach location onboarding ... failed in 1.518s
+    When I enable the sandbox state "backend_error" ... skipped in 0.000s
+    And I start the location request ... skipped in 0.000s
+    Then the location error is shown and I stay on location onboarding ... skipped in 0.000s
+    When I disable the sandbox state "backend_error" ... skipped in 0.000s
+    And I start the location request ... skipped in 0.000s
+    Then the ride form opens ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase></testsuite>

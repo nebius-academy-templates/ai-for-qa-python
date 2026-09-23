@@ -1,0 +1,54 @@
+<testsuite name="onboarding_smoke.Onboarding" tests="3" errors="0" failures="2" skipped="0" time="5.449057" timestamp="2026-09-23T03:17:41.15647" hostname="runner-android-01"><testcase classname="onboarding_smoke.Onboarding" name="Full onboarding opens the map" status="failed" time="2.100799"><failure type="AssertionError" message="OTP screen title ==&gt; expected: &lt;Enter the SMS code&gt; but was: &lt;Enter the code from SMS&gt;">
+<![CDATA[
+Failing step: When I submit the phone "999999999" and land on the OTP screen ... failed in 1.437s
+Location: appium-tests/features/onboarding_smoke.feature:7
+Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:101
+  Scenario: Full onboarding opens the map
+    Given the app starts on phone login ... passed in 0.664s
+    When I submit the phone "999999999" and land on the OTP screen ... failed in 1.437s
+    And I confirm the valid OTP and land on the passkey promo ... skipped in 0.000s
+    And I skip the passkey promo and land on location onboarding ... skipped in 0.000s
+    And I enable location and land on the ride form ... skipped in 0.000s
+    Then the map is ready ... skipped in 0.000s
+    And the pickup shows the resolved location ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="onboarding_smoke.Onboarding" name="Wrong OTP shows an error" status="passed" time="1.803565"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:102
+  Scenario: Wrong OTP shows an error
+    Given the app starts on phone login ... passed in 0.654s
+    When I submit a valid phone and a wrong OTP ... passed in 1.129s
+    Then the wrong OTP error is shown ... passed in 0.021s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="onboarding_smoke.Onboarding" name="Ride options show prices after search" status="failed" time="1.544693"><failure type="AssertionError" message="OTP screen title ==&gt; expected: &lt;Enter the SMS code&gt; but was: &lt;Enter the code from SMS&gt;">
+<![CDATA[
+Failing step: Given I complete onboarding to the map ... failed in 1.545s
+Location: appium-tests/features/onboarding_smoke.feature:22
+Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>]]>
+</failure><system-out>
+<![CDATA[
+@scenario.begin
+
+  @allure.id:103
+  Scenario: Ride options show prices after search
+    Given I complete onboarding to the map ... failed in 1.545s
+    When I search for the destination "Market Street" ... skipped in 0.000s
+    Then the "Yellow" tariff shows its map price ... skipped in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase></testsuite>

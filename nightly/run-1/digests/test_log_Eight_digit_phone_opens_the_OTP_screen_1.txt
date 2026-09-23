@@ -1,0 +1,66 @@
+test_log Eight_digit_phone_opens_the_OTP_screen try 1
+scenario: Eight digit phone opens the OTP screen
+feature : Onboarding (appium-tests/features/phone_login_validation.feature:17)
+step    : When I submit the phone "12345678" and land on the OTP screen (line 19)
+
+FAILURE : AssertionError: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>
+
+--- project stack frames ---
+  File "appium-tests/features/steps/onboarding_steps.py", line 18, in _reach_otp
+  File "appium-tests/sandbox_ui/actions/onboarding_actions.py", line 49, in reach_otp
+  File "appium-tests/sandbox_ui/actions/checks.py", line 6, in assert_equals
+
+--- failure artifacts ---
+screenshot  : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Eight_digit_phone_opens_the_OTP_screen-1790133562288.png
+logcat      : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Eight_digit_phone_opens_the_OTP_screen-1790133562288.logcat
+page source : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Eight_digit_phone_opens_the_OTP_screen-1790133562288.xml
+
+--- visible UI resource IDs ---
+android:id/content
+otp_continue_button
+otp_hint
+otp_input
+otp_resend_button
+otp_title
+
+--- logcat slice ---
+09-23 05:19:21.919  7196  7221 I appium  : channel read: POST /session/0773f8cf-182b-42a2-be85-275b6330422c/element/00000000-0000-05f1-0000-001c00000004/click
+09-23 05:19:21.919  7196  7221 I appium  : Click command
+09-23 05:19:21.922  7196  7221 I DisplayManager: Implicitly registering for refresh rate
+09-23 05:19:21.966  7196  7221 W GestureController: Gestures took longer than expected (45ms >> 16ms), device might be in a busy state.
+09-23 05:19:21.966  7196  7221 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:19:22.036   676  2096 D CoreBackPreview: Window{c814860 u0 com.sandbox.qa/com.sandbox.qa.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b1b82ab, mPriority=0 …[truncated]
+09-23 05:19:22.395   676  1704 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+09-23 05:19:22.574  7196  7221 I appium  : AppiumResponse: {"sessionId":"0773f8cf-182b-42a2-be85-275b6330422c","value":null}
+09-23 05:19:22.579  7196  7221 I appium  : channel read: POST /session/0773f8cf-182b-42a2-be85-275b6330422c/element
+09-23 05:19:22.579  7196  7221 I appium  : FindElement command
+09-23 05:19:22.579  7196  7221 I appium  : method: 'id', selector: 'otp_title'
+09-23 05:19:22.579  7196  7221 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:19:22.585  7196  7221 I appium  : AppiumResponse: {"sessionId":"0773f8cf-182b-42a2-be85-275b6330422c","value":{"ELEMENT":"00000000-0000-05f1-0000-002100000004","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-05f1-0000-00210000 …[truncated]
+09-23 05:19:22.588  7196  7221 I appium  : channel read: GET /session/0773f8cf-182b-42a2-be85-275b6330422c/element/00000000-0000-05f1-0000-002100000004/attribute/displayed
+09-23 05:19:22.589  7196  7221 I appium  : GetElementAttribute command
+09-23 05:19:22.591  7196  7221 I appium  : AppiumResponse: {"sessionId":"0773f8cf-182b-42a2-be85-275b6330422c","value":"true"}
+09-23 05:19:22.594  7196  7221 I appium  : channel read: POST /session/0773f8cf-182b-42a2-be85-275b6330422c/element
+09-23 05:19:22.594  7196  7221 I appium  : FindElement command
+09-23 05:19:22.594  7196  7221 I appium  : method: 'id', selector: 'otp_title'
+09-23 05:19:22.595  7196  7221 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:19:22.598  7196  7221 I appium  : AppiumResponse: {"sessionId":"0773f8cf-182b-42a2-be85-275b6330422c","value":{"ELEMENT":"00000000-0000-05f1-0000-002100000004","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-05f1-0000-00210000 …[truncated]
+09-23 05:19:22.600  7196  7221 I appium  : channel read: GET /session/0773f8cf-182b-42a2-be85-275b6330422c/element/00000000-0000-05f1-0000-002100000004/attribute/displayed
+09-23 05:19:22.601  7196  7221 I appium  : GetElementAttribute command
+09-23 05:19:22.603  7196  7221 I appium  : AppiumResponse: {"sessionId":"0773f8cf-182b-42a2-be85-275b6330422c","value":"true"}
+09-23 05:19:22.605  7196  7221 I appium  : channel read: GET /session/0773f8cf-182b-42a2-be85-275b6330422c/element/00000000-0000-05f1-0000-002100000004/text
+09-23 05:19:22.605  7196  7221 I appium  : GetText command
+09-23 05:19:22.608  7196  7221 I appium  : AppiumResponse: {"sessionId":"0773f8cf-182b-42a2-be85-275b6330422c","value":"Enter the code from SMS"}
+09-23 05:19:22.611  7196  7221 I appium  : channel read: GET /session/0773f8cf-182b-42a2-be85-275b6330422c/screenshot
+09-23 05:19:22.611  7196  7221 I appium  : CaptureScreenshot command
+09-23 05:19:22.652  7287  7287 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+09-23 05:19:22.652  7287  7287 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. …[truncated]
+09-23 05:19:22.652  7287  7287 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+09-23 05:19:22.655   522   937 E HwcComposer: getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+09-23 05:19:22.655   522   937 E HWComposer: getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+09-23 05:19:22.663   219   219 I servicemanager: Caller(pid=7287,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:19:22.664   219   219 I servicemanager: Caller(pid=7287,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:19:22.664   219   219 I servicemanager: Caller(pid=7287,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+09-23 05:19:22.703   461   530 I netd    : tetherGetStats() -> {[]} <0.61ms>
+09-23 05:19:22.704   461   530 I netd    : bandwidthSetGlobalAlert(2097152) <0.13ms>
+09-23 05:19:22.725  7196  7221 I appium  : AppiumResponse: {"sessionId":"0773f8cf-182b-42a2-be85-275b6330422c","value":"iVBORw0KGgoAAAANSUhEUgAABDgAAAlgCAYAAABtGofVAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAACAASURBVHic7N13lJXVvfjh75kZhqp0UVEp …[truncated]

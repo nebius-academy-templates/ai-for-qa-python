@@ -1,0 +1,1012 @@
+2026-09-23T03:14:00.00000Z ##[group]Build stable APK
+2026-09-23T03:14:00.00031Z [command]./gradlew :app:assembleStableDebug
+2026-09-23T03:14:01.53466Z > Task :app:preBuild UP-TO-DATE
+2026-09-23T03:14:01.53480Z > Task :app:preStableDebugBuild UP-TO-DATE
+2026-09-23T03:14:01.53483Z > Task :app:mergeStableDebugNativeDebugMetadata NO-SOURCE
+2026-09-23T03:14:01.53484Z > Task :app:generateStableDebugBuildConfig UP-TO-DATE
+2026-09-23T03:14:01.53485Z > Task :app:generateStableDebugResources UP-TO-DATE
+2026-09-23T03:14:01.53485Z > Task :app:packageStableDebugResources UP-TO-DATE
+2026-09-23T03:14:01.62802Z > Task :app:processStableDebugNavigationResources UP-TO-DATE
+2026-09-23T03:14:01.62812Z > Task :app:parseStableDebugLocalResources UP-TO-DATE
+2026-09-23T03:14:01.62814Z > Task :app:generateStableDebugRFile UP-TO-DATE
+2026-09-23T03:14:01.62815Z > Task :app:compileStableDebugKotlin UP-TO-DATE
+2026-09-23T03:14:01.62815Z > Task :app:javaPreCompileStableDebug UP-TO-DATE
+2026-09-23T03:14:01.62816Z > Task :app:compileStableDebugJavaWithJavac UP-TO-DATE
+2026-09-23T03:14:01.62820Z > Task :app:generateStableDebugAssets UP-TO-DATE
+2026-09-23T03:14:01.62824Z > Task :app:mergeStableDebugAssets UP-TO-DATE
+2026-09-23T03:14:01.62827Z > Task :app:compressStableDebugAssets UP-TO-DATE
+2026-09-23T03:14:01.62831Z > Task :app:generateStableDebugGlobalSynthetics UP-TO-DATE
+2026-09-23T03:14:01.62835Z > Task :app:checkStableDebugDuplicateClasses UP-TO-DATE
+2026-09-23T03:14:01.62840Z > Task :app:desugarStableDebugFileDependencies UP-TO-DATE
+2026-09-23T03:14:01.62843Z > Task :app:mergeExtDexStableDebug UP-TO-DATE
+2026-09-23T03:14:01.62847Z > Task :app:mergeLibDexStableDebug UP-TO-DATE
+2026-09-23T03:14:01.62851Z > Task :app:checkStableDebugAarMetadata UP-TO-DATE
+2026-09-23T03:14:01.62854Z > Task :app:mapStableDebugSourceSetPaths UP-TO-DATE
+2026-09-23T03:14:01.62859Z > Task :app:compileStableDebugNavigationResources UP-TO-DATE
+2026-09-23T03:14:01.62862Z > Task :app:mergeStableDebugResources UP-TO-DATE
+2026-09-23T03:14:01.62872Z > Task :app:createStableDebugCompatibleScreenManifests UP-TO-DATE
+2026-09-23T03:14:01.62873Z > Task :app:extractDeepLinksStableDebug UP-TO-DATE
+2026-09-23T03:14:01.62873Z > Task :app:processStableDebugMainManifest UP-TO-DATE
+2026-09-23T03:14:01.62876Z > Task :app:processStableDebugManifest UP-TO-DATE
+2026-09-23T03:14:01.62879Z > Task :app:processStableDebugManifestForPackage UP-TO-DATE
+2026-09-23T03:14:01.62883Z > Task :app:processStableDebugResources UP-TO-DATE
+2026-09-23T03:14:01.62886Z > Task :app:dexBuilderStableDebug UP-TO-DATE
+2026-09-23T03:14:01.62890Z > Task :app:mergeProjectDexStableDebug UP-TO-DATE
+2026-09-23T03:14:01.62893Z > Task :app:processStableDebugJavaRes UP-TO-DATE
+2026-09-23T03:14:01.62895Z > Task :app:mergeStableDebugJavaResource UP-TO-DATE
+2026-09-23T03:14:01.62898Z > Task :app:mergeStableDebugJniLibFolders UP-TO-DATE
+2026-09-23T03:14:01.62902Z > Task :app:mergeStableDebugNativeLibs UP-TO-DATE
+2026-09-23T03:14:01.62904Z > Task :app:stripStableDebugDebugSymbols UP-TO-DATE
+2026-09-23T03:14:01.62907Z > Task :app:validateSigningStableDebug UP-TO-DATE
+2026-09-23T03:14:01.62910Z > Task :app:writeStableDebugAppMetadata UP-TO-DATE
+2026-09-23T03:14:01.62913Z > Task :app:writeStableDebugSigningConfigVersions UP-TO-DATE
+2026-09-23T03:14:01.62915Z > Task :app:packageStableDebug UP-TO-DATE
+2026-09-23T03:14:01.62916Z > Task :app:createStableDebugApkListingFileRedirect UP-TO-DATE
+2026-09-23T03:14:01.62930Z > Task :app:assembleStableDebug UP-TO-DATE
+2026-09-23T03:14:01.62931Z 
+2026-09-23T03:14:01.62932Z BUILD SUCCESSFUL in 1s
+2026-09-23T03:14:01.62933Z 38 actionable tasks: 38 up-to-date
+2026-09-23T03:14:01.62934Z Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.1/userguide/configuration_cache_enabling.html
+2026-09-23T03:14:01.63436Z ##[endgroup]
+2026-09-23T03:14:01.67636Z ##[group]Run API suite
+2026-09-23T03:14:01.67652Z [command].venv/bin/pytest --junitxml=api-tests/build/junit/api.xml
+2026-09-23T03:14:01.94510Z ============================= test session starts ==============================
+2026-09-23T03:14:01.94539Z platform darwin -- Python 3.12.12, pytest-8.4.2, pluggy-1.7.0
+2026-09-23T03:14:01.94625Z rootdir: /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python
+2026-09-23T03:14:01.94626Z configfile: pyproject.toml
+2026-09-23T03:14:01.94627Z testpaths: api-tests/tests
+2026-09-23T03:14:01.94627Z plugins: asyncio-1.2.0, allure-pytest-2.15.0, anyio-4.16.0
+2026-09-23T03:14:01.94628Z asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+2026-09-23T03:14:01.95417Z collected 14 items
+2026-09-23T03:14:01.95441Z 
+2026-09-23T03:14:02.63650Z api-tests/tests/test_api_smoke.py .                                      [  7%]
+2026-09-23T03:14:07.68424Z api-tests/tests/test_order_history_pricing.py .F.                        [ 28%]
+2026-09-23T03:14:07.71950Z api-tests/tests/test_region_availability.py .                            [ 35%]
+2026-09-23T03:14:12.73936Z api-tests/tests/test_ride_lifecycle.py ...                               [ 57%]
+2026-09-23T03:14:20.83317Z api-tests/tests/test_sandbox_control.py ..                               [ 71%]
+2026-09-23T03:14:24.07587Z api-tests/tests/test_tariff_pricing.py .FFF                              [100%]
+2026-09-23T03:14:24.07607Z 
+2026-09-23T03:14:24.07609Z =================================== FAILURES ===================================
+2026-09-23T03:14:24.07610Z __________________ test_history_total_grows_by_turquoise_fare __________________
+2026-09-23T03:14:24.07611Z 
+2026-09-23T03:14:24.07612Z new_client = <function new_client.<locals>.create at 0x1076cf4c0>
+2026-09-23T03:14:24.07613Z 
+2026-09-23T03:14:24.07613Z     @allure.id("234")
+2026-09-23T03:14:24.07614Z     @allure.title("History total grows by the Turquoise fare after a completed ride")
+2026-09-23T03:14:24.07615Z     async def test_history_total_grows_by_turquoise_fare(new_client):
+2026-09-23T03:14:24.07616Z         alice = await new_client()
+2026-09-23T03:14:24.07616Z     
+2026-09-23T03:14:24.07624Z         with allure.step("Order and complete a Turquoise ride"):
+2026-09-23T03:14:24.07625Z             created = await alice.rides.create(testdata.FROM, testdata.TO, testdata.TURQUOISE.id)
+2026-09-23T03:14:24.07626Z             assert created.status_code == 201
+2026-09-23T03:14:24.07627Z             ride_id = created.body["id"]
+2026-09-23T03:14:24.07628Z             completed = await alice.rides.complete(ride_id)
+2026-09-23T03:14:24.07629Z             assert completed.status_code == 200
+2026-09-23T03:14:24.07629Z     
+2026-09-23T03:14:24.07630Z         with allure.step("The newest order carries the Turquoise fare and the total grows by it"):
+2026-09-23T03:14:24.07630Z             actual = await alice.orders.list()
+2026-09-23T03:14:24.07631Z             assert actual.status_code == 200
+2026-09-23T03:14:24.07632Z             orders = actual.body["orders"]
+2026-09-23T03:14:24.07633Z             assert len(orders) == len(testdata.SEEDED_ORDERS) + 1
+2026-09-23T03:14:24.07634Z >           assert orders[0]["price"] == testdata.TURQUOISE.price_cents
+2026-09-23T03:14:24.07634Z E           AssertionError: assert 3699 == 3454
+2026-09-23T03:14:24.07636Z E            +  where 3454 = Tariff(id=2, name='Turquoise', seats=4, price_cents=3454, category='Official taxi', available=True).price_cents
+2026-09-23T03:14:24.07637Z E            +    where Tariff(id=2, name='Turquoise', seats=4, price_cents=3454, category='Official taxi', available=True) = testdata.TURQUOISE
+2026-09-23T03:14:24.07638Z 
+2026-09-23T03:14:24.07639Z api-tests/tests/test_order_history_pricing.py:46: AssertionError
+2026-09-23T03:14:24.07640Z _________________ test_turquoise_tariff_price_matches_catalog __________________
+2026-09-23T03:14:24.07641Z 
+2026-09-23T03:14:24.07642Z new_client = <function new_client.<locals>.create at 0x107718e00>
+2026-09-23T03:14:24.07648Z 
+2026-09-23T03:14:24.07649Z     @allure.id("230")
+2026-09-23T03:14:24.07649Z     @allure.title("Turquoise tariff is priced at 3454 cents")
+2026-09-23T03:14:24.07650Z     async def test_turquoise_tariff_price_matches_catalog(new_client):
+2026-09-23T03:14:24.07651Z         alice = await new_client()
+2026-09-23T03:14:24.07651Z     
+2026-09-23T03:14:24.07652Z         with allure.step("Ride options list the Turquoise tariff at the catalog price"):
+2026-09-23T03:14:24.07653Z             actual = await alice.rides.options(testdata.FROM, testdata.TO)
+2026-09-23T03:14:24.07655Z             assert actual.status_code == 200
+2026-09-23T03:14:24.07655Z             [turquoise] = [option for option in actual.body["options"] if option["id"] == testdata.TURQUOISE.id]
+2026-09-23T03:14:24.07656Z >           assert turquoise["price"] == testdata.TURQUOISE.price_cents
+2026-09-23T03:14:24.07657Z E           AssertionError: assert 3699 == 3454
+2026-09-23T03:14:24.07658Z E            +  where 3454 = Tariff(id=2, name='Turquoise', seats=4, price_cents=3454, category='Official taxi', available=True).price_cents
+2026-09-23T03:14:24.07659Z E            +    where Tariff(id=2, name='Turquoise', seats=4, price_cents=3454, category='Official taxi', available=True) = testdata.TURQUOISE
+2026-09-23T03:14:24.07659Z 
+2026-09-23T03:14:24.07660Z api-tests/tests/test_tariff_pricing.py:31: AssertionError
+2026-09-23T03:14:24.07660Z ______________ test_ordered_turquoise_ride_carries_catalog_price _______________
+2026-09-23T03:14:24.07661Z 
+2026-09-23T03:14:24.07661Z new_client = <function new_client.<locals>.create at 0x10771ad40>
+2026-09-23T03:14:24.07662Z 
+2026-09-23T03:14:24.07663Z     @allure.id("231")
+2026-09-23T03:14:24.07663Z     @allure.title("An ordered Turquoise ride carries the catalog price")
+2026-09-23T03:14:24.07664Z     async def test_ordered_turquoise_ride_carries_catalog_price(new_client):
+2026-09-23T03:14:24.07664Z         alice = await new_client()
+2026-09-23T03:14:24.07665Z     
+2026-09-23T03:14:24.07666Z         with allure.step("Order the Turquoise tariff: a driver is found"):
+2026-09-23T03:14:24.07666Z             actual = await alice.rides.create(testdata.FROM, testdata.TO, testdata.TURQUOISE.id)
+2026-09-23T03:14:24.07667Z             assert actual.status_code == 201
+2026-09-23T03:14:24.07667Z             assert actual.body["status"] == testdata.DRIVER_FOUND_STATUS
+2026-09-23T03:14:24.07668Z >           assert actual.body["option"] == testdata.TURQUOISE.wire()
+2026-09-23T03:14:24.07669Z E           AssertionError: assert {'available':...rquoise', ...} == {'available':...rquoise', ...}
+2026-09-23T03:14:24.07669Z E             
+2026-09-23T03:14:24.07670Z E             Omitting 5 identical items, use -vv to show
+2026-09-23T03:14:24.07671Z E             Differing items:
+2026-09-23T03:14:24.07671Z E             {'price': 3699} != {'price': 3454}
+2026-09-23T03:14:24.07672Z E             Use -v to get more diff
+2026-09-23T03:14:24.07672Z 
+2026-09-23T03:14:24.07673Z api-tests/tests/test_tariff_pricing.py:43: AssertionError
+2026-09-23T03:14:24.07673Z ___________ test_completed_turquoise_ride_is_billed_at_catalog_price ___________
+2026-09-23T03:14:24.07674Z 
+2026-09-23T03:14:24.07675Z new_client = <function new_client.<locals>.create at 0x10771bb00>
+2026-09-23T03:14:24.07675Z 
+2026-09-23T03:14:24.07676Z     @allure.id("232")
+2026-09-23T03:14:24.07676Z     @allure.title("A completed Turquoise ride is billed at the catalog price")
+2026-09-23T03:14:24.07677Z     async def test_completed_turquoise_ride_is_billed_at_catalog_price(new_client):
+2026-09-23T03:14:24.07678Z         alice = await new_client()
+2026-09-23T03:14:24.07679Z     
+2026-09-23T03:14:24.07679Z         with allure.step("Order the Turquoise tariff"):
+2026-09-23T03:14:24.07680Z             actual = await alice.rides.create(testdata.FROM, testdata.TO, testdata.TURQUOISE.id)
+2026-09-23T03:14:24.07680Z             assert actual.status_code == 201
+2026-09-23T03:14:24.07681Z             ride_id = actual.body["id"]
+2026-09-23T03:14:24.07682Z     
+2026-09-23T03:14:24.07685Z         with allure.step("Complete the ride: the order is billed at the Turquoise price"):
+2026-09-23T03:14:24.07687Z             actual = await alice.rides.complete(ride_id)
+2026-09-23T03:14:24.07688Z             assert actual.status_code == 200
+2026-09-23T03:14:24.07688Z             assert actual.body["ride"]["status"] == testdata.COMPLETED_STATUS
+2026-09-23T03:14:24.07689Z >           assert actual.body["order"]["price"] == testdata.TURQUOISE.price_cents
+2026-09-23T03:14:24.07690Z E           AssertionError: assert 3699 == 3454
+2026-09-23T03:14:24.07690Z E            +  where 3454 = Tariff(id=2, name='Turquoise', seats=4, price_cents=3454, category='Official taxi', available=True).price_cents
+2026-09-23T03:14:24.07691Z E            +    where Tariff(id=2, name='Turquoise', seats=4, price_cents=3454, category='Official taxi', available=True) = testdata.TURQUOISE
+2026-09-23T03:14:24.07691Z 
+2026-09-23T03:14:24.07692Z api-tests/tests/test_tariff_pricing.py:60: AssertionError
+2026-09-23T03:14:24.07695Z - generated xml file: /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/api-tests/build/junit/api.xml -
+2026-09-23T03:14:24.07696Z =========================== short test summary info ============================
+2026-09-23T03:14:24.07697Z FAILED api-tests/tests/test_order_history_pricing.py::test_history_total_grows_by_turquoise_fare
+2026-09-23T03:14:24.07697Z FAILED api-tests/tests/test_tariff_pricing.py::test_turquoise_tariff_price_matches_catalog
+2026-09-23T03:14:24.07698Z FAILED api-tests/tests/test_tariff_pricing.py::test_ordered_turquoise_ride_carries_catalog_price
+2026-09-23T03:14:24.07698Z FAILED api-tests/tests/test_tariff_pricing.py::test_completed_turquoise_ride_is_billed_at_catalog_price
+2026-09-23T03:14:24.07699Z ======================== 4 failed, 10 passed in 22.13s =========================
+2026-09-23T03:14:24.14493Z ##[endgroup]
+2026-09-23T03:14:24.14497Z ##[error]Process completed with exit code 1.
+2026-09-23T03:14:24.38865Z ##[group]Run Appium suite (stable)
+2026-09-23T03:14:24.38896Z [command]./scripts/run-suite.sh
+2026-09-23T03:14:24.43869Z Building stable debug APK
+2026-09-23T03:14:24.96016Z > Task :app:preBuild UP-TO-DATE
+2026-09-23T03:14:24.96022Z > Task :app:preStableDebugBuild UP-TO-DATE
+2026-09-23T03:14:24.96023Z > Task :app:mergeStableDebugNativeDebugMetadata NO-SOURCE
+2026-09-23T03:14:24.96023Z > Task :app:generateStableDebugBuildConfig UP-TO-DATE
+2026-09-23T03:14:24.96029Z > Task :app:generateStableDebugResources UP-TO-DATE
+2026-09-23T03:14:24.96038Z > Task :app:packageStableDebugResources UP-TO-DATE
+2026-09-23T03:14:25.06033Z > Task :app:processStableDebugNavigationResources UP-TO-DATE
+2026-09-23T03:14:25.06040Z > Task :app:parseStableDebugLocalResources UP-TO-DATE
+2026-09-23T03:14:25.06041Z > Task :app:generateStableDebugRFile UP-TO-DATE
+2026-09-23T03:14:25.06047Z > Task :app:compileStableDebugKotlin UP-TO-DATE
+2026-09-23T03:14:25.06051Z > Task :app:javaPreCompileStableDebug UP-TO-DATE
+2026-09-23T03:14:25.06056Z > Task :app:compileStableDebugJavaWithJavac UP-TO-DATE
+2026-09-23T03:14:25.06060Z > Task :app:generateStableDebugAssets UP-TO-DATE
+2026-09-23T03:14:25.06069Z > Task :app:mergeStableDebugAssets UP-TO-DATE
+2026-09-23T03:14:25.06071Z > Task :app:compressStableDebugAssets UP-TO-DATE
+2026-09-23T03:14:25.06071Z > Task :app:generateStableDebugGlobalSynthetics UP-TO-DATE
+2026-09-23T03:14:25.06075Z > Task :app:checkStableDebugDuplicateClasses UP-TO-DATE
+2026-09-23T03:14:25.06080Z > Task :app:desugarStableDebugFileDependencies UP-TO-DATE
+2026-09-23T03:14:25.06083Z > Task :app:mergeExtDexStableDebug UP-TO-DATE
+2026-09-23T03:14:25.06087Z > Task :app:mergeLibDexStableDebug UP-TO-DATE
+2026-09-23T03:14:25.06091Z > Task :app:checkStableDebugAarMetadata UP-TO-DATE
+2026-09-23T03:14:25.06093Z > Task :app:mapStableDebugSourceSetPaths UP-TO-DATE
+2026-09-23T03:14:25.06096Z > Task :app:compileStableDebugNavigationResources UP-TO-DATE
+2026-09-23T03:14:25.06099Z > Task :app:mergeStableDebugResources UP-TO-DATE
+2026-09-23T03:14:25.06102Z > Task :app:createStableDebugCompatibleScreenManifests UP-TO-DATE
+2026-09-23T03:14:25.06104Z > Task :app:extractDeepLinksStableDebug UP-TO-DATE
+2026-09-23T03:14:25.06110Z > Task :app:processStableDebugMainManifest UP-TO-DATE
+2026-09-23T03:14:25.06112Z > Task :app:processStableDebugManifest UP-TO-DATE
+2026-09-23T03:14:25.06113Z > Task :app:processStableDebugManifestForPackage UP-TO-DATE
+2026-09-23T03:14:25.06117Z > Task :app:processStableDebugResources UP-TO-DATE
+2026-09-23T03:14:25.06120Z > Task :app:dexBuilderStableDebug UP-TO-DATE
+2026-09-23T03:14:25.06120Z > Task :app:mergeProjectDexStableDebug UP-TO-DATE
+2026-09-23T03:14:25.06124Z > Task :app:processStableDebugJavaRes UP-TO-DATE
+2026-09-23T03:14:25.06126Z > Task :app:mergeStableDebugJavaResource UP-TO-DATE
+2026-09-23T03:14:25.06129Z > Task :app:mergeStableDebugJniLibFolders UP-TO-DATE
+2026-09-23T03:14:25.06129Z > Task :app:mergeStableDebugNativeLibs UP-TO-DATE
+2026-09-23T03:14:25.07971Z > Task :app:stripStableDebugDebugSymbols UP-TO-DATE
+2026-09-23T03:14:25.07975Z > Task :app:validateSigningStableDebug UP-TO-DATE
+2026-09-23T03:14:25.07976Z > Task :app:writeStableDebugAppMetadata UP-TO-DATE
+2026-09-23T03:14:25.07978Z > Task :app:writeStableDebugSigningConfigVersions UP-TO-DATE
+2026-09-23T03:14:25.07979Z > Task :app:packageStableDebug UP-TO-DATE
+2026-09-23T03:14:25.07979Z > Task :app:createStableDebugApkListingFileRedirect UP-TO-DATE
+2026-09-23T03:14:25.07980Z > Task :app:assembleStableDebug UP-TO-DATE
+2026-09-23T03:14:25.07981Z 
+2026-09-23T03:14:25.07982Z BUILD SUCCESSFUL in 585ms
+2026-09-23T03:14:25.07983Z 38 actionable tasks: 38 up-to-date
+2026-09-23T03:14:25.07986Z Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.1/userguide/configuration_cache_enabling.html
+2026-09-23T03:14:25.08447Z Checking connected devices
+2026-09-23T03:14:25.13536Z Disabling animations (UiAutomator2 can't locate elements under a live overlay animation, e.g. the nav drawer)
+2026-09-23T03:14:25.22484Z Resetting sandbox states
+2026-09-23T03:14:26.22078Z Running Appium suite against stable APK
+2026-09-23T03:14:26.48657Z Feature: Driver signup
+2026-09-23T03:14:30.94044Z 
+2026-09-23T03:14:30.94059Z   Scenario: Driver signup form validates and submits
+2026-09-23T03:14:32.20854Z     Given the map is ready ... passed in 1.121s
+2026-09-23T03:14:43.17562Z     When I open Become a driver from the drawer ... failed in 10.743s
+2026-09-23T03:14:43.17565Z Traceback (most recent call last):
+2026-09-23T03:14:43.17566Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+2026-09-23T03:14:43.17568Z     match.run(runner.context)
+2026-09-23T03:14:43.17568Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+2026-09-23T03:14:43.17569Z     self.func(context, *args, **kwargs)
+2026-09-23T03:14:43.17569Z   File "appium-tests/features/steps/driver_signup_steps.py", line 13, in _open_driver_signup
+2026-09-23T03:14:43.17569Z     driver_actions.open_driver_signup()
+2026-09-23T03:14:43.17569Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/driver_actions.py", line 18, in open_driver_signup
+2026-09-23T03:14:43.17570Z     map_page.drawer_become_driver_button.retry_click(message="could not open Become a driver from the drawer")
+2026-09-23T03:14:43.17570Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 70, in retry_click
+2026-09-23T03:14:43.17570Z     ).until(
+2026-09-23T03:14:43.17571Z       ^^^^^^
+2026-09-23T03:14:43.17573Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+2026-09-23T03:14:43.17573Z     raise TimeoutException(message, screen, stacktrace)
+2026-09-23T03:14:43.17574Z selenium.common.exceptions.TimeoutException: Message: could not open Become a driver from the drawer (tried for 10 second(s) with 300 milliseconds interval)
+2026-09-23T03:14:43.17574Z Stacktrace:
+2026-09-23T03:14:43.17574Z NoSuchElementError: An element could not be located on the page using the given search parameters.
+2026-09-23T03:14:43.17575Z     at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+2026-09-23T03:14:43.17576Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:14:43.17576Z     at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+2026-09-23T03:14:43.17577Z     at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2026-09-23T03:14:43.17578Z 
+2026-09-23T03:14:43.17762Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Driver_signup_form_validates_and_submits_1.txt
+2026-09-23T03:14:43.38679Z 
+2026-09-23T03:14:43.38762Z Feature: Driver signup
+2026-09-23T03:14:47.27481Z 
+2026-09-23T03:14:47.27489Z   Scenario: Whitespace only driver signup input is rejected
+2026-09-23T03:14:48.53210Z     Given the map is ready ... passed in 1.133s
+2026-09-23T03:14:59.64290Z     When I open Become a driver from the drawer ... failed in 10.921s
+2026-09-23T03:14:59.64307Z Traceback (most recent call last):
+2026-09-23T03:14:59.64308Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+2026-09-23T03:14:59.64309Z     match.run(runner.context)
+2026-09-23T03:14:59.64309Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+2026-09-23T03:14:59.64309Z     self.func(context, *args, **kwargs)
+2026-09-23T03:14:59.64309Z   File "appium-tests/features/steps/driver_signup_steps.py", line 13, in _open_driver_signup
+2026-09-23T03:14:59.64310Z     driver_actions.open_driver_signup()
+2026-09-23T03:14:59.64310Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/driver_actions.py", line 18, in open_driver_signup
+2026-09-23T03:14:59.64311Z     map_page.drawer_become_driver_button.retry_click(message="could not open Become a driver from the drawer")
+2026-09-23T03:14:59.64312Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 70, in retry_click
+2026-09-23T03:14:59.64312Z     ).until(
+2026-09-23T03:14:59.64312Z       ^^^^^^
+2026-09-23T03:14:59.64312Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+2026-09-23T03:14:59.64313Z     raise TimeoutException(message, screen, stacktrace)
+2026-09-23T03:14:59.64313Z selenium.common.exceptions.TimeoutException: Message: could not open Become a driver from the drawer (tried for 10 second(s) with 300 milliseconds interval)
+2026-09-23T03:14:59.64313Z Stacktrace:
+2026-09-23T03:14:59.64313Z NoSuchElementError: An element could not be located on the page using the given search parameters.
+2026-09-23T03:14:59.64315Z     at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+2026-09-23T03:14:59.64316Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:14:59.64316Z     at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+2026-09-23T03:14:59.64317Z     at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2026-09-23T03:14:59.64317Z 
+2026-09-23T03:14:59.64490Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Whitespace_only_driver_signup_input_is_rejected_1.txt
+2026-09-23T03:15:03.69170Z 
+2026-09-23T03:15:03.69183Z   Scenario: Success message replaces the earlier validation error
+2026-09-23T03:15:04.98173Z     Given the map is ready ... passed in 1.138s
+2026-09-23T03:15:07.50072Z     When I open Become a driver from the drawer ... failed in 2.446s
+2026-09-23T03:15:07.50075Z Traceback (most recent call last):
+2026-09-23T03:15:07.50076Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+2026-09-23T03:15:07.50077Z     match.run(runner.context)
+2026-09-23T03:15:07.50078Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+2026-09-23T03:15:07.50078Z     self.func(context, *args, **kwargs)
+2026-09-23T03:15:07.50079Z   File "appium-tests/features/steps/driver_signup_steps.py", line 13, in _open_driver_signup
+2026-09-23T03:15:07.50079Z     driver_actions.open_driver_signup()
+2026-09-23T03:15:07.50080Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/driver_actions.py", line 18, in open_driver_signup
+2026-09-23T03:15:07.50080Z     map_page.drawer_become_driver_button.retry_click(message="could not open Become a driver from the drawer")
+2026-09-23T03:15:07.50080Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 70, in retry_click
+2026-09-23T03:15:07.50080Z     ).until(
+2026-09-23T03:15:07.50081Z       ^^^^^^
+2026-09-23T03:15:07.50081Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 112, in until
+2026-09-23T03:15:07.50081Z     value = method(self._driver)
+2026-09-23T03:15:07.50082Z             ^^^^^^^^^^^^^^^^^^^^
+2026-09-23T03:15:07.50082Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 62, in attempt
+2026-09-23T03:15:07.50082Z     driver.find_element(*self._locator).click()
+2026-09-23T03:15:07.50083Z     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-23T03:15:07.50083Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/remote/webdriver.py", line 974, in find_element
+2026-09-23T03:15:07.50084Z     return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+2026-09-23T03:15:07.50084Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-23T03:15:07.50084Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/remote/webdriver.py", line 566, in execute
+2026-09-23T03:15:07.50084Z     self.error_handler.check_response(response)
+2026-09-23T03:15:07.50085Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/appium/webdriver/errorhandler.py", line 125, in check_response
+2026-09-23T03:15:07.50085Z     raise exception_class(msg=message, stacktrace=format_stacktrace(stacktrace))
+2026-09-23T03:15:07.50086Z selenium.common.exceptions.WebDriverException: Message: An unknown server-side error occurred while processing the command. Original error: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+2026-09-23T03:15:07.50086Z Stacktrace:
+2026-09-23T03:15:07.50087Z UnknownError: An unknown server-side error occurred while processing the command. Original error: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+2026-09-23T03:15:07.50088Z     at UIA2Proxy.command (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/jsonwp-proxy/proxy.js:350:13)
+2026-09-23T03:15:07.50089Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:15:07.50089Z     at AndroidUiautomator2Driver.doFindElementOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/lib/commands/find.js:40:5)
+2026-09-23T03:15:07.50089Z     at doFind (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:47:17)
+2026-09-23T03:15:07.50089Z     at wrappedCondFn (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/timeout.ts:141:14)
+2026-09-23T03:15:07.50090Z     at spin (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/asyncbox/lib/asyncbox.js:219:20)
+2026-09-23T03:15:07.50090Z     at waitForCondition (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/asyncbox/lib/asyncbox.js:236:10)
+2026-09-23T03:15:07.50091Z     at AndroidUiautomator2Driver.implicitWaitForCondition (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/timeout.ts:143:12)
+2026-09-23T03:15:07.50091Z     at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:70:5)
+2026-09-23T03:15:07.50091Z     at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+2026-09-23T03:15:07.50091Z     at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2026-09-23T03:15:07.50092Z 
+2026-09-23T03:15:07.50092Z Captured stdout:
+2026-09-23T03:15:07.50092Z ArtifactsOnFailure: Failure screenshot capture failed: Message: An unknown server-side error occurred while processing the command. Original error: 'GET /screenshot' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+2026-09-23T03:15:07.50093Z Stacktrace:
+2026-09-23T03:15:07.50093Z UnknownError: An unknown server-side error occurred while processing the command. Original error: 'GET /screenshot' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+2026-09-23T03:15:07.50093Z     at UIA2Proxy.command (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/jsonwp-proxy/proxy.js:350:13)
+2026-09-23T03:15:07.50093Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:15:07.50094Z     at AndroidUiautomator2Driver.getScreenshot (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/lib/commands/screenshot.js:42:5)
+2026-09-23T03:15:07.50094Z ArtifactsOnFailure: UI page source capture failed: Message: 'GET /session/aa6326b6-8c11-429e-bccd-51186086d977/source' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+2026-09-23T03:15:07.50094Z Stacktrace:
+2026-09-23T03:15:07.50096Z InvalidContextError: 'GET /session/aa6326b6-8c11-429e-bccd-51186086d977/source' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+2026-09-23T03:15:07.50096Z     at UIA2Proxy.proxyCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/lib/uiautomator2.js:30:13)
+2026-09-23T03:15:07.50096Z     at UIA2Proxy.proxyReqRes (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/jsonwp-proxy/proxy.js:405:43)
+2026-09-23T03:15:07.50096Z     at runCommandPromise (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/driver.ts:115:20)
+2026-09-23T03:15:07.50097Z     at /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:171:12
+2026-09-23T03:15:07.50097Z     at AsyncLock._promiseTry (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:306:31)
+2026-09-23T03:15:07.50098Z     at exec (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:170:9)
+2026-09-23T03:15:07.50099Z     at AsyncLock.acquire (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:189:3)
+2026-09-23T03:15:07.50099Z     at AndroidUiautomator2Driver.executeCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/driver.ts:159:39)
+2026-09-23T03:15:07.50099Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:15:07.50100Z     at defaultBehavior (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium/lib/appium.js:769:14)
+2026-09-23T03:15:07.50100Z     at AppiumDriver.executeWrappedCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium/lib/appium.js:882:16)
+2026-09-23T03:15:07.50100Z     at AppiumDriver.executeCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium/lib/appium.js:781:17)
+2026-09-23T03:15:07.50100Z     at doJwpProxy (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/@appium/base-driver/lib/protocol/protocol.js:549:5)
+2026-09-23T03:15:07.50100Z     at asyncHandler (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/@appium/base-driver/lib/protocol/protocol.js:328:11)
+2026-09-23T03:15:07.50350Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Success_message_replaces_the_earlier_validation_error_1.txt
+2026-09-23T03:15:07.69896Z 
+2026-09-23T03:15:07.69969Z Feature: Onboarding
+2026-09-23T03:15:12.01628Z 
+2026-09-23T03:15:12.01643Z   Scenario: Location request shows a processing overlay
+2026-09-23T03:15:13.74612Z     Given I reach location onboarding ... failed in 1.548s
+2026-09-23T03:15:13.74615Z Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>
+2026-09-23T03:15:13.74872Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Location_request_shows_a_processing_overlay_1.txt
+2026-09-23T03:15:18.15899Z 
+2026-09-23T03:15:18.15909Z   Scenario: Backend error keeps the user on location onboarding
+2026-09-23T03:15:19.86136Z     Given I reach location onboarding ... failed in 1.518s
+2026-09-23T03:15:19.86139Z Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>
+2026-09-23T03:15:19.86435Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Backend_error_keeps_the_user_on_location_onboarding_1.txt
+2026-09-23T03:15:20.04575Z 
+2026-09-23T03:15:20.04579Z Feature: Map
+2026-09-23T03:15:23.83271Z 
+2026-09-23T03:15:23.83279Z   Scenario: Pickup is prefilled and can be changed
+2026-09-23T03:15:25.12041Z     Given the map is ready ... passed in 1.155s
+2026-09-23T03:15:25.24484Z     And the pickup shows the resolved location ... passed in 0.017s
+2026-09-23T03:15:25.58576Z     When I change the pickup to "Pine Street" ... passed in 0.235s
+2026-09-23T03:15:28.04063Z     And I search for the destination "Market Street" ... failed in 2.358s
+2026-09-23T03:15:28.04066Z Traceback (most recent call last):
+2026-09-23T03:15:28.04068Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+2026-09-23T03:15:28.04070Z     match.run(runner.context)
+2026-09-23T03:15:28.04070Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+2026-09-23T03:15:28.04070Z     self.func(context, *args, **kwargs)
+2026-09-23T03:15:28.04070Z   File "appium-tests/features/steps/map_steps.py", line 18, in _search_destination
+2026-09-23T03:15:28.04071Z     map_actions.search_destination(destination)
+2026-09-23T03:15:28.04071Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/map_actions.py", line 38, in search_destination
+2026-09-23T03:15:28.04071Z     map_page.rides_list.wait_for()
+2026-09-23T03:15:28.04071Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+2026-09-23T03:15:28.04072Z     return self._wait(timeout).until(
+2026-09-23T03:15:28.04072Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-23T03:15:28.04072Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 112, in until
+2026-09-23T03:15:28.04073Z     value = method(self._driver)
+2026-09-23T03:15:28.04073Z             ^^^^^^^^^^^^^^^^^^^^
+2026-09-23T03:15:28.04073Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/expected_conditions.py", line 188, in _predicate
+2026-09-23T03:15:28.04074Z     return _element_if_visible(driver.find_element(*locator))
+2026-09-23T03:15:28.04074Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-23T03:15:28.04074Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/remote/webdriver.py", line 974, in find_element
+2026-09-23T03:15:28.04074Z     return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+2026-09-23T03:15:28.04075Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-23T03:15:28.04075Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/remote/webdriver.py", line 566, in execute
+2026-09-23T03:15:28.04075Z     self.error_handler.check_response(response)
+2026-09-23T03:15:28.04075Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/appium/webdriver/errorhandler.py", line 125, in check_response
+2026-09-23T03:15:28.04075Z     raise exception_class(msg=message, stacktrace=format_stacktrace(stacktrace))
+2026-09-23T03:15:28.04077Z selenium.common.exceptions.WebDriverException: Message: An unknown server-side error occurred while processing the command. Original error: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+2026-09-23T03:15:28.04078Z Stacktrace:
+2026-09-23T03:15:28.04079Z UnknownError: An unknown server-side error occurred while processing the command. Original error: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+2026-09-23T03:15:28.04080Z     at UIA2Proxy.command (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/jsonwp-proxy/proxy.js:350:13)
+2026-09-23T03:15:28.04081Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:15:28.04081Z     at AndroidUiautomator2Driver.doFindElementOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/lib/commands/find.js:40:5)
+2026-09-23T03:15:28.04081Z     at doFind (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:47:17)
+2026-09-23T03:15:28.04082Z     at wrappedCondFn (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/timeout.ts:141:14)
+2026-09-23T03:15:28.04083Z     at spin (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/asyncbox/lib/asyncbox.js:219:20)
+2026-09-23T03:15:28.04083Z     at waitForCondition (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/asyncbox/lib/asyncbox.js:236:10)
+2026-09-23T03:15:28.04083Z     at AndroidUiautomator2Driver.implicitWaitForCondition (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/timeout.ts:143:12)
+2026-09-23T03:15:28.04083Z     at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:70:5)
+2026-09-23T03:15:28.04083Z     at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+2026-09-23T03:15:28.04084Z     at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2026-09-23T03:15:28.04084Z 
+2026-09-23T03:15:28.04084Z Captured stdout:
+2026-09-23T03:15:28.04085Z ArtifactsOnFailure: Failure screenshot capture failed: Message: An unknown server-side error occurred while processing the command. Original error: 'GET /screenshot' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+2026-09-23T03:15:28.04086Z Stacktrace:
+2026-09-23T03:15:28.04086Z UnknownError: An unknown server-side error occurred while processing the command. Original error: 'GET /screenshot' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+2026-09-23T03:15:28.04086Z     at UIA2Proxy.command (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/jsonwp-proxy/proxy.js:350:13)
+2026-09-23T03:15:28.04087Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:15:28.04087Z     at AndroidUiautomator2Driver.getScreenshot (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/lib/commands/screenshot.js:42:5)
+2026-09-23T03:15:28.04087Z ArtifactsOnFailure: UI page source capture failed: Message: 'GET /session/754e12f8-9941-4282-a011-f160db66a0f6/source' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+2026-09-23T03:15:28.04088Z Stacktrace:
+2026-09-23T03:15:28.04089Z InvalidContextError: 'GET /session/754e12f8-9941-4282-a011-f160db66a0f6/source' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+2026-09-23T03:15:28.04089Z     at UIA2Proxy.proxyCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/lib/uiautomator2.js:30:13)
+2026-09-23T03:15:28.04089Z     at UIA2Proxy.proxyReqRes (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/jsonwp-proxy/proxy.js:405:43)
+2026-09-23T03:15:28.04089Z     at runCommandPromise (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/driver.ts:115:20)
+2026-09-23T03:15:28.04090Z     at /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:171:12
+2026-09-23T03:15:28.04090Z     at AsyncLock._promiseTry (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:306:31)
+2026-09-23T03:15:28.04092Z     at exec (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:170:9)
+2026-09-23T03:15:28.04092Z     at AsyncLock.acquire (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:189:3)
+2026-09-23T03:15:28.04093Z     at AndroidUiautomator2Driver.executeCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/driver.ts:159:39)
+2026-09-23T03:15:28.04093Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:15:28.04093Z     at defaultBehavior (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium/lib/appium.js:769:14)
+2026-09-23T03:15:28.04094Z     at AppiumDriver.executeWrappedCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium/lib/appium.js:882:16)
+2026-09-23T03:15:28.04094Z     at AppiumDriver.executeCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium/lib/appium.js:781:17)
+2026-09-23T03:15:28.04094Z     at doJwpProxy (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/@appium/base-driver/lib/protocol/protocol.js:549:5)
+2026-09-23T03:15:28.04095Z     at asyncHandler (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/@appium/base-driver/lib/protocol/protocol.js:328:11)
+2026-09-23T03:15:28.04427Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Pickup_is_prefilled_and_can_be_changed_1.txt
+2026-09-23T03:15:32.03708Z 
+2026-09-23T03:15:32.03713Z   Scenario: Tariffs load automatically without a Find offers button
+2026-09-23T03:15:33.33604Z     Given the map is ready ... passed in 1.156s
+2026-09-23T03:15:33.50518Z     Then the destination hint explains how tariffs load ... passed in 0.031s
+2026-09-23T03:15:33.62856Z     And there is no Find offers button ... passed in 0.017s
+2026-09-23T03:15:33.74932Z     And no tariffs are loaded ... passed in 0.015s
+2026-09-23T03:15:34.00638Z     When I type a whitespace-only destination ... passed in 0.151s
+2026-09-23T03:15:34.12192Z     Then no tariffs are loaded ... passed in 0.016s
+2026-09-23T03:15:34.41795Z     When I replace the destination with "Market Street" ... passed in 0.196s
+2026-09-23T03:15:34.53645Z     Then the destination hint explains the pull to refresh gesture ... passed in 0.021s
+2026-09-23T03:15:50.29802Z     And every tariff shows its catalog name and price ... failed in 15.525s
+2026-09-23T03:15:50.29814Z Traceback (most recent call last):
+2026-09-23T03:15:50.29815Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+2026-09-23T03:15:50.29817Z     match.run(runner.context)
+2026-09-23T03:15:50.29817Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+2026-09-23T03:15:50.29817Z     self.func(context, *args, **kwargs)
+2026-09-23T03:15:50.29818Z   File "appium-tests/features/steps/map_steps.py", line 23, in _tariffs_show_catalog
+2026-09-23T03:15:50.29818Z     map_actions.assert_tariffs(testdata.RIDE_NAMES, testdata.TARIFF_PRICES_ON_MAP)
+2026-09-23T03:15:50.29818Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/map_actions.py", line 112, in assert_tariffs
+2026-09-23T03:15:50.29819Z     assert_equals(name, map_page.ride_name(ride_id).text, f"ride {ride_id} name")
+2026-09-23T03:15:50.29819Z                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-23T03:15:50.29819Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 83, in text
+2026-09-23T03:15:50.29819Z     return self.wait_for().text
+2026-09-23T03:15:50.29820Z            ^^^^^^^^^^^^^^^
+2026-09-23T03:15:50.29820Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+2026-09-23T03:15:50.29820Z     return self._wait(timeout).until(
+2026-09-23T03:15:50.29820Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-23T03:15:50.29821Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+2026-09-23T03:15:50.29821Z     raise TimeoutException(message, screen, stacktrace)
+2026-09-23T03:15:50.29822Z selenium.common.exceptions.TimeoutException: Message: waiting for visibility of element located by AppiumBy.id: ride_name_1 (tried for 15 second(s) with 500 milliseconds interval)
+2026-09-23T03:15:50.29822Z Stacktrace:
+2026-09-23T03:15:50.29822Z NoSuchElementError: An element could not be located on the page using the given search parameters.
+2026-09-23T03:15:50.29823Z     at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+2026-09-23T03:15:50.29823Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:15:50.29824Z     at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+2026-09-23T03:15:50.29824Z     at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2026-09-23T03:15:50.29825Z 
+2026-09-23T03:15:50.30107Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Tariffs_load_automatically_without_a_Find_offers_button_1.txt
+2026-09-23T03:15:54.50123Z 
+2026-09-23T03:15:54.50140Z   Scenario: Ride search lists three tariffs with prices
+2026-09-23T03:15:55.75038Z     Given the map is ready ... passed in 1.125s
+2026-09-23T03:15:57.15878Z     When I search for the destination "Market Street" ... passed in 1.295s
+2026-09-23T03:15:57.46381Z     Then every tariff shows its catalog name and price ... failed in 0.085s
+2026-09-23T03:15:57.46384Z Assertion Failed: ride 2 price ==> expected: <~34.54 €> but was: <~36.99 €>
+2026-09-23T03:15:57.46742Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Ride_search_lists_three_tariffs_with_prices_1.txt
+2026-09-23T03:16:02.29895Z 
+2026-09-23T03:16:02.29911Z   Scenario: Slow backend keeps the loading indicator visible
+2026-09-23T03:16:03.54353Z     Given the map is ready ... passed in 1.117s
+2026-09-23T03:16:03.68182Z     When I enable the sandbox state "slow_backend_response" ... passed in 0.029s
+2026-09-23T03:16:03.99360Z     And I start a search for "Market Street" without waiting for tariffs ... passed in 0.209s
+2026-09-23T03:16:12.62552Z     Then the loading indicator shows and the tariffs still arrive ... passed in 8.509s
+2026-09-23T03:16:16.61998Z 
+2026-09-23T03:16:16.62002Z   Scenario: Backend error on search offers a retry
+2026-09-23T03:16:17.88242Z     Given the map is ready ... passed in 1.142s
+2026-09-23T03:16:18.01486Z     When I enable the sandbox state "backend_error" ... passed in 0.028s
+2026-09-23T03:16:18.31612Z     And I start a search for "Market Street" without waiting for tariffs ... passed in 0.200s
+2026-09-23T03:16:19.58152Z     Then the tariff search shows the backend error with a retry ... passed in 1.165s
+2026-09-23T03:16:19.71622Z     When I disable the sandbox state "backend_error" ... passed in 0.027s
+2026-09-23T03:16:20.53333Z     And I tap Retry ... passed in 0.664s
+2026-09-23T03:16:31.21516Z     Then the tariff list is shown ... failed in 10.479s
+2026-09-23T03:16:31.21519Z Traceback (most recent call last):
+2026-09-23T03:16:31.21520Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+2026-09-23T03:16:31.21522Z     match.run(runner.context)
+2026-09-23T03:16:31.21522Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+2026-09-23T03:16:31.21522Z     self.func(context, *args, **kwargs)
+2026-09-23T03:16:31.21523Z   File "appium-tests/features/steps/map_steps.py", line 104, in _tariff_list
+2026-09-23T03:16:31.21523Z     map_actions.await_tariff_list()
+2026-09-23T03:16:31.21523Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/map_actions.py", line 94, in await_tariff_list
+2026-09-23T03:16:31.21523Z     map_page.rides_list.wait_for()
+2026-09-23T03:16:31.21524Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+2026-09-23T03:16:31.21524Z     return self._wait(timeout).until(
+2026-09-23T03:16:31.21524Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-23T03:16:31.21524Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+2026-09-23T03:16:31.21525Z     raise TimeoutException(message, screen, stacktrace)
+2026-09-23T03:16:31.21525Z selenium.common.exceptions.TimeoutException: Message: waiting for visibility of element located by AppiumBy.id: rides_list (tried for 10 second(s) with 500 milliseconds interval)
+2026-09-23T03:16:31.21526Z Stacktrace:
+2026-09-23T03:16:31.21526Z NoSuchElementError: An element could not be located on the page using the given search parameters.
+2026-09-23T03:16:31.21527Z     at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+2026-09-23T03:16:31.21528Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:16:31.21528Z     at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+2026-09-23T03:16:31.21529Z     at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2026-09-23T03:16:31.21529Z 
+2026-09-23T03:16:31.21887Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Backend_error_on_search_offers_a_retry_1.txt
+2026-09-23T03:16:35.45667Z 
+2026-09-23T03:16:35.45682Z   Scenario: Minivan tariff grays out while unavailable
+2026-09-23T03:16:37.40793Z     Given the map is ready ... passed in 1.606s
+2026-09-23T03:16:48.33734Z     When I search for the destination "Market Street" ... failed in 10.661s
+2026-09-23T03:16:48.33757Z Traceback (most recent call last):
+2026-09-23T03:16:48.33758Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+2026-09-23T03:16:48.33764Z     match.run(runner.context)
+2026-09-23T03:16:48.33764Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+2026-09-23T03:16:48.33765Z     self.func(context, *args, **kwargs)
+2026-09-23T03:16:48.33765Z   File "appium-tests/features/steps/map_steps.py", line 18, in _search_destination
+2026-09-23T03:16:48.33766Z     map_actions.search_destination(destination)
+2026-09-23T03:16:48.33766Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/map_actions.py", line 38, in search_destination
+2026-09-23T03:16:48.33766Z     map_page.rides_list.wait_for()
+2026-09-23T03:16:48.33766Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+2026-09-23T03:16:48.33767Z     return self._wait(timeout).until(
+2026-09-23T03:16:48.33767Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-23T03:16:48.33767Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+2026-09-23T03:16:48.33768Z     raise TimeoutException(message, screen, stacktrace)
+2026-09-23T03:16:48.33768Z selenium.common.exceptions.TimeoutException: Message: waiting for visibility of element located by AppiumBy.id: rides_list (tried for 10 second(s) with 500 milliseconds interval)
+2026-09-23T03:16:48.33768Z Stacktrace:
+2026-09-23T03:16:48.33769Z NoSuchElementError: An element could not be located on the page using the given search parameters.
+2026-09-23T03:16:48.33770Z     at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+2026-09-23T03:16:48.33771Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:16:48.33771Z     at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+2026-09-23T03:16:48.33771Z     at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2026-09-23T03:16:48.33772Z 
+2026-09-23T03:16:48.34159Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Minivan_tariff_grays_out_while_unavailable_1.txt
+2026-09-23T03:16:52.60235Z 
+2026-09-23T03:16:52.60252Z   Scenario: Pull to refresh reloads tariffs without Find offers
+2026-09-23T03:17:04.35693Z     Given I search for the destination "Market Street" ... failed in 11.528s
+2026-09-23T03:17:04.35708Z Traceback (most recent call last):
+2026-09-23T03:17:04.35710Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+2026-09-23T03:17:04.35711Z     match.run(runner.context)
+2026-09-23T03:17:04.35711Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+2026-09-23T03:17:04.35712Z     self.func(context, *args, **kwargs)
+2026-09-23T03:17:04.35712Z   File "appium-tests/features/steps/map_steps.py", line 18, in _search_destination
+2026-09-23T03:17:04.35713Z     map_actions.search_destination(destination)
+2026-09-23T03:17:04.35713Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/map_actions.py", line 38, in search_destination
+2026-09-23T03:17:04.35713Z     map_page.rides_list.wait_for()
+2026-09-23T03:17:04.35713Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+2026-09-23T03:17:04.35714Z     return self._wait(timeout).until(
+2026-09-23T03:17:04.35714Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-23T03:17:04.35714Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+2026-09-23T03:17:04.35715Z     raise TimeoutException(message, screen, stacktrace)
+2026-09-23T03:17:04.35715Z selenium.common.exceptions.TimeoutException: Message: waiting for visibility of element located by AppiumBy.id: rides_list (tried for 10 second(s) with 500 milliseconds interval)
+2026-09-23T03:17:04.35715Z Stacktrace:
+2026-09-23T03:17:04.35716Z NoSuchElementError: An element could not be located on the page using the given search parameters.
+2026-09-23T03:17:04.35717Z     at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+2026-09-23T03:17:04.35718Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:17:04.35718Z     at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+2026-09-23T03:17:04.35719Z     at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2026-09-23T03:17:04.35719Z 
+2026-09-23T03:17:04.36086Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Pull_to_refresh_reloads_tariffs_without_Find_offers_1.txt
+2026-09-23T03:17:04.73601Z 
+2026-09-23T03:17:04.73659Z Feature: Notifications
+2026-09-23T03:17:08.61131Z 
+2026-09-23T03:17:08.61135Z   Scenario: Ride updates appear and can be marked as read
+2026-09-23T03:17:20.81206Z     Given I search for the destination "Market Street" ... failed in 11.975s
+2026-09-23T03:17:20.81219Z Traceback (most recent call last):
+2026-09-23T03:17:20.81220Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+2026-09-23T03:17:20.81221Z     match.run(runner.context)
+2026-09-23T03:17:20.81221Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+2026-09-23T03:17:20.81222Z     self.func(context, *args, **kwargs)
+2026-09-23T03:17:20.81222Z   File "appium-tests/features/steps/map_steps.py", line 18, in _search_destination
+2026-09-23T03:17:20.81223Z     map_actions.search_destination(destination)
+2026-09-23T03:17:20.81223Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/map_actions.py", line 38, in search_destination
+2026-09-23T03:17:20.81223Z     map_page.rides_list.wait_for()
+2026-09-23T03:17:20.81224Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+2026-09-23T03:17:20.81224Z     return self._wait(timeout).until(
+2026-09-23T03:17:20.81224Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-23T03:17:20.81224Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+2026-09-23T03:17:20.81225Z     raise TimeoutException(message, screen, stacktrace)
+2026-09-23T03:17:20.81225Z selenium.common.exceptions.TimeoutException: Message: waiting for visibility of element located by AppiumBy.id: rides_list (tried for 10 second(s) with 500 milliseconds interval)
+2026-09-23T03:17:20.81226Z Stacktrace:
+2026-09-23T03:17:20.81226Z NoSuchElementError: An element could not be located on the page using the given search parameters.
+2026-09-23T03:17:20.81227Z     at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+2026-09-23T03:17:20.81228Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:17:20.81228Z     at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+2026-09-23T03:17:20.81228Z     at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2026-09-23T03:17:20.81229Z 
+2026-09-23T03:17:20.81647Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Ride_updates_appear_and_can_be_marked_as_read_1.txt
+2026-09-23T03:17:21.15271Z 
+2026-09-23T03:17:21.15303Z Feature: Onboarding
+2026-09-23T03:17:25.45059Z 
+2026-09-23T03:17:25.45132Z   Scenario: Full onboarding opens the map
+2026-09-23T03:17:26.28993Z     Given the app starts on phone login ... passed in 0.664s
+2026-09-23T03:17:27.90039Z     When I submit the phone "999999999" and land on the OTP screen ... failed in 1.437s
+2026-09-23T03:17:27.90054Z Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>
+2026-09-23T03:17:27.90499Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Full_onboarding_opens_the_map_1.txt
+2026-09-23T03:17:32.52440Z 
+2026-09-23T03:17:32.52542Z   Scenario: Wrong OTP shows an error
+2026-09-23T03:17:33.35219Z     Given the app starts on phone login ... passed in 0.654s
+2026-09-23T03:17:34.59842Z     When I submit a valid phone and a wrong OTP ... passed in 1.129s
+2026-09-23T03:17:34.72760Z     Then the wrong OTP error is shown ... passed in 0.021s
+2026-09-23T03:17:39.23497Z 
+2026-09-23T03:17:39.23676Z   Scenario: Ride options show prices after search
+2026-09-23T03:17:40.95958Z     Given I complete onboarding to the map ... failed in 1.545s
+2026-09-23T03:17:40.95961Z Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>
+2026-09-23T03:17:40.96329Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Ride_options_show_prices_after_search_1.txt
+2026-09-23T03:17:41.15805Z 
+2026-09-23T03:17:41.15810Z Feature: Order history
+2026-09-23T03:17:44.92778Z 
+2026-09-23T03:17:44.92782Z   Scenario: Order history shows past orders with prices
+2026-09-23T03:17:46.20138Z     Given the map is ready ... passed in 1.150s
+2026-09-23T03:17:57.19481Z     When I open Order history from the drawer ... failed in 10.824s
+2026-09-23T03:17:57.19502Z Traceback (most recent call last):
+2026-09-23T03:17:57.19503Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+2026-09-23T03:17:57.19504Z     match.run(runner.context)
+2026-09-23T03:17:57.19504Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+2026-09-23T03:17:57.19504Z     self.func(context, *args, **kwargs)
+2026-09-23T03:17:57.19505Z   File "appium-tests/features/steps/drawer_steps.py", line 12, in _open_orders
+2026-09-23T03:17:57.19505Z     drawer_actions.open_orders()
+2026-09-23T03:17:57.19505Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/drawer_actions.py", line 18, in open_orders
+2026-09-23T03:17:57.19505Z     map_page.drawer_orders_item.retry_click(message="could not open Order history from the drawer")
+2026-09-23T03:17:57.19506Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 70, in retry_click
+2026-09-23T03:17:57.19506Z     ).until(
+2026-09-23T03:17:57.19506Z       ^^^^^^
+2026-09-23T03:17:57.19507Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+2026-09-23T03:17:57.19508Z     raise TimeoutException(message, screen, stacktrace)
+2026-09-23T03:17:57.19508Z selenium.common.exceptions.TimeoutException: Message: could not open Order history from the drawer (tried for 10 second(s) with 300 milliseconds interval)
+2026-09-23T03:17:57.19508Z Stacktrace:
+2026-09-23T03:17:57.19509Z NoSuchElementError: An element could not be located on the page using the given search parameters.
+2026-09-23T03:17:57.19510Z     at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+2026-09-23T03:17:57.19511Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:17:57.19511Z     at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+2026-09-23T03:17:57.19512Z     at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2026-09-23T03:17:57.19512Z 
+2026-09-23T03:17:57.19895Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Order_history_shows_past_orders_with_prices_1.txt
+2026-09-23T03:17:57.39991Z 
+2026-09-23T03:17:57.40031Z Feature: Order history
+2026-09-23T03:18:01.43996Z 
+2026-09-23T03:18:01.44001Z   Scenario: Back from order history returns to the ride form
+2026-09-23T03:18:13.63994Z     Given I open Order history from the drawer ... failed in 11.973s
+2026-09-23T03:18:13.64008Z Traceback (most recent call last):
+2026-09-23T03:18:13.64010Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+2026-09-23T03:18:13.64011Z     match.run(runner.context)
+2026-09-23T03:18:13.64011Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+2026-09-23T03:18:13.64012Z     self.func(context, *args, **kwargs)
+2026-09-23T03:18:13.64012Z   File "appium-tests/features/steps/drawer_steps.py", line 12, in _open_orders
+2026-09-23T03:18:13.64012Z     drawer_actions.open_orders()
+2026-09-23T03:18:13.64012Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/drawer_actions.py", line 18, in open_orders
+2026-09-23T03:18:13.64013Z     map_page.drawer_orders_item.retry_click(message="could not open Order history from the drawer")
+2026-09-23T03:18:13.64013Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 70, in retry_click
+2026-09-23T03:18:13.64013Z     ).until(
+2026-09-23T03:18:13.64014Z       ^^^^^^
+2026-09-23T03:18:13.64014Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+2026-09-23T03:18:13.64015Z     raise TimeoutException(message, screen, stacktrace)
+2026-09-23T03:18:13.64016Z selenium.common.exceptions.TimeoutException: Message: could not open Order history from the drawer (tried for 10 second(s) with 300 milliseconds interval)
+2026-09-23T03:18:13.64016Z Stacktrace:
+2026-09-23T03:18:13.64016Z NoSuchElementError: An element could not be located on the page using the given search parameters.
+2026-09-23T03:18:13.64017Z     at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+2026-09-23T03:18:13.64018Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:18:13.64018Z     at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+2026-09-23T03:18:13.64019Z     at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2026-09-23T03:18:13.64019Z 
+2026-09-23T03:18:13.64398Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Back_from_order_history_returns_to_the_ride_form_1.txt
+2026-09-23T03:18:13.90787Z 
+2026-09-23T03:18:13.90798Z Feature: Order history
+2026-09-23T03:18:17.82221Z 
+2026-09-23T03:18:17.82228Z   Scenario: Backend error shows the order history error
+2026-09-23T03:18:19.05466Z     Given the map is ready ... passed in 1.103s
+2026-09-23T03:18:19.20352Z     When I enable the sandbox state "backend_error" ... passed in 0.036s
+2026-09-23T03:18:30.19798Z     And I open Order history from the drawer ... failed in 10.816s
+2026-09-23T03:18:30.19802Z Traceback (most recent call last):
+2026-09-23T03:18:30.19803Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+2026-09-23T03:18:30.19804Z     match.run(runner.context)
+2026-09-23T03:18:30.19805Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+2026-09-23T03:18:30.19805Z     self.func(context, *args, **kwargs)
+2026-09-23T03:18:30.19805Z   File "appium-tests/features/steps/drawer_steps.py", line 12, in _open_orders
+2026-09-23T03:18:30.19805Z     drawer_actions.open_orders()
+2026-09-23T03:18:30.19806Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/drawer_actions.py", line 18, in open_orders
+2026-09-23T03:18:30.19806Z     map_page.drawer_orders_item.retry_click(message="could not open Order history from the drawer")
+2026-09-23T03:18:30.19806Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 70, in retry_click
+2026-09-23T03:18:30.19806Z     ).until(
+2026-09-23T03:18:30.19807Z       ^^^^^^
+2026-09-23T03:18:30.19807Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+2026-09-23T03:18:30.19807Z     raise TimeoutException(message, screen, stacktrace)
+2026-09-23T03:18:30.19807Z selenium.common.exceptions.TimeoutException: Message: could not open Order history from the drawer (tried for 10 second(s) with 300 milliseconds interval)
+2026-09-23T03:18:30.19808Z Stacktrace:
+2026-09-23T03:18:30.19808Z NoSuchElementError: An element could not be located on the page using the given search parameters.
+2026-09-23T03:18:30.19809Z     at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+2026-09-23T03:18:30.19810Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:18:30.19810Z     at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+2026-09-23T03:18:30.19811Z     at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2026-09-23T03:18:30.19811Z 
+2026-09-23T03:18:30.20171Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Backend_error_shows_the_order_history_error_1.txt
+2026-09-23T03:18:30.44562Z 
+2026-09-23T03:18:30.44612Z Feature: Onboarding
+2026-09-23T03:18:34.99013Z 
+2026-09-23T03:18:34.99133Z   Scenario: Extra OTP digits beyond four are ignored
+2026-09-23T03:18:35.80218Z     Given the app starts on phone login ... passed in 0.658s
+2026-09-23T03:18:36.85844Z     And I submit the phone "999999999" and land on the OTP screen ... failed in 0.901s
+2026-09-23T03:18:36.85847Z Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>
+2026-09-23T03:18:36.86276Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Extra_OTP_digits_beyond_four_are_ignored_1.txt
+2026-09-23T03:18:41.34934Z 
+2026-09-23T03:18:41.34960Z   Scenario: Correct OTP after a wrong attempt signs in
+2026-09-23T03:18:42.19322Z     Given the app starts on phone login ... passed in 0.648s
+2026-09-23T03:18:43.54799Z     When I submit a valid phone and a wrong OTP ... passed in 1.224s
+2026-09-23T03:18:43.68385Z     Then the wrong OTP error is shown ... passed in 0.020s
+2026-09-23T03:18:44.10006Z     When I clear the code and confirm the valid OTP ... passed in 0.249s
+2026-09-23T03:18:44.22236Z     Then the passkey promo opens ... passed in 0.012s
+2026-09-23T03:18:48.90534Z 
+2026-09-23T03:18:48.90589Z   Scenario: OTP resend is locked by a cooldown
+2026-09-23T03:18:49.71977Z     Given the app starts on phone login ... passed in 0.656s
+2026-09-23T03:18:50.78836Z     When I submit the phone "999999999" and land on the OTP screen ... failed in 0.915s
+2026-09-23T03:18:50.78839Z Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>
+2026-09-23T03:18:50.79276Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_OTP_resend_is_locked_by_a_cooldown_1.txt
+2026-09-23T03:18:51.04649Z 
+2026-09-23T03:18:51.04688Z Feature: Onboarding
+2026-09-23T03:18:55.43557Z 
+2026-09-23T03:18:55.43576Z   Scenario: Skip on the passkey promo continues to location onboarding
+2026-09-23T03:18:57.18535Z     Given I reach the passkey promo ... failed in 1.570s
+2026-09-23T03:18:57.18539Z Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>
+2026-09-23T03:18:57.18940Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Skip_on_the_passkey_promo_continues_to_location_onboarding_1.txt
+2026-09-23T03:19:01.95299Z 
+2026-09-23T03:19:01.95331Z   Scenario: Create a passkey continues to location onboarding
+2026-09-23T03:19:03.71971Z     Given I reach the passkey promo ... failed in 1.591s
+2026-09-23T03:19:03.71978Z Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>
+2026-09-23T03:19:03.72358Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Create_a_passkey_continues_to_location_onboarding_1.txt
+2026-09-23T03:19:03.96073Z 
+2026-09-23T03:19:03.96110Z Feature: Onboarding
+2026-09-23T03:19:08.23186Z 
+2026-09-23T03:19:08.23215Z   Scenario: Short phone shows a validation error
+2026-09-23T03:19:09.03393Z     Given the app starts on phone login ... passed in 0.646s
+2026-09-23T03:19:09.98886Z     When I submit the phone "1234567" ... passed in 0.811s
+2026-09-23T03:19:10.12214Z     Then the phone validation error is shown ... passed in 0.029s
+2026-09-23T03:19:14.48373Z 
+2026-09-23T03:19:14.48389Z   Scenario: Phone input keeps digits only
+2026-09-23T03:19:15.28802Z     Given the app starts on phone login ... passed in 0.657s
+2026-09-23T03:19:15.51734Z     When I type "abc123-45.678" into the phone field ... passed in 0.035s
+2026-09-23T03:19:15.66934Z     Then the phone field shows only the digits "12345678" ... passed in 0.027s
+2026-09-23T03:19:20.55121Z 
+2026-09-23T03:19:20.55218Z   Scenario: Eight digit phone opens the OTP screen
+2026-09-23T03:19:21.36504Z     Given the app starts on phone login ... passed in 0.645s
+2026-09-23T03:19:22.45930Z     When I submit the phone "12345678" and land on the OTP screen ... failed in 0.924s
+2026-09-23T03:19:22.45933Z Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>
+2026-09-23T03:19:22.46271Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Eight_digit_phone_opens_the_OTP_screen_1.txt
+2026-09-23T03:19:27.01858Z 
+2026-09-23T03:19:27.01865Z   Scenario: Phone form is empty after returning from OTP
+2026-09-23T03:19:27.81722Z     Given the app starts on phone login ... passed in 0.638s
+2026-09-23T03:19:28.87494Z     And I submit the phone "999999999" and land on the OTP screen ... failed in 0.893s
+2026-09-23T03:19:28.87497Z Assertion Failed: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>
+2026-09-23T03:19:28.87855Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Phone_form_is_empty_after_returning_from_OTP_1.txt
+2026-09-23T03:19:29.09710Z 
+2026-09-23T03:19:29.09716Z Feature: Map
+2026-09-23T03:19:32.84599Z 
+2026-09-23T03:19:32.84615Z   Scenario: Region banner shows and hides with the sandbox state
+2026-09-23T03:19:34.09203Z     Given the map is ready ... passed in 1.117s
+2026-09-23T03:19:34.24469Z     When I enable the sandbox state "region_unavailable" ... passed in 0.030s
+2026-09-23T03:19:34.36476Z     Then the region banner is shown ... passed in 0.018s
+2026-09-23T03:19:34.51437Z     When I disable the sandbox state "region_unavailable" ... passed in 0.029s
+2026-09-23T03:19:34.63755Z     Then the region banner is gone ... passed in 0.019s
+2026-09-23T03:19:38.62382Z 
+2026-09-23T03:19:38.62386Z   Scenario: Region banner does not block ride search
+2026-09-23T03:19:39.85494Z     Given the map is ready ... passed in 1.115s
+2026-09-23T03:19:39.99718Z     When I enable the sandbox state "region_unavailable" ... passed in 0.027s
+2026-09-23T03:19:40.11610Z     Then the region banner is shown ... passed in 0.019s
+2026-09-23T03:19:41.96856Z     When I search for the destination "Market Street" ... failed in 1.811s
+2026-09-23T03:19:41.96859Z Traceback (most recent call last):
+2026-09-23T03:19:41.96860Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+2026-09-23T03:19:41.96861Z     match.run(runner.context)
+2026-09-23T03:19:41.96862Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+2026-09-23T03:19:41.96862Z     self.func(context, *args, **kwargs)
+2026-09-23T03:19:41.96862Z   File "appium-tests/features/steps/map_steps.py", line 18, in _search_destination
+2026-09-23T03:19:41.96862Z     map_actions.search_destination(destination)
+2026-09-23T03:19:41.96863Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/map_actions.py", line 38, in search_destination
+2026-09-23T03:19:41.96863Z     map_page.rides_list.wait_for()
+2026-09-23T03:19:41.96863Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+2026-09-23T03:19:41.96863Z     return self._wait(timeout).until(
+2026-09-23T03:19:41.96863Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-23T03:19:41.96864Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 112, in until
+2026-09-23T03:19:41.96864Z     value = method(self._driver)
+2026-09-23T03:19:41.96865Z             ^^^^^^^^^^^^^^^^^^^^
+2026-09-23T03:19:41.96865Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/expected_conditions.py", line 188, in _predicate
+2026-09-23T03:19:41.96866Z     return _element_if_visible(driver.find_element(*locator))
+2026-09-23T03:19:41.96866Z                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-23T03:19:41.96866Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/remote/webdriver.py", line 974, in find_element
+2026-09-23T03:19:41.96866Z     return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+2026-09-23T03:19:41.96867Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-23T03:19:41.96867Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/remote/webdriver.py", line 566, in execute
+2026-09-23T03:19:41.96867Z     self.error_handler.check_response(response)
+2026-09-23T03:19:41.96867Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/appium/webdriver/errorhandler.py", line 125, in check_response
+2026-09-23T03:19:41.96867Z     raise exception_class(msg=message, stacktrace=format_stacktrace(stacktrace))
+2026-09-23T03:19:41.96868Z selenium.common.exceptions.WebDriverException: Message: An unknown server-side error occurred while processing the command. Original error: Could not proxy command to the remote server. Original error: socket hang up
+2026-09-23T03:19:41.96869Z Stacktrace:
+2026-09-23T03:19:41.96869Z UnknownError: An unknown server-side error occurred while processing the command. Original error: Could not proxy command to the remote server. Original error: socket hang up
+2026-09-23T03:19:41.96869Z     at UIA2Proxy.command (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/jsonwp-proxy/proxy.js:350:13)
+2026-09-23T03:19:41.96869Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:19:41.96870Z     at AndroidUiautomator2Driver.doFindElementOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/lib/commands/find.js:40:5)
+2026-09-23T03:19:41.96870Z     at doFind (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:47:17)
+2026-09-23T03:19:41.96870Z     at wrappedCondFn (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/timeout.ts:141:14)
+2026-09-23T03:19:41.96871Z     at spin (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/asyncbox/lib/asyncbox.js:219:20)
+2026-09-23T03:19:41.96872Z     at waitForCondition (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/asyncbox/lib/asyncbox.js:236:10)
+2026-09-23T03:19:41.96872Z     at AndroidUiautomator2Driver.implicitWaitForCondition (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/timeout.ts:143:12)
+2026-09-23T03:19:41.96872Z     at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:70:5)
+2026-09-23T03:19:41.96873Z     at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+2026-09-23T03:19:41.96873Z     at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2026-09-23T03:19:41.96873Z 
+2026-09-23T03:19:41.96873Z Captured stdout:
+2026-09-23T03:19:41.96874Z ArtifactsOnFailure: Failure screenshot capture failed: Message: An unknown server-side error occurred while processing the command. Original error: 'GET /screenshot' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+2026-09-23T03:19:41.96876Z Stacktrace:
+2026-09-23T03:19:41.96876Z UnknownError: An unknown server-side error occurred while processing the command. Original error: 'GET /screenshot' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+2026-09-23T03:19:41.96877Z     at UIA2Proxy.command (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/jsonwp-proxy/proxy.js:350:13)
+2026-09-23T03:19:41.96877Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:19:41.96878Z     at AndroidUiautomator2Driver.getScreenshot (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/lib/commands/screenshot.js:42:5)
+2026-09-23T03:19:41.96878Z ArtifactsOnFailure: UI page source capture failed: Message: 'GET /session/4a5af6fb-13eb-4bfa-be28-f356dff55d51/source' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+2026-09-23T03:19:41.96878Z Stacktrace:
+2026-09-23T03:19:41.96878Z InvalidContextError: 'GET /session/4a5af6fb-13eb-4bfa-be28-f356dff55d51/source' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+2026-09-23T03:19:41.96879Z     at UIA2Proxy.proxyCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/lib/uiautomator2.js:30:13)
+2026-09-23T03:19:41.96879Z     at UIA2Proxy.proxyReqRes (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/jsonwp-proxy/proxy.js:405:43)
+2026-09-23T03:19:41.96879Z     at runCommandPromise (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/driver.ts:115:20)
+2026-09-23T03:19:41.96879Z     at /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:171:12
+2026-09-23T03:19:41.96880Z     at AsyncLock._promiseTry (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:306:31)
+2026-09-23T03:19:41.96880Z     at exec (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:170:9)
+2026-09-23T03:19:41.96881Z     at AsyncLock.acquire (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/async-lock/lib/index.js:189:3)
+2026-09-23T03:19:41.96882Z     at AndroidUiautomator2Driver.executeCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/driver.ts:159:39)
+2026-09-23T03:19:41.96882Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:19:41.96882Z     at defaultBehavior (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium/lib/appium.js:769:14)
+2026-09-23T03:19:41.96883Z     at AppiumDriver.executeWrappedCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium/lib/appium.js:882:16)
+2026-09-23T03:19:41.96883Z     at AppiumDriver.executeCommand (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium/lib/appium.js:781:17)
+2026-09-23T03:19:41.96883Z     at doJwpProxy (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/@appium/base-driver/lib/protocol/protocol.js:549:5)
+2026-09-23T03:19:41.96883Z     at asyncHandler (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/@appium/base-driver/lib/protocol/protocol.js:328:11)
+2026-09-23T03:19:41.97507Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Region_banner_does_not_block_ride_search_1.txt
+2026-09-23T03:19:42.19595Z 
+2026-09-23T03:19:42.19647Z Feature: E2E
+2026-09-23T03:19:45.93469Z 
+2026-09-23T03:19:45.93473Z   Scenario: Search a ride then check order history
+2026-09-23T03:19:47.17977Z     Given the map is ready ... passed in 1.122s
+2026-09-23T03:19:57.96541Z     When I search for the destination "Market Street" ... failed in 10.521s
+2026-09-23T03:19:57.96565Z Traceback (most recent call last):
+2026-09-23T03:19:57.96567Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+2026-09-23T03:19:57.96568Z     match.run(runner.context)
+2026-09-23T03:19:57.96569Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+2026-09-23T03:19:57.96569Z     self.func(context, *args, **kwargs)
+2026-09-23T03:19:57.96569Z   File "appium-tests/features/steps/map_steps.py", line 18, in _search_destination
+2026-09-23T03:19:57.96569Z     map_actions.search_destination(destination)
+2026-09-23T03:19:57.96570Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/map_actions.py", line 38, in search_destination
+2026-09-23T03:19:57.96570Z     map_page.rides_list.wait_for()
+2026-09-23T03:19:57.96570Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+2026-09-23T03:19:57.96570Z     return self._wait(timeout).until(
+2026-09-23T03:19:57.96571Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-23T03:19:57.96571Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+2026-09-23T03:19:57.96571Z     raise TimeoutException(message, screen, stacktrace)
+2026-09-23T03:19:57.96572Z selenium.common.exceptions.TimeoutException: Message: waiting for visibility of element located by AppiumBy.id: rides_list (tried for 10 second(s) with 500 milliseconds interval)
+2026-09-23T03:19:57.96572Z Stacktrace:
+2026-09-23T03:19:57.96572Z NoSuchElementError: An element could not be located on the page using the given search parameters.
+2026-09-23T03:19:57.96576Z     at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+2026-09-23T03:19:57.96582Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:19:57.96583Z     at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+2026-09-23T03:19:57.96584Z     at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2026-09-23T03:19:57.96585Z 
+2026-09-23T03:19:57.96947Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Search_a_ride_then_check_order_history_1.txt
+2026-09-23T03:19:58.21240Z 
+2026-09-23T03:19:58.21249Z Feature: E2E
+2026-09-23T03:20:02.03561Z 
+2026-09-23T03:20:02.03565Z   Scenario: Complete a ride and see it in order history
+2026-09-23T03:20:04.59736Z     Given I search for the destination "Market Street" ... passed in 2.415s
+2026-09-23T03:20:07.74333Z     When I order the "Yellow" tariff and a driver is found ... passed in 3.027s
+2026-09-23T03:20:07.88693Z     Then the driver is found and the ride can be completed ... passed in 0.039s
+2026-09-23T03:20:08.06324Z     When I complete the ride ... passed in 0.061s
+2026-09-23T03:20:26.62069Z     Then the Yellow ride is completed at its history price ... passed in 18.424s
+2026-09-23T03:20:27.25717Z     When I return home after the ride ... passed in 0.526s
+2026-09-23T03:20:27.49395Z     Then every tariff shows its catalog name and price ... failed in 0.073s
+2026-09-23T03:20:27.49398Z Assertion Failed: ride 2 price ==> expected: <~34.54 €> but was: <~36.99 €>
+2026-09-23T03:20:27.49705Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Complete_a_ride_and_see_it_in_order_history_1.txt
+2026-09-23T03:20:31.89989Z 
+2026-09-23T03:20:31.89994Z   Scenario: Cancel a ride without adding it to order history
+2026-09-23T03:20:43.64174Z     Given I search for the destination "Market Street" ... failed in 11.558s
+2026-09-23T03:20:43.64182Z Traceback (most recent call last):
+2026-09-23T03:20:43.64184Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+2026-09-23T03:20:43.64185Z     match.run(runner.context)
+2026-09-23T03:20:43.64185Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+2026-09-23T03:20:43.64185Z     self.func(context, *args, **kwargs)
+2026-09-23T03:20:43.64185Z   File "appium-tests/features/steps/map_steps.py", line 18, in _search_destination
+2026-09-23T03:20:43.64186Z     map_actions.search_destination(destination)
+2026-09-23T03:20:43.64186Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/map_actions.py", line 38, in search_destination
+2026-09-23T03:20:43.64187Z     map_page.rides_list.wait_for()
+2026-09-23T03:20:43.64187Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+2026-09-23T03:20:43.64187Z     return self._wait(timeout).until(
+2026-09-23T03:20:43.64187Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-23T03:20:43.64188Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+2026-09-23T03:20:43.64188Z     raise TimeoutException(message, screen, stacktrace)
+2026-09-23T03:20:43.64188Z selenium.common.exceptions.TimeoutException: Message: waiting for visibility of element located by AppiumBy.id: rides_list (tried for 10 second(s) with 500 milliseconds interval)
+2026-09-23T03:20:43.64189Z Stacktrace:
+2026-09-23T03:20:43.64189Z NoSuchElementError: An element could not be located on the page using the given search parameters.
+2026-09-23T03:20:43.64196Z     at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+2026-09-23T03:20:43.64196Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:20:43.64197Z     at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+2026-09-23T03:20:43.64197Z     at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2026-09-23T03:20:43.64198Z 
+2026-09-23T03:20:43.64657Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Cancel_a_ride_without_adding_it_to_order_history_1.txt
+2026-09-23T03:20:47.65645Z 
+2026-09-23T03:20:47.65655Z   Scenario: No driver found returns to the tariff list
+2026-09-23T03:20:50.13358Z     Given I search for the destination "Market Street" ... passed in 2.352s
+2026-09-23T03:20:50.27090Z     When I enable the sandbox state "driver_not_found" ... passed in 0.027s
+2026-09-23T03:20:51.77812Z     And I order the "Yellow" tariff while no driver is available ... passed in 1.399s
+2026-09-23T03:20:53.06865Z     Then the driver search reports no cars and the tariff list is back ... passed in 1.187s
+2026-09-23T03:20:53.32467Z     And every tariff shows its catalog name and price ... failed in 0.087s
+2026-09-23T03:20:53.32470Z Assertion Failed: ride 2 price ==> expected: <~34.54 €> but was: <~36.99 €>
+2026-09-23T03:20:53.32822Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_No_driver_found_returns_to_the_tariff_list_1.txt
+2026-09-23T03:20:53.50374Z 
+2026-09-23T03:20:53.50466Z Feature: Support
+2026-09-23T03:20:57.50736Z 
+2026-09-23T03:20:57.50740Z   Scenario: Support FAQ expands and contact actions respond
+2026-09-23T03:20:58.72715Z     Given the map is ready ... passed in 1.110s
+2026-09-23T03:21:09.85578Z     When I open Support from the drawer ... failed in 10.957s
+2026-09-23T03:21:09.85589Z Traceback (most recent call last):
+2026-09-23T03:21:09.85590Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/model.py", line 1329, in run
+2026-09-23T03:21:09.85591Z     match.run(runner.context)
+2026-09-23T03:21:09.85592Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/behave/matchers.py", line 98, in run
+2026-09-23T03:21:09.85592Z     self.func(context, *args, **kwargs)
+2026-09-23T03:21:09.85592Z   File "appium-tests/features/steps/drawer_steps.py", line 17, in _open_support
+2026-09-23T03:21:09.85592Z     drawer_actions.open_support()
+2026-09-23T03:21:09.85593Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/actions/drawer_actions.py", line 24, in open_support
+2026-09-23T03:21:09.85593Z     map_page.drawer_help_item.retry_click(message="could not open Support from the drawer")
+2026-09-23T03:21:09.85593Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/sandbox_ui/pages/element.py", line 70, in retry_click
+2026-09-23T03:21:09.85593Z     ).until(
+2026-09-23T03:21:09.85594Z       ^^^^^^
+2026-09-23T03:21:09.85594Z   File "/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 121, in until
+2026-09-23T03:21:09.85594Z     raise TimeoutException(message, screen, stacktrace)
+2026-09-23T03:21:09.85595Z selenium.common.exceptions.TimeoutException: Message: could not open Support from the drawer (tried for 10 second(s) with 300 milliseconds interval)
+2026-09-23T03:21:09.85595Z Stacktrace:
+2026-09-23T03:21:09.85595Z NoSuchElementError: An element could not be located on the page using the given search parameters.
+2026-09-23T03:21:09.85597Z     at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+2026-09-23T03:21:09.85597Z     at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-09-23T03:21:09.85598Z     at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+2026-09-23T03:21:09.85598Z     at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+2026-09-23T03:21:09.85599Z 
+2026-09-23T03:21:09.86029Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Support_FAQ_expands_and_contact_actions_respond_1.txt
+2026-09-23T03:21:10.16555Z 
+2026-09-23T03:21:10.16608Z Feature: Ride form
+2026-09-23T03:21:14.00740Z 
+2026-09-23T03:21:14.00756Z   Scenario: Choosing a tariff changes the single selected option
+2026-09-23T03:21:16.53323Z     Given I search for the destination "Market Street" ... passed in 2.389s
+2026-09-23T03:21:17.86864Z     When I select the "Yellow" tariff ... passed in 1.218s
+2026-09-23T03:21:18.04121Z     Then only the "Yellow" tariff is selected ... passed in 0.065s
+2026-09-23T03:21:18.16053Z     And the destination shows "Market Street" ... passed in 0.018s
+2026-09-23T03:21:18.42045Z     And every tariff shows its catalog name and price ... failed in 0.085s
+2026-09-23T03:21:18.42048Z Assertion Failed: ride 2 price ==> expected: <~34.54 €> but was: <~36.99 €>
+2026-09-23T03:21:18.42453Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Choosing_a_tariff_changes_the_single_selected_option_1.txt
+2026-09-23T03:21:22.39686Z 
+2026-09-23T03:21:22.39691Z   Scenario: Pull to refresh clears the selected tariff
+2026-09-23T03:21:24.92412Z     Given I search for the destination "Market Street" ... passed in 2.393s
+2026-09-23T03:21:25.74134Z     When I select the "Yellow" tariff ... passed in 0.708s
+2026-09-23T03:21:25.90045Z     Then only the "Yellow" tariff is selected ... passed in 0.058s
+2026-09-23T03:21:26.21569Z     When I pull down to refresh the tariffs ... passed in 0.212s
+2026-09-23T03:21:26.37813Z     Then no tariff is selected ... passed in 0.060s
+2026-09-23T03:21:26.62012Z     And every tariff shows its catalog name and price ... failed in 0.081s
+2026-09-23T03:21:26.62015Z Assertion Failed: ride 2 price ==> expected: <~34.54 €> but was: <~36.99 €>
+2026-09-23T03:21:26.62405Z FailureDigest: wrote /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/digests/test_log_Pull_to_refresh_clears_the_selected_tariff_1.txt
+2026-09-23T03:21:26.80581Z 
+2026-09-23T03:21:26.80688Z 
+2026-09-23T03:21:26.80690Z Failing scenarios:
+2026-09-23T03:21:26.80691Z   appium-tests/features/driver_signup.feature:4  Driver signup form validates and submits
+2026-09-23T03:21:26.80691Z   appium-tests/features/driver_signup_validation.feature:4  Whitespace only driver signup input is rejected
+2026-09-23T03:21:26.80692Z   appium-tests/features/driver_signup_validation.feature:11  Success message replaces the earlier validation error
+2026-09-23T03:21:26.80692Z   appium-tests/features/geo_onboarding.feature:5  Location request shows a processing overlay
+2026-09-23T03:21:26.80693Z   appium-tests/features/geo_onboarding.feature:11  Backend error keeps the user on location onboarding
+2026-09-23T03:21:26.80693Z   appium-tests/features/map_search.feature:4  Pickup is prefilled and can be changed
+2026-09-23T03:21:26.80693Z   appium-tests/features/map_search.feature:13  Tariffs load automatically without a Find offers button
+2026-09-23T03:21:26.80693Z   appium-tests/features/map_search.feature:25  Ride search lists three tariffs with prices
+2026-09-23T03:21:26.80693Z   appium-tests/features/map_search.feature:38  Backend error on search offers a retry
+2026-09-23T03:21:26.80694Z   appium-tests/features/map_search.feature:48  Minivan tariff grays out while unavailable
+2026-09-23T03:21:26.80694Z   appium-tests/features/map_search.feature:58  Pull to refresh reloads tariffs without Find offers
+2026-09-23T03:21:26.80694Z   appium-tests/features/notifications.feature:4  Ride updates appear and can be marked as read
+2026-09-23T03:21:26.80694Z   appium-tests/features/onboarding_smoke.feature:5  Full onboarding opens the map
+2026-09-23T03:21:26.80695Z   appium-tests/features/onboarding_smoke.feature:21  Ride options show prices after search
+2026-09-23T03:21:26.80695Z   appium-tests/features/order_history.feature:4  Order history shows past orders with prices
+2026-09-23T03:21:26.80696Z   appium-tests/features/order_history_navigation.feature:4  Back from order history returns to the ride form
+2026-09-23T03:21:26.80696Z   appium-tests/features/order_history_state.feature:4  Backend error shows the order history error
+2026-09-23T03:21:26.80696Z   appium-tests/features/otp_validation.feature:5  Extra OTP digits beyond four are ignored
+2026-09-23T03:21:26.80697Z   appium-tests/features/otp_validation.feature:20  OTP resend is locked by a cooldown
+2026-09-23T03:21:26.80697Z   appium-tests/features/passkey_promo.feature:5  Skip on the passkey promo continues to location onboarding
+2026-09-23T03:21:26.80697Z   appium-tests/features/passkey_promo.feature:12  Create a passkey continues to location onboarding
+2026-09-23T03:21:26.80697Z   appium-tests/features/phone_login_validation.feature:17  Eight digit phone opens the OTP screen
+2026-09-23T03:21:26.80698Z   appium-tests/features/phone_login_validation.feature:23  Phone form is empty after returning from OTP
+2026-09-23T03:21:26.80698Z   appium-tests/features/region_banner.feature:12  Region banner does not block ride search
+2026-09-23T03:21:26.80698Z   appium-tests/features/ride_and_history_e2e.feature:4  Search a ride then check order history
+2026-09-23T03:21:26.80698Z   appium-tests/features/ride_lifecycle_e2e.feature:4  Complete a ride and see it in order history
+2026-09-23T03:21:26.80698Z   appium-tests/features/ride_lifecycle_e2e.feature:23  Cancel a ride without adding it to order history
+2026-09-23T03:21:26.80699Z   appium-tests/features/ride_lifecycle_e2e.feature:38  No driver found returns to the tariff list
+2026-09-23T03:21:26.80699Z   appium-tests/features/support_interaction.feature:4  Support FAQ expands and contact actions respond
+2026-09-23T03:21:26.80699Z   appium-tests/features/tariff_selection.feature:4  Choosing a tariff changes the single selected option
+2026-09-23T03:21:26.80699Z   appium-tests/features/tariff_selection.feature:14  Pull to refresh clears the selected tariff
+2026-09-23T03:21:26.80699Z 
+2026-09-23T03:21:26.80875Z 0 features passed, 17 failed, 0 skipped
+2026-09-23T03:21:26.80879Z 6 scenarios passed, 31 failed, 0 skipped
+2026-09-23T03:21:26.80880Z 78 steps passed, 31 failed, 107 skipped, 0 undefined
+2026-09-23T03:21:26.80880Z Took 4m4.765s
+2026-09-23T03:21:26.83450Z Generating Allure HTML report
+2026-09-23T03:21:28.24864Z Report successfully generated to appium-tests/build/reports/allure-report
+2026-09-23T03:21:28.26774Z Allure report: appium-tests/build/reports/allure-report/index.html
+2026-09-23T03:21:28.26990Z ##[endgroup]
+2026-09-23T03:21:28.27038Z ##[error]Process completed with exit code 1.

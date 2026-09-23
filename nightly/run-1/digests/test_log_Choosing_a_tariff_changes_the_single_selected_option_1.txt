@@ -1,0 +1,78 @@
+test_log Choosing_a_tariff_changes_the_single_selected_option try 1
+scenario: Choosing a tariff changes the single selected option
+feature : Ride form (appium-tests/features/tariff_selection.feature:4)
+step    : And every tariff shows its catalog name and price (line 9)
+
+FAILURE : AssertionError: ride 2 price ==> expected: <~34.54 €> but was: <~36.99 €>
+
+--- project stack frames ---
+  File "appium-tests/features/steps/map_steps.py", line 23, in _tariffs_show_catalog
+  File "appium-tests/sandbox_ui/actions/map_actions.py", line 113, in assert_tariffs
+  File "appium-tests/sandbox_ui/actions/checks.py", line 6, in assert_equals
+
+--- failure artifacts ---
+screenshot  : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Choosing_a_tariff_changes_the_single_selected_option-1790133678245.png
+logcat      : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Choosing_a_tariff_changes_the_single_selected_option-1790133678245.logcat
+page source : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Choosing_a_tariff_changes_the_single_selected_option-1790133678245.xml
+
+--- visible UI resource IDs ---
+android:id/content
+map_from_field
+map_menu_button
+map_to_field
+ride_name_1
+ride_name_2
+ride_name_3
+ride_option_1
+ride_option_2
+ride_option_3
+ride_order_button
+ride_price_1
+ride_price_2
+ride_price_3
+ride_selected_1
+rides_list
+rides_pull_hint
+rides_pull_to_refresh
+
+--- logcat slice ---
+09-23 05:21:18.512  9364  9389 I appium  : AppiumResponse: {"sessionId":"29e75ab9-a18a-4e6d-94fc-e1294e5e550e","value":{"ELEMENT":"00000000-0000-0654-0000-006b00000004","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0654-0000-006b0000 …[truncated]
+09-23 05:21:18.514  9364  9389 I appium  : channel read: GET /session/29e75ab9-a18a-4e6d-94fc-e1294e5e550e/element/00000000-0000-0654-0000-006b00000004/attribute/displayed
+09-23 05:21:18.514  9364  9389 I appium  : GetElementAttribute command
+09-23 05:21:18.516  9364  9389 I appium  : AppiumResponse: {"sessionId":"29e75ab9-a18a-4e6d-94fc-e1294e5e550e","value":"true"}
+09-23 05:21:18.519  9364  9389 I appium  : channel read: GET /session/29e75ab9-a18a-4e6d-94fc-e1294e5e550e/element/00000000-0000-0654-0000-006b00000004/text
+09-23 05:21:18.519  9364  9389 I appium  : GetText command
+09-23 05:21:18.520  9364  9389 I appium  : AppiumResponse: {"sessionId":"29e75ab9-a18a-4e6d-94fc-e1294e5e550e","value":"~29.70 €"}
+09-23 05:21:18.522  9364  9389 I appium  : channel read: POST /session/29e75ab9-a18a-4e6d-94fc-e1294e5e550e/element
+09-23 05:21:18.523  9364  9389 I appium  : FindElement command
+09-23 05:21:18.523  9364  9389 I appium  : method: 'id', selector: 'ride_name_2'
+09-23 05:21:18.523  9364  9389 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:21:18.534  9364  9389 I appium  : AppiumResponse: {"sessionId":"29e75ab9-a18a-4e6d-94fc-e1294e5e550e","value":{"ELEMENT":"00000000-0000-0654-0000-007100000004","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0654-0000-00710000 …[truncated]
+09-23 05:21:18.536  9364  9389 I appium  : channel read: GET /session/29e75ab9-a18a-4e6d-94fc-e1294e5e550e/element/00000000-0000-0654-0000-007100000004/attribute/displayed
+09-23 05:21:18.536  9364  9389 I appium  : GetElementAttribute command
+09-23 05:21:18.538  9364  9389 I appium  : AppiumResponse: {"sessionId":"29e75ab9-a18a-4e6d-94fc-e1294e5e550e","value":"true"}
+09-23 05:21:18.540  9364  9389 I appium  : channel read: GET /session/29e75ab9-a18a-4e6d-94fc-e1294e5e550e/element/00000000-0000-0654-0000-007100000004/text
+09-23 05:21:18.540  9364  9389 I appium  : GetText command
+09-23 05:21:18.541  9364  9389 I appium  : AppiumResponse: {"sessionId":"29e75ab9-a18a-4e6d-94fc-e1294e5e550e","value":"Turquoise"}
+09-23 05:21:18.544  9364  9389 I appium  : channel read: POST /session/29e75ab9-a18a-4e6d-94fc-e1294e5e550e/element
+09-23 05:21:18.544  9364  9389 I appium  : FindElement command
+09-23 05:21:18.544  9364  9389 I appium  : method: 'id', selector: 'ride_price_2'
+09-23 05:21:18.544  9364  9389 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:21:18.556  9364  9389 I appium  : AppiumResponse: {"sessionId":"29e75ab9-a18a-4e6d-94fc-e1294e5e550e","value":{"ELEMENT":"00000000-0000-0654-0000-007300000004","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0654-0000-00730000 …[truncated]
+09-23 05:21:18.559  9364  9389 I appium  : channel read: GET /session/29e75ab9-a18a-4e6d-94fc-e1294e5e550e/element/00000000-0000-0654-0000-007300000004/attribute/displayed
+09-23 05:21:18.559  9364  9389 I appium  : GetElementAttribute command
+09-23 05:21:18.561  9364  9389 I appium  : AppiumResponse: {"sessionId":"29e75ab9-a18a-4e6d-94fc-e1294e5e550e","value":"true"}
+09-23 05:21:18.563  9364  9389 I appium  : channel read: GET /session/29e75ab9-a18a-4e6d-94fc-e1294e5e550e/element/00000000-0000-0654-0000-007300000004/text
+09-23 05:21:18.563  9364  9389 I appium  : GetText command
+09-23 05:21:18.565  9364  9389 I appium  : AppiumResponse: {"sessionId":"29e75ab9-a18a-4e6d-94fc-e1294e5e550e","value":"~36.99 €"}
+09-23 05:21:18.567  9364  9389 I appium  : channel read: GET /session/29e75ab9-a18a-4e6d-94fc-e1294e5e550e/screenshot
+09-23 05:21:18.567  9364  9389 I appium  : CaptureScreenshot command
+09-23 05:21:18.596  9464  9464 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+09-23 05:21:18.596  9464  9464 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. …[truncated]
+09-23 05:21:18.596  9464  9464 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+09-23 05:21:18.598   522   567 E HwcComposer: getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+09-23 05:21:18.598   522   567 E HWComposer: getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+09-23 05:21:18.607   219   219 I servicemanager: Caller(pid=9464,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:21:18.607   219   219 I servicemanager: Caller(pid=9464,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:21:18.608   219   219 I servicemanager: Caller(pid=9464,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+09-23 05:21:18.672  9364  9389 I appium  : AppiumResponse: {"sessionId":"29e75ab9-a18a-4e6d-94fc-e1294e5e550e","value":"iVBORw0KGgoAAAANSUhEUgAABDgAAAlgCAYAAABtGofVAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAACAASURBVHic7N15WNTl/v/x18CACyIKmmsu …[truncated]

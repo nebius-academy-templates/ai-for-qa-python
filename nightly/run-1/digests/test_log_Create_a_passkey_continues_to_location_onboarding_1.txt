@@ -1,0 +1,67 @@
+test_log Create_a_passkey_continues_to_location_onboarding try 1
+scenario: Create a passkey continues to location onboarding
+feature : Onboarding (appium-tests/features/passkey_promo.feature:12)
+step    : Given I reach the passkey promo (line 13)
+
+FAILURE : AssertionError: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>
+
+--- project stack frames ---
+  File "appium-tests/features/steps/onboarding_steps.py", line 133, in _reach_passkey
+  File "appium-tests/sandbox_ui/actions/onboarding_actions.py", line 58, in reach_passkey
+  File "appium-tests/sandbox_ui/actions/onboarding_actions.py", line 49, in reach_otp
+  File "appium-tests/sandbox_ui/actions/checks.py", line 6, in assert_equals
+
+--- failure artifacts ---
+screenshot  : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Create_a_passkey_continues_to_location_onboarding-1790133543546.png
+logcat      : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Create_a_passkey_continues_to_location_onboarding-1790133543546.logcat
+page source : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Create_a_passkey_continues_to_location_onboarding-1790133543546.xml
+
+--- visible UI resource IDs ---
+android:id/content
+otp_continue_button
+otp_hint
+otp_input
+otp_resend_button
+otp_title
+
+--- logcat slice ---
+09-23 05:19:03.153  6516  6540 I appium  : AppiumResponse: {"sessionId":"e6cf1cb7-c785-4d6e-b6b3-fe243acb856a","value":{"ELEMENT":"00000000-0000-05d0-0000-001c00000004","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-05d0-0000-001c0000 …[truncated]
+09-23 05:19:03.156  6516  6540 I appium  : channel read: POST /session/e6cf1cb7-c785-4d6e-b6b3-fe243acb856a/element/00000000-0000-05d0-0000-001c00000004/click
+09-23 05:19:03.156  6516  6540 I appium  : Click command
+09-23 05:19:03.158  6516  6540 I DisplayManager: Implicitly registering for refresh rate
+09-23 05:19:03.199  6516  6540 W GestureController: Gestures took longer than expected (40ms >> 16ms), device might be in a busy state.
+09-23 05:19:03.199  6516  6540 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:19:03.240   676   702 D CoreBackPreview: Window{292e0ad u0 com.sandbox.qa/com.sandbox.qa.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c6e64f2, mPriority=0 …[truncated]
+09-23 05:19:03.792  6516  6540 I appium  : AppiumResponse: {"sessionId":"e6cf1cb7-c785-4d6e-b6b3-fe243acb856a","value":null}
+09-23 05:19:03.805  6516  6540 I appium  : channel read: POST /session/e6cf1cb7-c785-4d6e-b6b3-fe243acb856a/element
+09-23 05:19:03.805  6516  6540 I appium  : FindElement command
+09-23 05:19:03.807  6516  6540 I appium  : method: 'id', selector: 'otp_title'
+09-23 05:19:03.807  6516  6540 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:19:03.821  6516  6540 I appium  : AppiumResponse: {"sessionId":"e6cf1cb7-c785-4d6e-b6b3-fe243acb856a","value":{"ELEMENT":"00000000-0000-05d0-0000-002100000004","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-05d0-0000-00210000 …[truncated]
+09-23 05:19:03.830   676  1704 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+09-23 05:19:03.830  6516  6540 I appium  : channel read: GET /session/e6cf1cb7-c785-4d6e-b6b3-fe243acb856a/element/00000000-0000-05d0-0000-002100000004/attribute/displayed
+09-23 05:19:03.830  6516  6540 I appium  : GetElementAttribute command
+09-23 05:19:03.836  6516  6540 I appium  : AppiumResponse: {"sessionId":"e6cf1cb7-c785-4d6e-b6b3-fe243acb856a","value":"true"}
+09-23 05:19:03.843  6516  6540 I appium  : channel read: POST /session/e6cf1cb7-c785-4d6e-b6b3-fe243acb856a/element
+09-23 05:19:03.843  6516  6540 I appium  : FindElement command
+09-23 05:19:03.844  6516  6540 I appium  : method: 'id', selector: 'otp_title'
+09-23 05:19:03.844  6516  6540 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:19:03.852  6516  6540 I appium  : AppiumResponse: {"sessionId":"e6cf1cb7-c785-4d6e-b6b3-fe243acb856a","value":{"ELEMENT":"00000000-0000-05d0-0000-002100000004","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-05d0-0000-00210000 …[truncated]
+09-23 05:19:03.858  6516  6540 I appium  : channel read: GET /session/e6cf1cb7-c785-4d6e-b6b3-fe243acb856a/element/00000000-0000-05d0-0000-002100000004/attribute/displayed
+09-23 05:19:03.858  6516  6540 I appium  : GetElementAttribute command
+09-23 05:19:03.860  6516  6540 I appium  : AppiumResponse: {"sessionId":"e6cf1cb7-c785-4d6e-b6b3-fe243acb856a","value":"true"}
+09-23 05:19:03.859   471   471 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+09-23 05:19:03.863  6516  6540 I appium  : channel read: GET /session/e6cf1cb7-c785-4d6e-b6b3-fe243acb856a/element/00000000-0000-05d0-0000-002100000004/text
+09-23 05:19:03.863  6516  6540 I appium  : GetText command
+09-23 05:19:03.865  6516  6540 I appium  : AppiumResponse: {"sessionId":"e6cf1cb7-c785-4d6e-b6b3-fe243acb856a","value":"Enter the code from SMS"}
+09-23 05:19:03.868  6516  6540 I appium  : channel read: GET /session/e6cf1cb7-c785-4d6e-b6b3-fe243acb856a/screenshot
+09-23 05:19:03.868  6516  6540 I appium  : CaptureScreenshot command
+09-23 05:19:03.909  6600  6600 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+09-23 05:19:03.909  6600  6600 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. …[truncated]
+09-23 05:19:03.910  6600  6600 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+09-23 05:19:03.913   522   937 E HwcComposer: getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+09-23 05:19:03.913   522   937 E HWComposer: getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+09-23 05:19:03.922   219   219 I servicemanager: Caller(pid=6600,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:19:03.923   219   219 I servicemanager: Caller(pid=6600,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:19:03.924   219   219 I servicemanager: Caller(pid=6600,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+09-23 05:19:03.992  6516  6540 I appium  : AppiumResponse: {"sessionId":"e6cf1cb7-c785-4d6e-b6b3-fe243acb856a","value":"iVBORw0KGgoAAAANSUhEUgAABDgAAAlgCAYAAABtGofVAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAACAASURBVHic7N13lJXVvfjh75kZhmooA6Ki …[truncated]

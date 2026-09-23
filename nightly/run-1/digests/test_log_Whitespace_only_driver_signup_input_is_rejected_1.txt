@@ -1,0 +1,76 @@
+test_log Whitespace_only_driver_signup_input_is_rejected try 1
+scenario: Whitespace only driver signup input is rejected
+feature : Driver signup (appium-tests/features/driver_signup_validation.feature:4)
+step    : When I open Become a driver from the drawer (line 6)
+
+FAILURE : selenium.common.exceptions.TimeoutException: Message: could not open Become a driver from the drawer (tried for 10 second(s) with 300 milliseconds interval)
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+
+--- project stack frames ---
+  File "appium-tests/features/steps/driver_signup_steps.py", line 13, in _open_driver_signup
+  File "appium-tests/sandbox_ui/actions/driver_actions.py", line 18, in open_driver_signup
+  File "appium-tests/sandbox_ui/pages/element.py", line 70, in retry_click
+
+--- failure artifacts ---
+screenshot  : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Whitespace_only_driver_signup_input_is_rejected-1790133299453.png
+logcat      : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Whitespace_only_driver_signup_input_is_rejected-1790133299453.logcat
+page source : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Whitespace_only_driver_signup_input_is_rejected-1790133299453.xml
+
+--- visible UI resource IDs ---
+android:id/content
+nav_become_driver
+nav_close
+nav_help
+nav_notifications
+nav_orders
+nav_profile_button
+nav_profile_name
+nav_profile_rating
+nav_settings
+
+--- logcat slice ---
+09-23 05:14:58.874   676   847 D WifiDataStall: rx tput in kbps: 37000
+09-23 05:14:58.874   676   847 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+09-23 05:14:58.875   676   847 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+09-23 05:14:58.875   676   847 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+09-23 05:14:58.875   676   847 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+09-23 05:14:58.875   676   847 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+09-23 05:14:58.875   676   847 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+09-23 05:14:58.875   676   847 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+09-23 05:14:58.875   676   847 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+09-23 05:14:58.875   676   847 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+09-23 05:14:58.876   676   847 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 1726602886 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: le …[truncated]
+09-23 05:14:58.877   676   847 D WifiScoreCard: txRate: 1 txSpeed: 6
+09-23 05:14:58.877   676   847 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1145393462 RSSI -50 txSpeed -1
+09-23 05:14:58.877   676   847 D WifiClientModeImpl[8010:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=6 tx=0.2, 0.0, 0.0 rx=0.2 bcn=0 [on:0 tx:0 rx:0 period:3012] from scr …[truncated]
+09-23 05:14:59.030 31650 31674 I appium  : channel read: POST /session/79c62425-ebf4-478a-ab34-e82ad39e0fdf/element
+09-23 05:14:59.030 31650 31674 I appium  : FindElement command
+09-23 05:14:59.031 31650 31674 I appium  : method: 'id', selector: 'drawer_become_driver_button'
+09-23 05:14:59.031 31650 31674 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:14:59.064 31650 31674 I appium  : AppiumResponse: {"sessionId":"79c62425-ebf4-478a-ab34-e82ad39e0fdf","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 05:14:59.383 31650 31674 I appium  : channel read: POST /session/79c62425-ebf4-478a-ab34-e82ad39e0fdf/element
+09-23 05:14:59.383 31650 31674 I appium  : FindElement command
+09-23 05:14:59.384 31650 31674 I appium  : method: 'id', selector: 'drawer_become_driver_button'
+09-23 05:14:59.385 31650 31674 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:14:59.418 31650 31674 I appium  : AppiumResponse: {"sessionId":"79c62425-ebf4-478a-ab34-e82ad39e0fdf","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 05:14:59.735 31650 31674 I appium  : channel read: POST /session/79c62425-ebf4-478a-ab34-e82ad39e0fdf/element
+09-23 05:14:59.736 31650 31674 I appium  : FindElement command
+09-23 05:14:59.739 31650 31674 I appium  : method: 'id', selector: 'drawer_become_driver_button'
+09-23 05:14:59.739 31650 31674 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:14:59.769 31650 31674 I appium  : AppiumResponse: {"sessionId":"79c62425-ebf4-478a-ab34-e82ad39e0fdf","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 05:14:59.778 31650 31674 I appium  : channel read: GET /session/79c62425-ebf4-478a-ab34-e82ad39e0fdf/screenshot
+09-23 05:14:59.778 31650 31674 I appium  : CaptureScreenshot command
+09-23 05:14:59.824 31735 31735 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+09-23 05:14:59.824 31735 31735 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. …[truncated]
+09-23 05:14:59.824 31735 31735 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+09-23 05:14:59.828   522   568 E HwcComposer: getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+09-23 05:14:59.828   522   568 E HWComposer: getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+09-23 05:14:59.832   219   219 I servicemanager: Caller(pid=31735,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:14:59.833   219   219 I servicemanager: Caller(pid=31735,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:14:59.836   219   219 I servicemanager: Caller(pid=31735,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+09-23 05:14:59.902 31650 31674 I appium  : AppiumResponse: {"sessionId":"79c62425-ebf4-478a-ab34-e82ad39e0fdf","value":"iVBORw0KGgoAAAANSUhEUgAABDgAAAlgCAYAAABtGofVAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAACAASURBVHic7N13XFX148fx97n3gkwVULOs …[truncated]

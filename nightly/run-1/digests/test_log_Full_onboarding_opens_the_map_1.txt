@@ -1,0 +1,66 @@
+test_log Full_onboarding_opens_the_map try 1
+scenario: Full onboarding opens the map
+feature : Onboarding (appium-tests/features/onboarding_smoke.feature:5)
+step    : When I submit the phone "999999999" and land on the OTP screen (line 7)
+
+FAILURE : AssertionError: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>
+
+--- project stack frames ---
+  File "appium-tests/features/steps/onboarding_steps.py", line 18, in _reach_otp
+  File "appium-tests/sandbox_ui/actions/onboarding_actions.py", line 49, in reach_otp
+  File "appium-tests/sandbox_ui/actions/checks.py", line 6, in assert_equals
+
+--- failure artifacts ---
+screenshot  : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Full_onboarding_opens_the_map-1790133447727.png
+logcat      : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Full_onboarding_opens_the_map-1790133447727.logcat
+page source : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Full_onboarding_opens_the_map-1790133447727.xml
+
+--- visible UI resource IDs ---
+android:id/content
+otp_continue_button
+otp_hint
+otp_input
+otp_resend_button
+otp_title
+
+--- logcat slice ---
+09-23 05:17:26.923   676   853 D InetDiagMessage: Destroyed live tcp sockets for uids={20153} in 0ms
+09-23 05:17:27.307  4184  4209 I appium  : AppiumResponse: {"sessionId":"ebbc18af-b68a-4dd8-be7f-ea6211d9479a","value":{"ELEMENT":"00000000-0000-0562-0000-001c00000004","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0562-0000-001c0000 …[truncated]
+09-23 05:17:27.311  4184  4209 I appium  : channel read: POST /session/ebbc18af-b68a-4dd8-be7f-ea6211d9479a/element/00000000-0000-0562-0000-001c00000004/click
+09-23 05:17:27.311  4184  4209 I appium  : Click command
+09-23 05:17:27.314  4184  4209 I DisplayManager: Implicitly registering for refresh rate
+09-23 05:17:27.378  4184  4209 W GestureController: Gestures took longer than expected (64ms >> 16ms), device might be in a busy state.
+09-23 05:17:27.378  4184  4209 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:17:27.402   676  1704 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+09-23 05:17:27.422   676   772 D CoreBackPreview: Window{7aa4ea0 u0 com.sandbox.qa/com.sandbox.qa.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6bf07cf, mPriority=0 …[truncated]
+09-23 05:17:27.975  4184  4209 I appium  : AppiumResponse: {"sessionId":"ebbc18af-b68a-4dd8-be7f-ea6211d9479a","value":null}
+09-23 05:17:27.987  4184  4209 I appium  : channel read: POST /session/ebbc18af-b68a-4dd8-be7f-ea6211d9479a/element
+09-23 05:17:27.988  4184  4209 I appium  : FindElement command
+09-23 05:17:27.991  4184  4209 I appium  : method: 'id', selector: 'otp_title'
+09-23 05:17:27.991  4184  4209 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:17:28.006  4184  4209 I appium  : AppiumResponse: {"sessionId":"ebbc18af-b68a-4dd8-be7f-ea6211d9479a","value":{"ELEMENT":"00000000-0000-0562-0000-002100000004","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0562-0000-00210000 …[truncated]
+09-23 05:17:28.015  4184  4209 I appium  : channel read: GET /session/ebbc18af-b68a-4dd8-be7f-ea6211d9479a/element/00000000-0000-0562-0000-002100000004/attribute/displayed
+09-23 05:17:28.016  4184  4209 I appium  : GetElementAttribute command
+09-23 05:17:28.020  4184  4209 I appium  : AppiumResponse: {"sessionId":"ebbc18af-b68a-4dd8-be7f-ea6211d9479a","value":"true"}
+09-23 05:17:28.026  4184  4209 I appium  : channel read: POST /session/ebbc18af-b68a-4dd8-be7f-ea6211d9479a/element
+09-23 05:17:28.026  4184  4209 I appium  : FindElement command
+09-23 05:17:28.027  4184  4209 I appium  : method: 'id', selector: 'otp_title'
+09-23 05:17:28.027  4184  4209 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:17:28.032  4184  4209 I appium  : AppiumResponse: {"sessionId":"ebbc18af-b68a-4dd8-be7f-ea6211d9479a","value":{"ELEMENT":"00000000-0000-0562-0000-002100000004","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0562-0000-00210000 …[truncated]
+09-23 05:17:28.037  4184  4209 I appium  : channel read: GET /session/ebbc18af-b68a-4dd8-be7f-ea6211d9479a/element/00000000-0000-0562-0000-002100000004/attribute/displayed
+09-23 05:17:28.037  4184  4209 I appium  : GetElementAttribute command
+09-23 05:17:28.039  4184  4209 I appium  : AppiumResponse: {"sessionId":"ebbc18af-b68a-4dd8-be7f-ea6211d9479a","value":"true"}
+09-23 05:17:28.043  4184  4209 I appium  : channel read: GET /session/ebbc18af-b68a-4dd8-be7f-ea6211d9479a/element/00000000-0000-0562-0000-002100000004/text
+09-23 05:17:28.043  4184  4209 I appium  : GetText command
+09-23 05:17:28.046  4184  4209 I appium  : AppiumResponse: {"sessionId":"ebbc18af-b68a-4dd8-be7f-ea6211d9479a","value":"Enter the code from SMS"}
+09-23 05:17:28.049  4184  4209 I appium  : channel read: GET /session/ebbc18af-b68a-4dd8-be7f-ea6211d9479a/screenshot
+09-23 05:17:28.049  4184  4209 I appium  : CaptureScreenshot command
+09-23 05:17:28.092  4273  4273 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+09-23 05:17:28.092  4273  4273 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. …[truncated]
+09-23 05:17:28.092  4273  4273 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+09-23 05:17:28.095   522   760 E HwcComposer: getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+09-23 05:17:28.095   522   760 E HWComposer: getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+09-23 05:17:28.103   219   219 I servicemanager: Caller(pid=4273,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:17:28.104   219   219 I servicemanager: Caller(pid=4273,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:17:28.104   219   219 I servicemanager: Caller(pid=4273,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+09-23 05:17:28.163  4184  4209 I appium  : AppiumResponse: {"sessionId":"ebbc18af-b68a-4dd8-be7f-ea6211d9479a","value":"iVBORw0KGgoAAAANSUhEUgAABDgAAAlgCAYAAABtGofVAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAACAASURBVHic7N13lJXVvfjh75kZhmYBxq6R …[truncated]

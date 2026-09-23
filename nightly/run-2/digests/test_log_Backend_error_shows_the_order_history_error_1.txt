@@ -1,0 +1,76 @@
+test_log Backend_error_shows_the_order_history_error try 1
+scenario: Backend error shows the order history error
+feature : Order history (appium-tests/features/order_history_state.feature:4)
+step    : And I open Order history from the drawer (line 7)
+
+FAILURE : selenium.common.exceptions.TimeoutException: Message: could not open Order history from the drawer (tried for 10 second(s) with 300 milliseconds interval)
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+
+--- project stack frames ---
+  File "appium-tests/features/steps/drawer_steps.py", line 12, in _open_orders
+  File "appium-tests/sandbox_ui/actions/drawer_actions.py", line 18, in open_orders
+  File "appium-tests/sandbox_ui/pages/element.py", line 70, in retry_click
+
+--- failure artifacts ---
+screenshot  : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Backend_error_shows_the_order_history_error-1790143514822.png
+logcat      : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Backend_error_shows_the_order_history_error-1790143514822.logcat
+page source : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Backend_error_shows_the_order_history_error-1790143514822.xml
+
+--- visible UI resource IDs ---
+android:id/content
+nav_become_driver
+nav_close
+nav_help
+nav_notifications
+nav_orders
+nav_profile_button
+nav_profile_name
+nav_profile_rating
+nav_settings
+
+--- logcat slice ---
+09-23 08:05:14.413   676   847 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+09-23 08:05:14.413   676   847 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+09-23 08:05:14.413   676   847 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+09-23 08:05:14.413   676   847 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+09-23 08:05:14.413   676   847 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+09-23 08:05:14.413   676   847 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+09-23 08:05:14.413   676   847 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+09-23 08:05:14.413   676   847 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+09-23 08:05:14.414   676   847 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 1726602886 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: le …[truncated]
+09-23 08:05:14.414   676   847 D WifiScoreCard: txRate: 1 txSpeed: 36
+09-23 08:05:14.414   676   847 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1145393462 RSSI -50 txSpeed -1
+09-23 08:05:14.414   676   847 D WifiClientModeImpl[8010:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=36 tx=0.1, 0.0, 0.0 rx=0.1 bcn=0 [on:0 tx:0 rx:0 period:3005] from sc …[truncated]
+09-23 08:05:14.437 14286 14311 I appium  : channel read: POST /session/f5fd73a6-65a4-4b37-881d-4c10eb47c2b9/element
+09-23 08:05:14.437 14286 14311 I appium  : FindElement command
+09-23 08:05:14.437 14286 14311 I appium  : method: 'id', selector: 'drawer_orders_item'
+09-23 08:05:14.438 14286 14311 I appium  : Waiting up to 10000ms for the device to idle
+09-23 08:05:14.455 14286 14311 I appium  : AppiumResponse: {"sessionId":"f5fd73a6-65a4-4b37-881d-4c10eb47c2b9","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 08:05:14.659   471   471 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+09-23 08:05:14.659  1566  1566 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.backup.GMS_MODULE_RESTORE dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+09-23 08:05:14.772 14286 14311 I appium  : channel read: POST /session/f5fd73a6-65a4-4b37-881d-4c10eb47c2b9/element
+09-23 08:05:14.772 14286 14311 I appium  : FindElement command
+09-23 08:05:14.773 14286 14311 I appium  : method: 'id', selector: 'drawer_orders_item'
+09-23 08:05:14.773 14286 14311 I appium  : Waiting up to 10000ms for the device to idle
+09-23 08:05:14.797 14286 14311 I appium  : AppiumResponse: {"sessionId":"f5fd73a6-65a4-4b37-881d-4c10eb47c2b9","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 08:05:15.113 14286 14311 I appium  : channel read: POST /session/f5fd73a6-65a4-4b37-881d-4c10eb47c2b9/element
+09-23 08:05:15.113 14286 14311 I appium  : FindElement command
+09-23 08:05:15.115 14286 14311 I appium  : method: 'id', selector: 'drawer_orders_item'
+09-23 08:05:15.115 14286 14311 I appium  : Waiting up to 10000ms for the device to idle
+09-23 08:05:15.137 14286 14311 I appium  : AppiumResponse: {"sessionId":"f5fd73a6-65a4-4b37-881d-4c10eb47c2b9","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 08:05:15.144 14286 14311 I appium  : channel read: GET /session/f5fd73a6-65a4-4b37-881d-4c10eb47c2b9/screenshot
+09-23 08:05:15.144 14286 14311 I appium  : CaptureScreenshot command
+09-23 08:05:15.187 14379 14379 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+09-23 08:05:15.187 14379 14379 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. …[truncated]
+09-23 08:05:15.187 14379 14379 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+09-23 08:05:15.189   522   568 E HwcComposer: getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+09-23 08:05:15.189   522   568 E HWComposer: getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+09-23 08:05:15.198   219   219 I servicemanager: Caller(pid=14379,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 08:05:15.198   219   219 I servicemanager: Caller(pid=14379,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 08:05:15.198   219   219 I servicemanager: Caller(pid=14379,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+09-23 08:05:15.258 14286 14311 I appium  : AppiumResponse: {"sessionId":"f5fd73a6-65a4-4b37-881d-4c10eb47c2b9","value":"iVBORw0KGgoAAAANSUhEUgAABDgAAAlgCAYAAABtGofVAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAACAASURBVHic7N13dFTV3sbx58wMgYRQkgCi …[truncated]

@@ -1,0 +1,66 @@
+test_log OTP_resend_is_locked_by_a_cooldown try 1
+scenario: OTP resend is locked by a cooldown
+feature : Onboarding (appium-tests/features/otp_validation.feature:20)
+step    : When I submit the phone "999999999" and land on the OTP screen (line 22)
+
+FAILURE : AssertionError: OTP screen title ==> expected: <Enter the SMS code> but was: <Enter the code from SMS>
+
+--- project stack frames ---
+  File "appium-tests/features/steps/onboarding_steps.py", line 18, in _reach_otp
+  File "appium-tests/sandbox_ui/actions/onboarding_actions.py", line 49, in reach_otp
+  File "appium-tests/sandbox_ui/actions/checks.py", line 6, in assert_equals
+
+--- failure artifacts ---
+screenshot  : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/OTP_resend_is_locked_by_a_cooldown-1790133530635.png
+logcat      : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/OTP_resend_is_locked_by_a_cooldown-1790133530635.logcat
+page source : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/OTP_resend_is_locked_by_a_cooldown-1790133530635.xml
+
+--- visible UI resource IDs ---
+android:id/content
+otp_continue_button
+otp_hint
+otp_input
+otp_resend_button
+otp_title
+
+--- logcat slice ---
+09-23 05:18:50.449   676   847 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 1726602886 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: le …[truncated]
+09-23 05:18:50.449   676   847 D WifiScoreCard: txRate: 2 txSpeed: 2
+09-23 05:18:50.449   676   847 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1145393462 RSSI -50 txSpeed -1
+09-23 05:18:50.449   676   847 D WifiClientModeImpl[8010:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=2 tx=1.7, 0.0, 0.0 rx=1.4 bcn=0 [on:0 tx:0 rx:0 period:3004] from scr …[truncated]
+09-23 05:18:50.765   676  1704 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+09-23 05:18:50.882  6062  6088 I appium  : AppiumResponse: {"sessionId":"587bbe1d-17b4-44b5-8f3a-80fe9158d4c7","value":null}
+09-23 05:18:50.899  6062  6088 I appium  : channel read: POST /session/587bbe1d-17b4-44b5-8f3a-80fe9158d4c7/element
+09-23 05:18:50.899  6062  6088 I appium  : FindElement command
+09-23 05:18:50.900  6062  6088 I appium  : method: 'id', selector: 'otp_title'
+09-23 05:18:50.900  6062  6088 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:18:50.916  6062  6088 I appium  : AppiumResponse: {"sessionId":"587bbe1d-17b4-44b5-8f3a-80fe9158d4c7","value":{"ELEMENT":"00000000-0000-05ba-0000-002100000004","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-05ba-0000-00210000 …[truncated]
+09-23 05:18:50.929  6062  6088 I appium  : channel read: GET /session/587bbe1d-17b4-44b5-8f3a-80fe9158d4c7/element/00000000-0000-05ba-0000-002100000004/attribute/displayed
+09-23 05:18:50.929  6062  6088 I appium  : GetElementAttribute command
+09-23 05:18:50.935  6062  6088 I appium  : AppiumResponse: {"sessionId":"587bbe1d-17b4-44b5-8f3a-80fe9158d4c7","value":"true"}
+09-23 05:18:50.940  6062  6088 I appium  : channel read: POST /session/587bbe1d-17b4-44b5-8f3a-80fe9158d4c7/element
+09-23 05:18:50.940  6062  6088 I appium  : FindElement command
+09-23 05:18:50.940  6062  6088 I appium  : method: 'id', selector: 'otp_title'
+09-23 05:18:50.940  6062  6088 I appium  : Waiting up to 10000ms for the device to idle
+09-23 05:18:50.944  6062  6088 I appium  : AppiumResponse: {"sessionId":"587bbe1d-17b4-44b5-8f3a-80fe9158d4c7","value":{"ELEMENT":"00000000-0000-05ba-0000-002100000004","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-05ba-0000-00210000 …[truncated]
+09-23 05:18:50.948  6062  6088 I appium  : channel read: GET /session/587bbe1d-17b4-44b5-8f3a-80fe9158d4c7/element/00000000-0000-05ba-0000-002100000004/attribute/displayed
+09-23 05:18:50.948  6062  6088 I appium  : GetElementAttribute command
+09-23 05:18:50.950  6062  6088 I appium  : AppiumResponse: {"sessionId":"587bbe1d-17b4-44b5-8f3a-80fe9158d4c7","value":"true"}
+09-23 05:18:50.953  6062  6088 I appium  : channel read: GET /session/587bbe1d-17b4-44b5-8f3a-80fe9158d4c7/element/00000000-0000-05ba-0000-002100000004/text
+09-23 05:18:50.953  6062  6088 I appium  : GetText command
+09-23 05:18:50.955  6062  6088 I appium  : AppiumResponse: {"sessionId":"587bbe1d-17b4-44b5-8f3a-80fe9158d4c7","value":"Enter the code from SMS"}
+09-23 05:18:50.957  6062  6088 I appium  : channel read: GET /session/587bbe1d-17b4-44b5-8f3a-80fe9158d4c7/screenshot
+09-23 05:18:50.957  6062  6088 I appium  : CaptureScreenshot command
+09-23 05:18:50.989  6150  6150 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+09-23 05:18:50.989  6150  6150 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. …[truncated]
+09-23 05:18:50.989  6150  6150 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+09-23 05:18:50.991   522  1119 E HwcComposer: getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+09-23 05:18:50.991   522  1119 E HWComposer: getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+09-23 05:18:51.000   219   219 I servicemanager: Caller(pid=6150,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:18:51.000   219   219 I servicemanager: Caller(pid=6150,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 05:18:51.001   219   219 I servicemanager: Caller(pid=6150,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+09-23 05:18:51.058   461   530 I netd    : tetherGetStats() -> {[]} <0.48ms>
+09-23 05:18:51.059  6062  6088 I appium  : AppiumResponse: {"sessionId":"587bbe1d-17b4-44b5-8f3a-80fe9158d4c7","value":"iVBORw0KGgoAAAANSUhEUgAABDgAAAlgCAYAAABtGofVAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAACAASURBVHic7N13lJXVvfjh75kZhmooA6Ki …[truncated]
+09-23 05:18:51.059   461   530 I netd    : bandwidthSetGlobalAlert(2097152) <0.10ms>
+09-23 05:18:51.060   461   530 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.68ms>
+09-23 05:18:51.061   461   530 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.53ms>

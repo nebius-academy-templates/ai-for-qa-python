@@ -1,0 +1,76 @@
+test_log Support_FAQ_expands_and_contact_actions_respond try 1
+scenario: Support FAQ expands and contact actions respond
+feature : Support (appium-tests/features/support_interaction.feature:4)
+step    : When I open Support from the drawer (line 6)
+
+FAILURE : selenium.common.exceptions.TimeoutException: Message: could not open Support from the drawer (tried for 10 second(s) with 300 milliseconds interval)
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+
+--- project stack frames ---
+  File "appium-tests/features/steps/drawer_steps.py", line 17, in _open_support
+  File "appium-tests/sandbox_ui/actions/drawer_actions.py", line 24, in open_support
+  File "appium-tests/sandbox_ui/pages/element.py", line 70, in retry_click
+
+--- failure artifacts ---
+screenshot  : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Support_FAQ_expands_and_contact_actions_respond-1790143688010.png
+logcat      : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Support_FAQ_expands_and_contact_actions_respond-1790143688010.logcat
+page source : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Support_FAQ_expands_and_contact_actions_respond-1790143688010.xml
+
+--- visible UI resource IDs ---
+android:id/content
+nav_become_driver
+nav_close
+nav_help
+nav_notifications
+nav_orders
+nav_profile_button
+nav_profile_name
+nav_profile_rating
+nav_settings
+
+--- logcat slice ---
+09-23 08:08:06.261 18074 18100 I appium  : Waiting up to 10000ms for the device to idle
+09-23 08:08:06.284 18074 18100 I appium  : AppiumResponse: {"sessionId":"64ef2338-95b1-4037-95ec-6d99b2f70e7b","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 08:08:06.600 18074 18100 I appium  : channel read: POST /session/64ef2338-95b1-4037-95ec-6d99b2f70e7b/element
+09-23 08:08:06.600 18074 18100 I appium  : FindElement command
+09-23 08:08:06.601 18074 18100 I appium  : method: 'id', selector: 'drawer_help_item'
+09-23 08:08:06.601 18074 18100 I appium  : Waiting up to 10000ms for the device to idle
+09-23 08:08:06.627 18074 18100 I appium  : AppiumResponse: {"sessionId":"64ef2338-95b1-4037-95ec-6d99b2f70e7b","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 08:08:06.944 18074 18100 I appium  : channel read: POST /session/64ef2338-95b1-4037-95ec-6d99b2f70e7b/element
+09-23 08:08:06.944 18074 18100 I appium  : FindElement command
+09-23 08:08:06.945 18074 18100 I appium  : method: 'id', selector: 'drawer_help_item'
+09-23 08:08:06.945 18074 18100 I appium  : Waiting up to 10000ms for the device to idle
+09-23 08:08:06.969 18074 18100 I appium  : AppiumResponse: {"sessionId":"64ef2338-95b1-4037-95ec-6d99b2f70e7b","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 08:08:07.285 18074 18100 I appium  : channel read: POST /session/64ef2338-95b1-4037-95ec-6d99b2f70e7b/element
+09-23 08:08:07.285 18074 18100 I appium  : FindElement command
+09-23 08:08:07.288 18074 18100 I appium  : method: 'id', selector: 'drawer_help_item'
+09-23 08:08:07.288 18074 18100 I appium  : Waiting up to 10000ms for the device to idle
+09-23 08:08:07.312 18074 18100 I appium  : AppiumResponse: {"sessionId":"64ef2338-95b1-4037-95ec-6d99b2f70e7b","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 08:08:07.495  1566  1566 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.backup.GMS_MODULE_RESTORE dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+09-23 08:08:07.629 18074 18100 I appium  : channel read: POST /session/64ef2338-95b1-4037-95ec-6d99b2f70e7b/element
+09-23 08:08:07.630 18074 18100 I appium  : FindElement command
+09-23 08:08:07.632 18074 18100 I appium  : method: 'id', selector: 'drawer_help_item'
+09-23 08:08:07.632 18074 18100 I appium  : Waiting up to 10000ms for the device to idle
+09-23 08:08:07.657 18074 18100 I appium  : AppiumResponse: {"sessionId":"64ef2338-95b1-4037-95ec-6d99b2f70e7b","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 08:08:07.787  1072  1244 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+09-23 08:08:07.976 18074 18100 I appium  : channel read: POST /session/64ef2338-95b1-4037-95ec-6d99b2f70e7b/element
+09-23 08:08:07.976 18074 18100 I appium  : FindElement command
+09-23 08:08:07.977 18074 18100 I appium  : method: 'id', selector: 'drawer_help_item'
+09-23 08:08:07.978 18074 18100 I appium  : Waiting up to 10000ms for the device to idle
+09-23 08:08:08.325 18074 18100 I appium  : AppiumResponse: {"sessionId":"64ef2338-95b1-4037-95ec-6d99b2f70e7b","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 08:08:08.331 18074 18100 I appium  : channel read: GET /session/64ef2338-95b1-4037-95ec-6d99b2f70e7b/screenshot
+09-23 08:08:08.332 18074 18100 I appium  : CaptureScreenshot command
+09-23 08:08:08.368 18159 18159 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+09-23 08:08:08.368 18159 18159 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. …[truncated]
+09-23 08:08:08.368 18159 18159 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+09-23 08:08:08.370   522   937 E HwcComposer: getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+09-23 08:08:08.370   522   937 E HWComposer: getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+09-23 08:08:08.379   219   219 I servicemanager: Caller(pid=18159,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 08:08:08.379   219   219 I servicemanager: Caller(pid=18159,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 08:08:08.380   219   219 I servicemanager: Caller(pid=18159,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+09-23 08:08:08.435 18074 18100 I appium  : AppiumResponse: {"sessionId":"64ef2338-95b1-4037-95ec-6d99b2f70e7b","value":"iVBORw0KGgoAAAANSUhEUgAABDgAAAlgCAYAAABtGofVAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAACAASURBVHic7N13XJXl/8fx933OAQVRZGiW …[truncated]

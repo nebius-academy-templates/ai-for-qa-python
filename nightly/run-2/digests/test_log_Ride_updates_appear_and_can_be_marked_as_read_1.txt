@@ -1,0 +1,78 @@
+test_log Ride_updates_appear_and_can_be_marked_as_read try 1
+scenario: Ride updates appear and can be marked as read
+feature : Notifications (appium-tests/features/notifications.feature:4)
+step    : Then the drawer shows 2 unread notifications (line 11)
+
+FAILURE : selenium.common.exceptions.TimeoutException: Message: waiting for visibility of element located by AppiumBy.id: drawer_notifications_badge (tried for 10 second(s) with 500 milliseconds interval)
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/lib/commands/find.ts:86:11)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (/Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/node_modules/appium-uiautomator2-driver/node_modules/@appium/base-driver/lib/basedriver/commands/find.ts:75:12)
+
+--- project stack frames ---
+  File "appium-tests/features/steps/drawer_steps.py", line 27, in _unread_count
+  File "appium-tests/sandbox_ui/actions/drawer_actions.py", line 34, in assert_unread_count
+  File "appium-tests/sandbox_ui/pages/element.py", line 83, in text
+  File "appium-tests/sandbox_ui/pages/element.py", line 42, in wait_for
+
+--- failure artifacts ---
+screenshot  : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Ride_updates_appear_and_can_be_marked_as_read-1790143446128.png
+logcat      : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Ride_updates_appear_and_can_be_marked_as_read-1790143446128.logcat
+page source : /Users/ci/actions-runner/_work/ai-for-qa-python/ai-for-qa-python/appium-tests/build/reports/failures/Ride_updates_appear_and_can_be_marked_as_read-1790143446128.xml
+
+--- visible UI resource IDs ---
+android:id/content
+nav_become_driver
+nav_close
+nav_help
+nav_notifications
+nav_notifications_badge
+nav_orders
+nav_profile_button
+nav_profile_name
+nav_profile_rating
+nav_settings
+
+--- logcat slice ---
+09-23 08:04:05.281   676   847 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 1726602886 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: le …[truncated]
+09-23 08:04:05.281   676   847 D WifiScoreCard: txRate: 1 txSpeed: 2
+09-23 08:04:05.281   676   847 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1145393462 RSSI -50 txSpeed -1
+09-23 08:04:05.281   676   847 D WifiClientModeImpl[8010:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=2 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3009] from scr …[truncated]
+09-23 08:04:05.353 12848 12872 I appium  : channel read: POST /session/280bc6fd-6efd-47cb-945d-3ee428908fd1/element
+09-23 08:04:05.355 12848 12872 I appium  : FindElement command
+09-23 08:04:05.356 12848 12872 I appium  : method: 'id', selector: 'drawer_notifications_badge'
+09-23 08:04:05.356 12848 12872 I appium  : Waiting up to 10000ms for the device to idle
+09-23 08:04:05.379 12848 12872 I appium  : AppiumResponse: {"sessionId":"280bc6fd-6efd-47cb-945d-3ee428908fd1","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 08:04:05.896 12848 12872 I appium  : channel read: POST /session/280bc6fd-6efd-47cb-945d-3ee428908fd1/element
+09-23 08:04:05.896 12848 12872 I appium  : FindElement command
+09-23 08:04:05.897 12848 12872 I appium  : method: 'id', selector: 'drawer_notifications_badge'
+09-23 08:04:05.897 12848 12872 I appium  : Waiting up to 10000ms for the device to idle
+09-23 08:04:05.921 12848 12872 I appium  : AppiumResponse: {"sessionId":"280bc6fd-6efd-47cb-945d-3ee428908fd1","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 08:04:06.163   676   804 D ActivityManager: sync unfroze 1566 com.google.android.gms for 6
+09-23 08:04:06.167   461   530 I netd    : tetherGetStats() -> {[]} <6.48ms>
+09-23 08:04:06.175   461   530 I netd    : bandwidthSetGlobalAlert(2097152) <0.26ms>
+09-23 08:04:06.182   461   530 I netd    : bandwidthRemoveInterfaceQuota(eth0) <1.78ms>
+09-23 08:04:06.183   461   530 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <1.43ms>
+09-23 08:04:06.224  1242  1242 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.auth.aang.events.services.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+09-23 08:04:06.231  1566  1593 I fker    : Shared storage file not found for com.google.android.gms.usagereporting
+09-23 08:04:06.255  1566  1591 I gle.android.gms: Waiting for a blocking GC ProfileSaver
+09-23 08:04:06.262   676  1190 D FileUtils: Rounded bytes from 2592632832 to 4000000000
+09-23 08:04:06.278  1566  1591 I gle.android.gms: WaitForGcToComplete blocked ProfileSaver on Background for 23.135ms
+09-23 08:04:06.429 12848 12872 I appium  : channel read: POST /session/280bc6fd-6efd-47cb-945d-3ee428908fd1/element
+09-23 08:04:06.429 12848 12872 I appium  : FindElement command
+09-23 08:04:06.429 12848 12872 I appium  : method: 'id', selector: 'drawer_notifications_badge'
+09-23 08:04:06.429 12848 12872 I appium  : Waiting up to 10000ms for the device to idle
+09-23 08:04:06.444 12848 12872 I appium  : AppiumResponse: {"sessionId":"280bc6fd-6efd-47cb-945d-3ee428908fd1","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","sta …[truncated]
+09-23 08:04:06.450 12848 12872 I appium  : channel read: GET /session/280bc6fd-6efd-47cb-945d-3ee428908fd1/screenshot
+09-23 08:04:06.450 12848 12872 I appium  : CaptureScreenshot command
+09-23 08:04:06.489 12965 12965 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+09-23 08:04:06.489 12965 12965 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. …[truncated]
+09-23 08:04:06.489 12965 12965 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+09-23 08:04:06.491   522   567 E HwcComposer: getLuts failed Status(-8, EX_SERVICE_SPECIFIC): '8: '
+09-23 08:04:06.491   522   567 E HWComposer: getLuts: getLuts failed for display 4619827259835644672: UNSUPPORTED (8)
+09-23 08:04:06.499   219   219 I servicemanager: Caller(pid=12965,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 08:04:06.500   219   219 I servicemanager: Caller(pid=12965,uid=2000,sid=u:r:shell:s0) Found android.hardware.graphics.allocator.IAllocator/default in device VINTF manifest.
+09-23 08:04:06.500   219   219 I servicemanager: Caller(pid=12965,uid=2000,sid=u:r:shell:s0) Found mapper/ranchu in device VINTF manifest.
+09-23 08:04:06.560 12848 12872 I appium  : AppiumResponse: {"sessionId":"280bc6fd-6efd-47cb-945d-3ee428908fd1","value":"iVBORw0KGgoAAAANSUhEUgAABDgAAAlgCAYAAABtGofVAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAACAASURBVHic7N13eBTV4sbxd3aXQAolCSCC …[truncated]
